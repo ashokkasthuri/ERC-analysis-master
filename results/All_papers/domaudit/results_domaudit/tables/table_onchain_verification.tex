@@ -1,0 +1,24 @@
+% Compact on-chain verification summary (R1--R8). Requires booktabs.
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{On-chain verification of flagged contracts. \emph{Conf.}: the flagged pattern holds in the deployed contract. \emph{Not viol.}: it does not (a static false positive; for R3.1, a correct chain ID). \emph{Unres.}: no readable separator or a custom encoding. Prec.\ = Conf.\ / (Conf.\ + Not viol.). For R3, \emph{Conf.} counts a fixed chain ID present on-chain, whether or not it equals the deployed chain (see text).}
+\label{tab:onchain-verification}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}lrrrrrp{2.6cm}@{}}
+\toprule
+\textbf{Rule} & \textbf{Flagged} & \textbf{Conf.} & \textbf{Not viol.} & \textbf{Unres.} & \textbf{Prec.} & \textbf{Evidence} \\
+\midrule
+R1   & 77      & 26  & 12  & 39  & 68\%  & \texttt{permit} simulation \\
+R2   & 116     & 76  & 0   & 40  & 100\% & separator recompute, ERC-5267 \\
+R3   & 522     & 284 & 8   & 230 & 97\%  & source ID vs.\ deployed chain \\
+R3.1 & 1{,}151 & 29  & 979 & 143 & --    & deployment args, recompute \\
+R4   & 58      & 15  & 0   & 43  & 100\% & recompute without verifier \\
+R5   & 672     & 20  & 49  & 603 & 29\%  & recompute, candidate verifiers \\
+R6   & 16{,}887 & \multicolumn{4}{c}{not verified (needs a forked chain)} & -- \\
+R7   & 65      & \multicolumn{4}{c}{not verifiable on-chain (intent-based)} & -- \\
+R8   & 75      & 3   & 0   & 72  & 100\% & recompute, candidate salts \\
+\bottomrule
+\end{tabular}
+\end{table}

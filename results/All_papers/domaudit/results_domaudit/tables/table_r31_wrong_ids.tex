@@ -1,0 +1,22 @@
+% The 29 R3.1 contracts deployed with a wrong chain ID. Requires booktabs.
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{The 29 R3.1 contracts deployed with a wrong chain ID, by kind of misconfiguration.}
+\label{tab:r31-wrong-ids}
+\renewcommand{\arraystretch}{1.08}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{3.3cm}rp{3.2cm}}
+\toprule
+\textbf{Misconfiguration} & \textbf{Count} & \textbf{Examples (chain ID passed)} \\
+\midrule
+Chain ID of zero                  & 16 & DAI, BUSD, Ren, YF-style tokens (0) \\
+Testnet chain ID on mainnet       & 4  & Usdd on BSC (97); DAI, FRAX on Polygon (4); Settlement on Ethereum (42) \\
+Another mainnet's chain ID        & 4  & NFTFloorOracle on Ethereum (43114, Avalanche) \\
+Ethereum ID on a sidechain        & 2  & AuctionEscrow on Polygon (1) \\
+Other or custom value             & 3  & PermittableToken on BSC (83872), MainchainBridgeManager (2020), WyvernExchange on Polygon (800001) \\
+\midrule
+\textbf{Total}                    & \textbf{29} & \\
+\bottomrule
+\end{tabular}
+\end{table}

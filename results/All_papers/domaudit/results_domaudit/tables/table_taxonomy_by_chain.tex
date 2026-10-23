@@ -1,0 +1,42 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Rule-level replay-risk observations by chain. Counts use primary-rule attribution within each violation class; one contract may appear in multiple classes. R3 is a hardcoded chain ID; R3.1 is a chain ID supplied by the deployer or caller (constructor or initializer parameter). Rule definitions appear in Table~\ref{tab:domain-risk-rules}.}
+\label{tab:taxonomy-by-chain}
+\renewcommand{\arraystretch}{1.08}
+\setlength{\tabcolsep}{1.4pt}
+\begin{tabular}{p{1.3cm}p{1.3cm}p{1.3cm}p{1.3cm}p{1.3cm}p{1.3cm}}
+\toprule
+\textbf{Rule} &
+\textbf{Ethereum} &
+\textbf{Binance} &
+\textbf{Avalanche} &
+\textbf{Polygon} &
+\textbf{Total} \\
+\midrule
+\multicolumn{6}{l}{\textbf{C1: Domain-Separation Violations}} \\
+R1 & 24 & 38 & 0 & 15 & 77 \\
+\midrule
+\multicolumn{6}{l}{\textbf{C2: Chain-Binding Violations}} \\
+R2 & 27 & 25 & 4 & 60 & 116 \\
+R3 & 186 & 138 & 16 & 182 & 522 \\
+R3.1 & 504 & 533 & 28 & 92 & 1,157 \\
+\textbf{C2 total} & \textbf{717} & \textbf{696} & \textbf{48} & \textbf{334} & \textbf{1,795} \\
+\midrule
+\multicolumn{6}{l}{\textbf{C3: Verifier-Binding Violations}} \\
+R4 & 31 & 5 & 0 & 22 & 58 \\
+R5 & 303 & 140 & 31 & 198 & 672 \\
+\textbf{C3 total} & \textbf{334} & \textbf{145} & \textbf{31} & \textbf{220} & \textbf{730} \\
+\midrule
+\multicolumn{6}{l}{\textbf{C4: Domain-Freshness Violations}} \\
+R6 & 3,261 & 7,285 & 1,371 & 4,970 & 16,887 \\
+\midrule
+\multicolumn{6}{l}{\textbf{C5: Logical-Domain Violations}} \\
+R7 & 18 & 21 & 8 & 18 & 65 \\
+R8 & 18 & 15 & 22 & 20 & 75 \\
+\textbf{C5 total} & \textbf{36} & \textbf{36} & \textbf{30} & \textbf{38} & \textbf{140} \\
+\midrule
+\textbf{Total} & \textbf{4,372} & \textbf{8,200} & \textbf{1,480} & \textbf{5,577} & \textbf{19,629} \\
+\bottomrule
+\end{tabular}
+\end{table}

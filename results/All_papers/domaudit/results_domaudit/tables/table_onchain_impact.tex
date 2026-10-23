@@ -1,0 +1,32 @@
+% On-chain exposure of DomAudit-flagged contracts (148,517 verified sources; 18,648 flagged contracts).
+% Source: onchain_impact.py on the research server, Allium balances/transactions/prices, snapshot Oct 2026.
+% Requires \usepackage{booktabs}.
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{On-chain exposure of flagged contracts, by rule. \emph{Held} is the USD value of token balances at the snapshot date. \emph{Volume} is the gross USD value moved over each contract's most recent 1{,}000 transactions, counted only for stablecoins, wrapped native coins, and tokens with verified market liquidity. Both are lower bounds. Balances exclude tokens with no or implausible liquidity (spoofed pools). A contract may carry several rules.}
+\label{tab:onchain-impact}
+\renewcommand{\arraystretch}{1.08}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{Rule} & \textbf{Contracts} & \textbf{Funded} & \textbf{Held (USD)} & \textbf{Active} & \textbf{Txs} & \textbf{Volume (USD)} \\
+\midrule
+R1   & 631    & 51    & 3.6K  & 90    & 14{,}669  & 104.1M \\
+R2   & 206    & 36    & 1.73M & 43    & 5{,}498   & 169.1M \\
+R3   & 522    & 24    & 57.0K & 62    & 1{,}977   & 29.8M \\
+R3.1 & 1{,}151 & 53   & 64.7K & 172   & 7{,}921   & 22.6M \\
+R4   & 95     & 6     & 486   & 15    & 291       & 77 \\
+R5   & 835    & 45    & 220K  & 123   & 20{,}027  & 93.5M \\
+R6   & 16{,}939 & 2{,}122 & 2.42B & 3{,}453 & 465{,}930 & 9.54B \\
+R7   & 97     & 3     & 22    & 8     & 1{,}035   & 80.5M \\
+R8   & 280    & 27    & 28.9K & 36    & 4{,}683   & 0.35M \\
+\midrule
+\textbf{Any rule} & \textbf{18{,}648} & \textbf{2{,}229} & \textbf{2.42B} & \textbf{3{,}686} & \textbf{494{,}354} & \textbf{9.73B} \\
+\emph{excl.\ largest contract} & 18{,}647 & 2{,}228 & 0.52B & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+
+\parbox{\columnwidth}{\scriptsize Funded: contracts holding more than \$0. Active: contracts with at least one transaction in the sampled window. One contract (Morpho Blue by address pattern, rule R6) holds \$1.9B, 79\% of the total held value.}
+\end{table}

@@ -1,0 +1,2358 @@
+// SPDX-License-Identifier: UNLICENSED
+// Flattened source downloaded from Etherscan
+// Address: 0x0eba49f91a1410ff6dc6353a4ffb8c663e929dd5
+// Contract Name: FacetEtherBridge
+
+
+
+// ============================================================
+// FILE: @solidstate/contracts/security/reentrancy_guard/IReentrancyGuard.sol
+// ============================================================
+// SPDX-License-Identifier: MIT
+
+pragma solidity ^0.8.0;
+
+interface IReentrancyGuard {
+    error ReentrancyGuard__ReentrantCall();
+}
+
+
+
+// ============================================================
+// FILE: @solidstate/contracts/security/reentrancy_guard/ReentrancyGuard.sol
+// ============================================================
+// SPDX-License-Identifier: MIT
+
+pragma solidity ^0.8.8;
+
+import { IReentrancyGuard } from './IReentrancyGuard.sol';
+import { ReentrancyGuardStorage } from './ReentrancyGuardStorage.sol';
+
+/**
+ * @title Utility contract for preventing reentrancy attacks
+ */
+abstract contract ReentrancyGuard is IReentrancyGuard {
+    uint256 internal constant REENTRANCY_STATUS_LOCKED = 2;
+    uint256 internal constant REENTRANCY_STATUS_UNLOCKED = 1;
+
+    modifier nonReentrant() {
+        if (ReentrancyGuardStorage.layout().status == REENTRANCY_STATUS_LOCKED)
+            revert ReentrancyGuard__ReentrantCall();
+        _lockReentrancyGuard();
+        _;
+        _unlockReentrancyGuard();
+    }
+
+    /**
+     * @notice lock functions that use the nonReentrant modifier
+     */
+    function _lockReentrancyGuard() internal virtual {
+        ReentrancyGuardStorage.layout().status = REENTRANCY_STATUS_LOCKED;
+    }
+
+    /**
+     * @notice unlock funtions that use the nonReentrant modifier
+     */
+    function _unlockReentrancyGuard() internal virtual {
+        ReentrancyGuardStorage.layout().status = REENTRANCY_STATUS_UNLOCKED;
+    }
+}
+
+
+
+// ============================================================
+// FILE: @solidstate/contracts/security/reentrancy_guard/ReentrancyGuardStorage.sol
+// ============================================================
+// SPDX-License-Identifier: MIT
+
+pragma solidity ^0.8.8;
+
+library ReentrancyGuardStorage {
+    struct Layout {
+        uint256 status;
+    }
+
+    bytes32 internal constant STORAGE_SLOT =
+        keccak256('solidstate.contracts.storage.ReentrancyGuard');
+
+    function layout() internal pure returns (Layout storage l) {
+        bytes32 slot = STORAGE_SLOT;
+        assembly {
+            l.slot := slot
+        }
+    }
+}
+
+
+
+// ============================================================
+// FILE: contracts/FacetEtherBridge.sol
+// ============================================================
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.17;
+
+import "solady/src/utils/SafeTransferLib.sol";
+import "solady/src/utils/ECDSA.sol";
+import "solady/src/utils/EIP712.sol";
+import "solady/src/utils/LibString.sol";
+import "solady/src/utils/ERC1967FactoryConstants.sol";
+import "@solidstate/contracts/security/reentrancy_guard/ReentrancyGuard.sol";
+
+contract FacetEtherBridge is ReentrancyGuard, EIP712 {
+    using LibString for *;
+    using SafeTransferLib for address;
+    using ECDSA for bytes32;
+
+    error FeatureDisabled();
+    error InvalidAmount();
+    error NotFactory();
+    error ZeroAdminAddress();
+
+    event ethscriptions_protocol_CreateEthscription(
+        address indexed initialOwner,
+        string contentURI
+    );
+
+    struct WithdrawRequest {
+        address recipient;
+        uint256 amount;
+        bytes32 withdrawalId;
+        bytes32 blockHash;
+        uint256 blockNumber;
+        bytes signature;
+    }
+    
+    struct BridgeStorage {
+        mapping(bytes32 => bool) processedWithdraws;
+        bool depositEnabled;
+        bool withdrawEnabled;
+        address adminAddress;
+        address signerAddress;
+        address dumbContractAddress;
+        uint256 cancelBlockNumber;
+        uint256 withdrawDelay;
+    }
+    
+    function s() internal pure returns (BridgeStorage storage cs) {
+        bytes32 position = keccak256("BridgeStorage.contract.storage.v1");
+        assembly {
+           cs.slot := position
+        }
+    }
+    
+    function initialize(
+        address adminAddress,
+        address signerAddress
+    ) external {
+        if (msg.sender != ERC1967FactoryConstants.ADDRESS) revert NotFactory();
+        if (adminAddress == address(0)) revert ZeroAdminAddress();
+        
+        s().adminAddress = adminAddress;
+        s().signerAddress = signerAddress;
+        s().withdrawDelay = 36000;
+    }
+    
+    modifier onlyAdmin() {
+        require(msg.sender == s().adminAddress, "Not admin");
+        _;
+    }
+    
+    function deposit() public payable {
+        if (!s().depositEnabled) revert FeatureDisabled();
+
+        uint256 amount = msg.value;
+        address recipient = msg.sender;
+
+        if (amount == 0) revert InvalidAmount();
+        
+        bytes memory out = abi.encodePacked(
+            'data:application/vnd.facet.tx+json;rule=esip6,{"op":"call","data":{"to":"',
+            s().dumbContractAddress.toHexString(),
+            '","function":"bridgeIn","args":{"to":"',
+            recipient.toHexString(),
+            '","amount":"',
+            amount.toString(),
+            '"}}}'
+        );
+        
+        emit ethscriptions_protocol_CreateEthscription(0x00000000000000000000000000000000000FacE7, string(out));
+    }
+
+    function withdraw(
+        WithdrawRequest calldata req
+    ) external nonReentrant {
+        require(s().withdrawEnabled, "Withdraw disabled");
+
+        bytes32 hashedMessage = _hashTypedData(keccak256(abi.encode(
+            keccak256(
+                "Withdraw(address recipient,address dumbContract,uint256 amount,"
+                "bytes32 withdrawalId,bytes32 blockHash,uint256 blockNumber)"
+            ),
+            req.recipient,
+            s().dumbContractAddress,
+            req.amount,
+            req.withdrawalId,
+            req.blockHash,
+            req.blockNumber
+        )));
+
+        address signer = hashedMessage.recoverCalldata(req.signature);
+
+        require(signer == s().signerAddress, "Invalid signature");
+        require(!s().processedWithdraws[req.withdrawalId], "Already processed");
+        require(s().cancelBlockNumber <= req.blockNumber, "Signature canceled");
+        require(block.number >= req.blockNumber + s().withdrawDelay, "Withdraw delay");
+        require(req.blockHash == bytes32(0) || blockhash(req.blockNumber) == req.blockHash, "Invalid block number or hash");
+
+        s().processedWithdraws[req.withdrawalId] = true;
+
+        req.recipient.forceSafeTransferETH(req.amount);
+
+        string memory out = string.concat(
+            'data:application/vnd.facet.tx+json;rule=esip6,{"op":"call","data":{"to":"',
+            s().dumbContractAddress.toHexString(),
+            '","function":"markWithdrawalComplete","args":{"to":"',
+            req.recipient.toHexString(),
+            '","withdrawalId":"',
+            uint256(req.withdrawalId).toHexString(),
+            '"}}}'
+        );
+        
+        emit ethscriptions_protocol_CreateEthscription(0x00000000000000000000000000000000000FacE7, string(out));
+    }
+    
+    receive() external payable {
+        deposit();
+    }
+    
+    function setWithdrawEnabled(bool enabled) external onlyAdmin {
+        s().withdrawEnabled = enabled;
+    }
+    
+    function setDepositEnabled(bool enabled) external onlyAdmin {
+        s().depositEnabled = enabled;
+    }
+
+    function enableAllFeatures() external onlyAdmin {
+        s().depositEnabled = true;
+        s().withdrawEnabled = true;
+    }
+    
+    function disableAllFeatures() external onlyAdmin {
+        s().depositEnabled = false;
+        s().withdrawEnabled = false;
+    }
+    
+    function cancelSignatures() external onlyAdmin {
+        s().cancelBlockNumber = block.number;
+    }
+    
+    function setDumbContract(address dumbContract) external onlyAdmin {
+        s().dumbContractAddress = dumbContract;
+    }
+    
+    function setSigner(address signer) external onlyAdmin {
+        s().signerAddress = signer;
+    }
+    
+    function setAdmin(address admin) external onlyAdmin {
+        s().adminAddress = admin;
+    }
+    
+    function setWithdrawDelay(uint256 withdrawDelay) external onlyAdmin {
+        s().withdrawDelay = withdrawDelay;
+    }
+
+    function _domainNameAndVersion() 
+        internal
+        pure
+        override
+        returns (string memory name, string memory version)
+    {
+        name = "Facet Ether Bridge";
+        version = "1";
+    }
+}
+
+
+// ============================================================
+// FILE: solady/src/utils/ECDSA.sol
+// ============================================================
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.4;
+
+/// @notice Gas optimized ECDSA wrapper.
+/// @author Solady (https://github.com/vectorized/solady/blob/main/src/utils/ECDSA.sol)
+/// @author Modified from Solmate (https://github.com/transmissions11/solmate/blob/main/src/utils/ECDSA.sol)
+/// @author Modified from OpenZeppelin (https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/utils/cryptography/ECDSA.sol)
+library ECDSA {
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                        CUSTOM ERRORS                       */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev The signature is invalid.
+    error InvalidSignature();
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                         CONSTANTS                          */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev The number which `s` must be less than in order for
+    /// the signature to be non-malleable.
+    bytes32 private constant _MALLEABILITY_THRESHOLD_PLUS_ONE =
+        0x7fffffffffffffffffffffffffffffff5d576e7357a4501ddfe92f46681b20a1;
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                    RECOVERY OPERATIONS                     */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    // Note: as of Solady version 0.0.68, these functions will
+    // revert upon recovery failure for more safety by default.
+
+    /// @dev Recovers the signer's address from a message digest `hash`,
+    /// and the `signature`.
+    ///
+    /// This function does NOT accept EIP-2098 short form signatures.
+    /// Use `recover(bytes32 hash, bytes32 r, bytes32 vs)` for EIP-2098
+    /// short form signatures instead.
+    function recover(bytes32 hash, bytes memory signature) internal view returns (address result) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let m := mload(0x40) // Cache the free memory pointer.
+            mstore(0x00, hash)
+            mstore(0x20, byte(0, mload(add(signature, 0x60)))) // `v`.
+            mstore(0x40, mload(add(signature, 0x20))) // `r`.
+            mstore(0x60, mload(add(signature, 0x40))) // `s`.
+            pop(
+                staticcall(
+                    gas(), // Amount of gas left for the transaction.
+                    and(
+                        // If the signature is exactly 65 bytes in length.
+                        eq(mload(signature), 65),
+                        // If `s` in lower half order, such that the signature is not malleable.
+                        lt(mload(0x60), _MALLEABILITY_THRESHOLD_PLUS_ONE)
+                    ), // Address of `ecrecover`.
+                    0x00, // Start of input.
+                    0x80, // Size of input.
+                    0x00, // Start of output.
+                    0x20 // Size of output.
+                )
+            )
+            result := mload(0x00)
+            // `returndatasize()` will be `0x20` upon success, and `0x00` otherwise.
+            if iszero(returndatasize()) {
+                mstore(0x00, 0x8baa579f) // `InvalidSignature()`.
+                revert(0x1c, 0x04)
+            }
+            mstore(0x60, 0) // Restore the zero slot.
+            mstore(0x40, m) // Restore the free memory pointer.
+        }
+    }
+
+    /// @dev Recovers the signer's address from a message digest `hash`,
+    /// and the `signature`.
+    ///
+    /// This function does NOT accept EIP-2098 short form signatures.
+    /// Use `recover(bytes32 hash, bytes32 r, bytes32 vs)` for EIP-2098
+    /// short form signatures instead.
+    function recoverCalldata(bytes32 hash, bytes calldata signature)
+        internal
+        view
+        returns (address result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let m := mload(0x40) // Cache the free memory pointer.
+            mstore(0x00, hash)
+            mstore(0x20, byte(0, calldataload(add(signature.offset, 0x40)))) // `v`.
+            calldatacopy(0x40, signature.offset, 0x40) // Copy `r` and `s`.
+            pop(
+                staticcall(
+                    gas(), // Amount of gas left for the transaction.
+                    and(
+                        // If the signature is exactly 65 bytes in length.
+                        eq(signature.length, 65),
+                        // If `s` in lower half order, such that the signature is not malleable.
+                        lt(mload(0x60), _MALLEABILITY_THRESHOLD_PLUS_ONE)
+                    ), // Address of `ecrecover`.
+                    0x00, // Start of input.
+                    0x80, // Size of input.
+                    0x00, // Start of output.
+                    0x20 // Size of output.
+                )
+            )
+            result := mload(0x00)
+            // `returndatasize()` will be `0x20` upon success, and `0x00` otherwise.
+            if iszero(returndatasize()) {
+                mstore(0x00, 0x8baa579f) // `InvalidSignature()`.
+                revert(0x1c, 0x04)
+            }
+            mstore(0x60, 0) // Restore the zero slot.
+            mstore(0x40, m) // Restore the free memory pointer.
+        }
+    }
+
+    /// @dev Recovers the signer's address from a message digest `hash`,
+    /// and the EIP-2098 short form signature defined by `r` and `vs`.
+    ///
+    /// This function only accepts EIP-2098 short form signatures.
+    /// See: https://eips.ethereum.org/EIPS/eip-2098
+    function recover(bytes32 hash, bytes32 r, bytes32 vs) internal view returns (address result) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let m := mload(0x40) // Cache the free memory pointer.
+            mstore(0x00, hash)
+            mstore(0x20, add(shr(255, vs), 27)) // `v`.
+            mstore(0x40, r)
+            mstore(0x60, shr(1, shl(1, vs))) // `s`.
+            pop(
+                staticcall(
+                    gas(), // Amount of gas left for the transaction.
+                    // If `s` in lower half order, such that the signature is not malleable.
+                    lt(mload(0x60), _MALLEABILITY_THRESHOLD_PLUS_ONE), // Address of `ecrecover`.
+                    0x00, // Start of input.
+                    0x80, // Size of input.
+                    0x00, // Start of output.
+                    0x20 // Size of output.
+                )
+            )
+            result := mload(0x00)
+            // `returndatasize()` will be `0x20` upon success, and `0x00` otherwise.
+            if iszero(returndatasize()) {
+                mstore(0x00, 0x8baa579f) // `InvalidSignature()`.
+                revert(0x1c, 0x04)
+            }
+            mstore(0x60, 0) // Restore the zero slot.
+            mstore(0x40, m) // Restore the free memory pointer.
+        }
+    }
+
+    /// @dev Recovers the signer's address from a message digest `hash`,
+    /// and the signature defined by `v`, `r`, `s`.
+    function recover(bytes32 hash, uint8 v, bytes32 r, bytes32 s)
+        internal
+        view
+        returns (address result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let m := mload(0x40) // Cache the free memory pointer.
+            mstore(0x00, hash)
+            mstore(0x20, and(v, 0xff))
+            mstore(0x40, r)
+            mstore(0x60, s)
+            pop(
+                staticcall(
+                    gas(), // Amount of gas left for the transaction.
+                    // If `s` in lower half order, such that the signature is not malleable.
+                    lt(s, _MALLEABILITY_THRESHOLD_PLUS_ONE), // Address of `ecrecover`.
+                    0x00, // Start of input.
+                    0x80, // Size of input.
+                    0x00, // Start of output.
+                    0x20 // Size of output.
+                )
+            )
+            result := mload(0x00)
+            // `returndatasize()` will be `0x20` upon success, and `0x00` otherwise.
+            if iszero(returndatasize()) {
+                mstore(0x00, 0x8baa579f) // `InvalidSignature()`.
+                revert(0x1c, 0x04)
+            }
+            mstore(0x60, 0) // Restore the zero slot.
+            mstore(0x40, m) // Restore the free memory pointer.
+        }
+    }
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                   TRY-RECOVER OPERATIONS                   */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    // WARNING!
+    // These functions will NOT revert upon recovery failure.
+    // Instead, they will return the zero address upon recovery failure.
+    // It is critical that the returned address is NEVER compared against
+    // a zero address (e.g. an uninitialized address variable).
+
+    /// @dev Recovers the signer's address from a message digest `hash`,
+    /// and the `signature`.
+    ///
+    /// This function does NOT accept EIP-2098 short form signatures.
+    /// Use `recover(bytes32 hash, bytes32 r, bytes32 vs)` for EIP-2098
+    /// short form signatures instead.
+    function tryRecover(bytes32 hash, bytes memory signature)
+        internal
+        view
+        returns (address result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let m := mload(0x40) // Cache the free memory pointer.
+            mstore(0x00, hash)
+            mstore(0x20, byte(0, mload(add(signature, 0x60)))) // `v`.
+            mstore(0x40, mload(add(signature, 0x20))) // `r`.
+            mstore(0x60, mload(add(signature, 0x40))) // `s`.
+            pop(
+                staticcall(
+                    gas(), // Amount of gas left for the transaction.
+                    and(
+                        // If the signature is exactly 65 bytes in length.
+                        eq(mload(signature), 65),
+                        // If `s` in lower half order, such that the signature is not malleable.
+                        lt(mload(0x60), _MALLEABILITY_THRESHOLD_PLUS_ONE)
+                    ), // Address of `ecrecover`.
+                    0x00, // Start of input.
+                    0x80, // Size of input.
+                    0x40, // Start of output.
+                    0x20 // Size of output.
+                )
+            )
+            mstore(0x60, 0) // Restore the zero slot.
+            // `returndatasize()` will be `0x20` upon success, and `0x00` otherwise.
+            result := mload(xor(0x60, returndatasize()))
+            mstore(0x40, m) // Restore the free memory pointer.
+        }
+    }
+
+    /// @dev Recovers the signer's address from a message digest `hash`,
+    /// and the `signature`.
+    ///
+    /// This function does NOT accept EIP-2098 short form signatures.
+    /// Use `recover(bytes32 hash, bytes32 r, bytes32 vs)` for EIP-2098
+    /// short form signatures instead.
+    function tryRecoverCalldata(bytes32 hash, bytes calldata signature)
+        internal
+        view
+        returns (address result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let m := mload(0x40) // Cache the free memory pointer.
+            mstore(0x00, hash)
+            mstore(0x20, byte(0, calldataload(add(signature.offset, 0x40)))) // `v`.
+            calldatacopy(0x40, signature.offset, 0x40) // Copy `r` and `s`.
+            pop(
+                staticcall(
+                    gas(), // Amount of gas left for the transaction.
+                    and(
+                        // If the signature is exactly 65 bytes in length.
+                        eq(signature.length, 65),
+                        // If `s` in lower half order, such that the signature is not malleable.
+                        lt(mload(0x60), _MALLEABILITY_THRESHOLD_PLUS_ONE)
+                    ), // Address of `ecrecover`.
+                    0x00, // Start of input.
+                    0x80, // Size of input.
+                    0x40, // Start of output.
+                    0x20 // Size of output.
+                )
+            )
+            mstore(0x60, 0) // Restore the zero slot.
+            // `returndatasize()` will be `0x20` upon success, and `0x00` otherwise.
+            result := mload(xor(0x60, returndatasize()))
+            mstore(0x40, m) // Restore the free memory pointer.
+        }
+    }
+
+    /// @dev Recovers the signer's address from a message digest `hash`,
+    /// and the EIP-2098 short form signature defined by `r` and `vs`.
+    ///
+    /// This function only accepts EIP-2098 short form signatures.
+    /// See: https://eips.ethereum.org/EIPS/eip-2098
+    function tryRecover(bytes32 hash, bytes32 r, bytes32 vs)
+        internal
+        view
+        returns (address result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let m := mload(0x40) // Cache the free memory pointer.
+            mstore(0x00, hash)
+            mstore(0x20, add(shr(255, vs), 27)) // `v`.
+            mstore(0x40, r)
+            mstore(0x60, shr(1, shl(1, vs))) // `s`.
+            pop(
+                staticcall(
+                    gas(), // Amount of gas left for the transaction.
+                    // If `s` in lower half order, such that the signature is not malleable.
+                    lt(mload(0x60), _MALLEABILITY_THRESHOLD_PLUS_ONE), // Address of `ecrecover`.
+                    0x00, // Start of input.
+                    0x80, // Size of input.
+                    0x40, // Start of output.
+                    0x20 // Size of output.
+                )
+            )
+            mstore(0x60, 0) // Restore the zero slot.
+            // `returndatasize()` will be `0x20` upon success, and `0x00` otherwise.
+            result := mload(xor(0x60, returndatasize()))
+            mstore(0x40, m) // Restore the free memory pointer.
+        }
+    }
+
+    /// @dev Recovers the signer's address from a message digest `hash`,
+    /// and the signature defined by `v`, `r`, `s`.
+    function tryRecover(bytes32 hash, uint8 v, bytes32 r, bytes32 s)
+        internal
+        view
+        returns (address result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let m := mload(0x40) // Cache the free memory pointer.
+            mstore(0x00, hash)
+            mstore(0x20, and(v, 0xff))
+            mstore(0x40, r)
+            mstore(0x60, s)
+            pop(
+                staticcall(
+                    gas(), // Amount of gas left for the transaction.
+                    // If `s` in lower half order, such that the signature is not malleable.
+                    lt(s, _MALLEABILITY_THRESHOLD_PLUS_ONE), // Address of `ecrecover`.
+                    0x00, // Start of input.
+                    0x80, // Size of input.
+                    0x40, // Start of output.
+                    0x20 // Size of output.
+                )
+            )
+            mstore(0x60, 0) // Restore the zero slot.
+            // `returndatasize()` will be `0x20` upon success, and `0x00` otherwise.
+            result := mload(xor(0x60, returndatasize()))
+            mstore(0x40, m) // Restore the free memory pointer.
+        }
+    }
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                     HASHING OPERATIONS                     */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev Returns an Ethereum Signed Message, created from a `hash`.
+    /// This produces a hash corresponding to the one signed with the
+    /// [`eth_sign`](https://eth.wiki/json-rpc/API#eth_sign)
+    /// JSON-RPC method as part of EIP-191.
+    function toEthSignedMessageHash(bytes32 hash) internal pure returns (bytes32 result) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            mstore(0x20, hash) // Store into scratch space for keccak256.
+            mstore(0x00, "\x00\x00\x00\x00\x19Ethereum Signed Message:\n32") // 28 bytes.
+            result := keccak256(0x04, 0x3c) // `32 * 2 - (32 - 28) = 60 = 0x3c`.
+        }
+    }
+
+    /// @dev Returns an Ethereum Signed Message, created from `s`.
+    /// This produces a hash corresponding to the one signed with the
+    /// [`eth_sign`](https://eth.wiki/json-rpc/API#eth_sign)
+    /// JSON-RPC method as part of EIP-191.
+    /// Note: Supports lengths of `s` up to 999999 bytes.
+    function toEthSignedMessageHash(bytes memory s) internal pure returns (bytes32 result) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let sLength := mload(s)
+            let o := 0x20
+            mstore(o, "\x19Ethereum Signed Message:\n") // 26 bytes, zero-right-padded.
+            mstore(0x00, 0x00)
+            // Convert the `s.length` to ASCII decimal representation: `base10(s.length)`.
+            for { let temp := sLength } 1 {} {
+                o := sub(o, 1)
+                mstore8(o, add(48, mod(temp, 10)))
+                temp := div(temp, 10)
+                if iszero(temp) { break }
+            }
+            let n := sub(0x3a, o) // Header length: `26 + 32 - o`.
+            // Throw an out-of-offset error (consumes all gas) if the header exceeds 32 bytes.
+            returndatacopy(returndatasize(), returndatasize(), gt(n, 0x20))
+            mstore(s, or(mload(0x00), mload(n))) // Temporarily store the header.
+            result := keccak256(add(s, sub(0x20, n)), add(n, sLength))
+            mstore(s, sLength) // Restore the length.
+        }
+    }
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                   EMPTY CALLDATA HELPERS                   */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev Returns an empty calldata bytes.
+    function emptySignature() internal pure returns (bytes calldata signature) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            signature.length := 0
+        }
+    }
+}
+
+
+
+// ============================================================
+// FILE: solady/src/utils/EIP712.sol
+// ============================================================
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.4;
+
+/// @notice Contract for EIP-712 typed structured data hashing and signing.
+/// @author Solady (https://github.com/vectorized/solady/blob/main/src/utils/EIP712.sol)
+/// @author Modified from Solbase (https://github.com/Sol-DAO/solbase/blob/main/src/utils/EIP712.sol)
+/// @author Modified from OpenZeppelin (https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/utils/cryptography/EIP712.sol)
+/// Note, this implementation:
+/// - Uses `address(this)` for the `verifyingContract` field.
+/// - Does NOT use the optional EIP-712 salt.
+/// - Does NOT use any EIP-712 extensions.
+/// This is for simplicity and to save gas.
+/// If you need to customize, please fork / modify accordingly.
+abstract contract EIP712 {
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                  CONSTANTS AND IMMUTABLES                  */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev `keccak256("EIP712Domain(string name,string version,uint256 chainId,address verifyingContract)")`.
+    bytes32 internal constant _DOMAIN_TYPEHASH =
+        0x8b73c3c69bb8fe3d512ecc4cf759cc79239f7b179b0ffacaa9a75d522b39400f;
+
+    address private immutable _cachedThis;
+    uint256 private immutable _cachedChainId;
+    bytes32 private immutable _cachedNameHash;
+    bytes32 private immutable _cachedVersionHash;
+    bytes32 private immutable _cachedDomainSeparator;
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                        CONSTRUCTOR                         */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev Cache the hashes for cheaper runtime gas costs.
+    /// In the case of upgradeable contracts (i.e. proxies),
+    /// or if the chain id changes due to a hard fork,
+    /// the domain separator will be seamlessly calculated on-the-fly.
+    constructor() {
+        _cachedThis = address(this);
+        _cachedChainId = block.chainid;
+
+        (string memory name, string memory version) = _domainNameAndVersion();
+        bytes32 nameHash = keccak256(bytes(name));
+        bytes32 versionHash = keccak256(bytes(version));
+        _cachedNameHash = nameHash;
+        _cachedVersionHash = versionHash;
+
+        bytes32 separator;
+        /// @solidity memory-safe-assembly
+        assembly {
+            let m := mload(0x40) // Load the free memory pointer.
+            mstore(m, _DOMAIN_TYPEHASH)
+            mstore(add(m, 0x20), nameHash)
+            mstore(add(m, 0x40), versionHash)
+            mstore(add(m, 0x60), chainid())
+            mstore(add(m, 0x80), address())
+            separator := keccak256(m, 0xa0)
+        }
+        _cachedDomainSeparator = separator;
+    }
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                   FUNCTIONS TO OVERRIDE                    */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev Please override this function to return the domain name and version.
+    /// ```
+    ///     function _domainNameAndVersion()
+    ///         internal
+    ///         pure
+    ///         virtual
+    ///         returns (string memory name, string memory version)
+    ///     {
+    ///         name = "Solady";
+    ///         version = "1";
+    ///     }
+    /// ```
+    function _domainNameAndVersion()
+        internal
+        pure
+        virtual
+        returns (string memory name, string memory version);
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                     HASHING OPERATIONS                     */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev Returns the EIP-712 domain separator.
+    function _domainSeparator() internal view virtual returns (bytes32 separator) {
+        separator = _cachedDomainSeparator;
+        if (_cachedDomainSeparatorInvalidated()) {
+            separator = _buildDomainSeparator();
+        }
+    }
+
+    /// @dev Returns the hash of the fully encoded EIP-712 message for this domain,
+    /// given `structHash`, as defined in
+    /// https://eips.ethereum.org/EIPS/eip-712#definition-of-hashstruct.
+    ///
+    /// The hash can be used together with {ECDSA-recover} to obtain the signer of a message:
+    /// ```
+    ///     bytes32 digest = _hashTypedData(keccak256(abi.encode(
+    ///         keccak256("Mail(address to,string contents)"),
+    ///         mailTo,
+    ///         keccak256(bytes(mailContents))
+    ///     )));
+    ///     address signer = ECDSA.recover(digest, signature);
+    /// ```
+    function _hashTypedData(bytes32 structHash) internal view virtual returns (bytes32 digest) {
+        bytes32 separator = _cachedDomainSeparator;
+        if (_cachedDomainSeparatorInvalidated()) {
+            separator = _buildDomainSeparator();
+        }
+        /// @solidity memory-safe-assembly
+        assembly {
+            // Compute the digest.
+            mstore(0x00, 0x1901000000000000) // Store "\x19\x01".
+            mstore(0x1a, separator) // Store the domain separator.
+            mstore(0x3a, structHash) // Store the struct hash.
+            digest := keccak256(0x18, 0x42)
+            // Restore the part of the free memory slot that was overwritten.
+            mstore(0x3a, 0)
+        }
+    }
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                    EIP-5267 OPERATIONS                     */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev See: https://eips.ethereum.org/EIPS/eip-5267
+    function eip712Domain()
+        public
+        view
+        virtual
+        returns (
+            bytes1 fields,
+            string memory name,
+            string memory version,
+            uint256 chainId,
+            address verifyingContract,
+            bytes32 salt,
+            uint256[] memory extensions
+        )
+    {
+        fields = hex"0f"; // `0b01111`.
+        (name, version) = _domainNameAndVersion();
+        chainId = block.chainid;
+        verifyingContract = address(this);
+        salt = salt; // `bytes32(0)`.
+        extensions = extensions; // `new uint256[](0)`.
+    }
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                      PRIVATE HELPERS                       */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev Returns the EIP-712 domain separator.
+    function _buildDomainSeparator() private view returns (bytes32 separator) {
+        bytes32 nameHash = _cachedNameHash;
+        bytes32 versionHash = _cachedVersionHash;
+        /// @solidity memory-safe-assembly
+        assembly {
+            let m := mload(0x40) // Load the free memory pointer.
+            mstore(m, _DOMAIN_TYPEHASH)
+            mstore(add(m, 0x20), nameHash)
+            mstore(add(m, 0x40), versionHash)
+            mstore(add(m, 0x60), chainid())
+            mstore(add(m, 0x80), address())
+            separator := keccak256(m, 0xa0)
+        }
+    }
+
+    /// @dev Returns if the cached domain separator has been invalidated.
+    function _cachedDomainSeparatorInvalidated() private view returns (bool result) {
+        uint256 cachedChainId = _cachedChainId;
+        address cachedThis = _cachedThis;
+        /// @solidity memory-safe-assembly
+        assembly {
+            result := iszero(and(eq(chainid(), cachedChainId), eq(address(), cachedThis)))
+        }
+    }
+}
+
+
+
+// ============================================================
+// FILE: solady/src/utils/ERC1967FactoryConstants.sol
+// ============================================================
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.4;
+
+/// @notice The address and bytecode of the canonical ERC1967Factory deployment.
+/// @author Solady (https://github.com/vectorized/solady/blob/main/src/utils/ERC1967FactoryLib.sol)
+/// @author jtriley-eth (https://github.com/jtriley-eth/minimum-viable-proxy)
+///
+/// @dev The canonical ERC1967Factory is deployed permissionlessly via
+/// 0age's ImmutableCreate2Factory located at 0x0000000000FFe8B47B3e2130213B802212439497.
+///
+/// `ADDRESS = immutableCreate2Factory.safeCreate2(SALT, INITCODE)`
+///
+/// If the canonical ERC1967Factory has not been deployed on your EVM chain of choice,
+/// please feel free to deploy via 0age's ImmutableCreate2Factory.
+///
+/// If 0age's ImmutableCreate2Factory has not been deployed on your EVM chain of choice,
+/// please refer to 0age's ImmutableCreate2Factory deployment instructions at:
+/// https://github.com/ProjectOpenSea/seaport/blob/main/docs/Deployment.md
+///
+/// Contract verification can be done either via command line or block explorers like Etherscan.
+/// The simplest and most reliable way is via block explorer with single file input.
+library ERC1967FactoryConstants {
+    /// @dev The canonical ERC1967Factory address for EVM chains.
+    address internal constant ADDRESS = 0x0000000000006396FF2a80c067f99B3d2Ab4Df24;
+
+    /// @dev The canonical ERC1967Factory bytecode for EVM chains.
+    /// Useful for forge tests:
+    /// `vm.etch(ADDRESS, BYTECODE)`.
+    bytes internal constant BYTECODE =
+        hex"6080604052600436106100b15760003560e01c8063545e7c611161006957806399a88ec41161004e57806399a88ec41461019d578063a97b90d5146101b0578063db4c545e146101c357600080fd5b8063545e7c61146101775780639623609d1461018a57600080fd5b80633729f9221161009a5780633729f922146101315780634314f120146101445780635414dff01461015757600080fd5b80631acfd02a146100b65780632abbef15146100d8575b600080fd5b3480156100c257600080fd5b506100d66100d1366004610604565b6101e6565b005b3480156100e457600080fd5b506101076100f3366004610637565b30600c908152600091909152602090205490565b60405173ffffffffffffffffffffffffffffffffffffffff90911681526020015b60405180910390f35b61010761013f366004610652565b610237565b6101076101523660046106d7565b61024e565b34801561016357600080fd5b50610107610172366004610738565b610267565b610107610185366004610604565b61029a565b6100d66101983660046106d7565b6102af565b6100d66101ab366004610604565b61035f565b6101076101be366004610751565b610370565b3480156101cf57600080fd5b506101d86103a9565b604051908152602001610128565b30600c52816000526020600c2033815414610209576382b429006000526004601cfd5b81905580827f7e644d79422f17c01e4894b5f4f588d331ebfa28653d42ae832dc59e38c9798f600080a35050565b60006102468484843685610370565b949350505050565b600061025e8585838087876103c2565b95945050505050565b6000806102726103a9565b905060ff600053806035523060601b6001528260155260556000209150600060355250919050565b60006102a88383368461024e565b9392505050565b30600c5283600052336020600c2054146102d1576382b429006000526004601cfd5b6040518381527f360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc602082015281836040830137600080836040018334895af1610331573d610327576355299b496000526004601cfd5b3d6000803e3d6000fd5b5082847f5d611f318680d00598bb735d61bacf0c514c6b50e1e5ad30040a4df2b12791c7600080a350505050565b61036c82823660006102af565b5050565b60008360601c33148460601c151761039057632f6348366000526004601cfd5b61039f868686600187876103c2565b9695505050505050565b6000806103b461049c565b608960139091012092915050565b6000806103cd61049c565b90508480156103e757866089601384016000f592506103f3565b6089601383016000f092505b50816104075763301164256000526004601cfd5b8781527f360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc602082015282846040830137600080846040018334865af161045a573d6103275763301164256000526004601cfd5b30600c5281600052866020600c20558688837fc95935a66d15e0da5e412aca0ad27ae891d20b2fb91cf3994b6a3bf2b8178082600080a4509695505050505050565b6040513060701c801561054257666052573d6000fd607b8301527f3d356020355560408036111560525736038060403d373d3d355af43d6000803e60748301527f3735a920a3ca505d382bbc545af43d6000803e6052573d6000fd5b3d6000f35b60548301527f14605757363d3d37363d7f360894a13ba1a3210667c828492db98dca3e2076cc60348301523060148301526c607f3d8160093d39f33d3d337382525090565b66604c573d6000fd60758301527f3d3560203555604080361115604c5736038060403d373d3d355af43d6000803e606e8301527f3735a920a3ca505d382bbc545af43d6000803e604c573d6000fd5b3d6000f35b604e8301527f14605157363d3d37363d7f360894a13ba1a3210667c828492db98dca3e2076cc602e83015230600e8301526c60793d8160093d39f33d3d336d82525090565b803573ffffffffffffffffffffffffffffffffffffffff811681146105ff57600080fd5b919050565b6000806040838503121561061757600080fd5b610620836105db565b915061062e602084016105db565b90509250929050565b60006020828403121561064957600080fd5b6102a8826105db565b60008060006060848603121561066757600080fd5b610670846105db565b925061067e602085016105db565b9150604084013590509250925092565b60008083601f8401126106a057600080fd5b50813567ffffffffffffffff8111156106b857600080fd5b6020830191508360208285010111156106d057600080fd5b9250929050565b600080600080606085870312156106ed57600080fd5b6106f6856105db565b9350610704602086016105db565b9250604085013567ffffffffffffffff81111561072057600080fd5b61072c8782880161068e565b95989497509550505050565b60006020828403121561074a57600080fd5b5035919050565b60008060008060006080868803121561076957600080fd5b610772866105db565b9450610780602087016105db565b935060408601359250606086013567ffffffffffffffff8111156107a357600080fd5b6107af8882890161068e565b96999598509396509294939250505056fea26469706673582212200ac7c3ccbc2d311c48bf5465b021542e0e306fe3c462c060ba6a3d2f81ff6c5f64736f6c63430008130033";
+
+    /// @dev The initcode used to deploy the canonical ERC1967Factory.
+    bytes internal constant INITCODE = abi.encodePacked(
+        hex"608060405234801561001057600080fd5b506107f6806100206000396000f3fe", BYTECODE
+    );
+
+    /// @dev For deterministic deployment via 0age's ImmutableCreate2Factory.
+    bytes32 internal constant SALT =
+        0x0000000000000000000000000000000000000000e75e4f228818c80007508f33;
+}
+
+
+
+// ============================================================
+// FILE: solady/src/utils/LibString.sol
+// ============================================================
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.4;
+
+/// @notice Library for converting numbers into strings and other string operations.
+/// @author Solady (https://github.com/vectorized/solady/blob/main/src/utils/LibString.sol)
+/// @author Modified from Solmate (https://github.com/transmissions11/solmate/blob/main/src/utils/LibString.sol)
+library LibString {
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                        CUSTOM ERRORS                       */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev The `length` of the output is too small to contain all the hex digits.
+    error HexLengthInsufficient();
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                         CONSTANTS                          */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev The constant returned when the `search` is not found in the string.
+    uint256 internal constant NOT_FOUND = type(uint256).max;
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                     DECIMAL OPERATIONS                     */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev Returns the base 10 decimal representation of `value`.
+    function toString(uint256 value) internal pure returns (string memory str) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            // The maximum value of a uint256 contains 78 digits (1 byte per digit), but
+            // we allocate 0xa0 bytes to keep the free memory pointer 32-byte word aligned.
+            // We will need 1 word for the trailing zeros padding, 1 word for the length,
+            // and 3 words for a maximum of 78 digits.
+            str := add(mload(0x40), 0x80)
+            // Update the free memory pointer to allocate.
+            mstore(0x40, add(str, 0x20))
+            // Zeroize the slot after the string.
+            mstore(str, 0)
+
+            // Cache the end of the memory to calculate the length later.
+            let end := str
+
+            let w := not(0) // Tsk.
+            // We write the string from rightmost digit to leftmost digit.
+            // The following is essentially a do-while loop that also handles the zero case.
+            for { let temp := value } 1 {} {
+                str := add(str, w) // `sub(str, 1)`.
+                // Write the character to the pointer.
+                // The ASCII index of the '0' character is 48.
+                mstore8(str, add(48, mod(temp, 10)))
+                // Keep dividing `temp` until zero.
+                temp := div(temp, 10)
+                if iszero(temp) { break }
+            }
+
+            let length := sub(end, str)
+            // Move the pointer 32 bytes leftwards to make room for the length.
+            str := sub(str, 0x20)
+            // Store the length.
+            mstore(str, length)
+        }
+    }
+
+    /// @dev Returns the base 10 decimal representation of `value`.
+    function toString(int256 value) internal pure returns (string memory str) {
+        if (value >= 0) {
+            return toString(uint256(value));
+        }
+        unchecked {
+            str = toString(uint256(-value));
+        }
+        /// @solidity memory-safe-assembly
+        assembly {
+            // We still have some spare memory space on the left,
+            // as we have allocated 3 words (96 bytes) for up to 78 digits.
+            let length := mload(str) // Load the string length.
+            mstore(str, 0x2d) // Store the '-' character.
+            str := sub(str, 1) // Move back the string pointer by a byte.
+            mstore(str, add(length, 1)) // Update the string length.
+        }
+    }
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                   HEXADECIMAL OPERATIONS                   */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev Returns the hexadecimal representation of `value`,
+    /// left-padded to an input length of `length` bytes.
+    /// The output is prefixed with "0x" encoded using 2 hexadecimal digits per byte,
+    /// giving a total length of `length * 2 + 2` bytes.
+    /// Reverts if `length` is too small for the output to contain all the digits.
+    function toHexString(uint256 value, uint256 length) internal pure returns (string memory str) {
+        str = toHexStringNoPrefix(value, length);
+        /// @solidity memory-safe-assembly
+        assembly {
+            let strLength := add(mload(str), 2) // Compute the length.
+            mstore(str, 0x3078) // Write the "0x" prefix.
+            str := sub(str, 2) // Move the pointer.
+            mstore(str, strLength) // Write the length.
+        }
+    }
+
+    /// @dev Returns the hexadecimal representation of `value`,
+    /// left-padded to an input length of `length` bytes.
+    /// The output is prefixed with "0x" encoded using 2 hexadecimal digits per byte,
+    /// giving a total length of `length * 2` bytes.
+    /// Reverts if `length` is too small for the output to contain all the digits.
+    function toHexStringNoPrefix(uint256 value, uint256 length)
+        internal
+        pure
+        returns (string memory str)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            // We need 0x20 bytes for the trailing zeros padding, `length * 2` bytes
+            // for the digits, 0x02 bytes for the prefix, and 0x20 bytes for the length.
+            // We add 0x20 to the total and round down to a multiple of 0x20.
+            // (0x20 + 0x20 + 0x02 + 0x20) = 0x62.
+            str := add(mload(0x40), and(add(shl(1, length), 0x42), not(0x1f)))
+            // Allocate the memory.
+            mstore(0x40, add(str, 0x20))
+            // Zeroize the slot after the string.
+            mstore(str, 0)
+
+            // Cache the end to calculate the length later.
+            let end := str
+            // Store "0123456789abcdef" in scratch space.
+            mstore(0x0f, 0x30313233343536373839616263646566)
+
+            let start := sub(str, add(length, length))
+            let w := not(1) // Tsk.
+            let temp := value
+            // We write the string from rightmost digit to leftmost digit.
+            // The following is essentially a do-while loop that also handles the zero case.
+            for {} 1 {} {
+                str := add(str, w) // `sub(str, 2)`.
+                mstore8(add(str, 1), mload(and(temp, 15)))
+                mstore8(str, mload(and(shr(4, temp), 15)))
+                temp := shr(8, temp)
+                if iszero(xor(str, start)) { break }
+            }
+
+            if temp {
+                // Store the function selector of `HexLengthInsufficient()`.
+                mstore(0x00, 0x2194895a)
+                // Revert with (offset, size).
+                revert(0x1c, 0x04)
+            }
+
+            // Compute the string's length.
+            let strLength := sub(end, str)
+            // Move the pointer and write the length.
+            str := sub(str, 0x20)
+            mstore(str, strLength)
+        }
+    }
+
+    /// @dev Returns the hexadecimal representation of `value`.
+    /// The output is prefixed with "0x" and encoded using 2 hexadecimal digits per byte.
+    /// As address are 20 bytes long, the output will left-padded to have
+    /// a length of `20 * 2 + 2` bytes.
+    function toHexString(uint256 value) internal pure returns (string memory str) {
+        str = toHexStringNoPrefix(value);
+        /// @solidity memory-safe-assembly
+        assembly {
+            let strLength := add(mload(str), 2) // Compute the length.
+            mstore(str, 0x3078) // Write the "0x" prefix.
+            str := sub(str, 2) // Move the pointer.
+            mstore(str, strLength) // Write the length.
+        }
+    }
+
+    /// @dev Returns the hexadecimal representation of `value`.
+    /// The output is encoded using 2 hexadecimal digits per byte.
+    /// As address are 20 bytes long, the output will left-padded to have
+    /// a length of `20 * 2` bytes.
+    function toHexStringNoPrefix(uint256 value) internal pure returns (string memory str) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            // We need 0x20 bytes for the trailing zeros padding, 0x20 bytes for the length,
+            // 0x02 bytes for the prefix, and 0x40 bytes for the digits.
+            // The next multiple of 0x20 above (0x20 + 0x20 + 0x02 + 0x40) is 0xa0.
+            str := add(mload(0x40), 0x80)
+            // Allocate the memory.
+            mstore(0x40, add(str, 0x20))
+            // Zeroize the slot after the string.
+            mstore(str, 0)
+
+            // Cache the end to calculate the length later.
+            let end := str
+            // Store "0123456789abcdef" in scratch space.
+            mstore(0x0f, 0x30313233343536373839616263646566)
+
+            let w := not(1) // Tsk.
+            // We write the string from rightmost digit to leftmost digit.
+            // The following is essentially a do-while loop that also handles the zero case.
+            for { let temp := value } 1 {} {
+                str := add(str, w) // `sub(str, 2)`.
+                mstore8(add(str, 1), mload(and(temp, 15)))
+                mstore8(str, mload(and(shr(4, temp), 15)))
+                temp := shr(8, temp)
+                if iszero(temp) { break }
+            }
+
+            // Compute the string's length.
+            let strLength := sub(end, str)
+            // Move the pointer and write the length.
+            str := sub(str, 0x20)
+            mstore(str, strLength)
+        }
+    }
+
+    /// @dev Returns the hexadecimal representation of `value`.
+    /// The output is prefixed with "0x", encoded using 2 hexadecimal digits per byte,
+    /// and the alphabets are capitalized conditionally according to
+    /// https://eips.ethereum.org/EIPS/eip-55
+    function toHexStringChecksummed(address value) internal pure returns (string memory str) {
+        str = toHexString(value);
+        /// @solidity memory-safe-assembly
+        assembly {
+            let mask := shl(6, div(not(0), 255)) // `0b010000000100000000 ...`
+            let o := add(str, 0x22)
+            let hashed := and(keccak256(o, 40), mul(34, mask)) // `0b10001000 ... `
+            let t := shl(240, 136) // `0b10001000 << 240`
+            for { let i := 0 } 1 {} {
+                mstore(add(i, i), mul(t, byte(i, hashed)))
+                i := add(i, 1)
+                if eq(i, 20) { break }
+            }
+            mstore(o, xor(mload(o), shr(1, and(mload(0x00), and(mload(o), mask)))))
+            o := add(o, 0x20)
+            mstore(o, xor(mload(o), shr(1, and(mload(0x20), and(mload(o), mask)))))
+        }
+    }
+
+    /// @dev Returns the hexadecimal representation of `value`.
+    /// The output is prefixed with "0x" and encoded using 2 hexadecimal digits per byte.
+    function toHexString(address value) internal pure returns (string memory str) {
+        str = toHexStringNoPrefix(value);
+        /// @solidity memory-safe-assembly
+        assembly {
+            let strLength := add(mload(str), 2) // Compute the length.
+            mstore(str, 0x3078) // Write the "0x" prefix.
+            str := sub(str, 2) // Move the pointer.
+            mstore(str, strLength) // Write the length.
+        }
+    }
+
+    /// @dev Returns the hexadecimal representation of `value`.
+    /// The output is encoded using 2 hexadecimal digits per byte.
+    function toHexStringNoPrefix(address value) internal pure returns (string memory str) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            str := mload(0x40)
+
+            // Allocate the memory.
+            // We need 0x20 bytes for the trailing zeros padding, 0x20 bytes for the length,
+            // 0x02 bytes for the prefix, and 0x28 bytes for the digits.
+            // The next multiple of 0x20 above (0x20 + 0x20 + 0x02 + 0x28) is 0x80.
+            mstore(0x40, add(str, 0x80))
+
+            // Store "0123456789abcdef" in scratch space.
+            mstore(0x0f, 0x30313233343536373839616263646566)
+
+            str := add(str, 2)
+            mstore(str, 40)
+
+            let o := add(str, 0x20)
+            mstore(add(o, 40), 0)
+
+            value := shl(96, value)
+
+            // We write the string from rightmost digit to leftmost digit.
+            // The following is essentially a do-while loop that also handles the zero case.
+            for { let i := 0 } 1 {} {
+                let p := add(o, add(i, i))
+                let temp := byte(i, value)
+                mstore8(add(p, 1), mload(and(temp, 15)))
+                mstore8(p, mload(shr(4, temp)))
+                i := add(i, 1)
+                if eq(i, 20) { break }
+            }
+        }
+    }
+
+    /// @dev Returns the hex encoded string from the raw bytes.
+    /// The output is encoded using 2 hexadecimal digits per byte.
+    function toHexString(bytes memory raw) internal pure returns (string memory str) {
+        str = toHexStringNoPrefix(raw);
+        /// @solidity memory-safe-assembly
+        assembly {
+            let strLength := add(mload(str), 2) // Compute the length.
+            mstore(str, 0x3078) // Write the "0x" prefix.
+            str := sub(str, 2) // Move the pointer.
+            mstore(str, strLength) // Write the length.
+        }
+    }
+
+    /// @dev Returns the hex encoded string from the raw bytes.
+    /// The output is encoded using 2 hexadecimal digits per byte.
+    function toHexStringNoPrefix(bytes memory raw) internal pure returns (string memory str) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let length := mload(raw)
+            str := add(mload(0x40), 2) // Skip 2 bytes for the optional prefix.
+            mstore(str, add(length, length)) // Store the length of the output.
+
+            // Store "0123456789abcdef" in scratch space.
+            mstore(0x0f, 0x30313233343536373839616263646566)
+
+            let o := add(str, 0x20)
+            let end := add(raw, length)
+
+            for {} iszero(eq(raw, end)) {} {
+                raw := add(raw, 1)
+                mstore8(add(o, 1), mload(and(mload(raw), 15)))
+                mstore8(o, mload(and(shr(4, mload(raw)), 15)))
+                o := add(o, 2)
+            }
+            mstore(o, 0) // Zeroize the slot after the string.
+            mstore(0x40, add(o, 0x20)) // Allocate the memory.
+        }
+    }
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                   RUNE STRING OPERATIONS                   */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev Returns the number of UTF characters in the string.
+    function runeCount(string memory s) internal pure returns (uint256 result) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            if mload(s) {
+                mstore(0x00, div(not(0), 255))
+                mstore(0x20, 0x0202020202020202020202020202020202020202020202020303030304040506)
+                let o := add(s, 0x20)
+                let end := add(o, mload(s))
+                for { result := 1 } 1 { result := add(result, 1) } {
+                    o := add(o, byte(0, mload(shr(250, mload(o)))))
+                    if iszero(lt(o, end)) { break }
+                }
+            }
+        }
+    }
+
+    /// @dev Returns if this string is a 7-bit ASCII string.
+    /// (i.e. all characters codes are in [0..127])
+    function is7BitASCII(string memory s) internal pure returns (bool result) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let mask := shl(7, div(not(0), 255))
+            result := 1
+            let n := mload(s)
+            if n {
+                let o := add(s, 0x20)
+                let end := add(o, n)
+                let last := mload(end)
+                mstore(end, 0)
+                for {} 1 {} {
+                    if and(mask, mload(o)) {
+                        result := 0
+                        break
+                    }
+                    o := add(o, 0x20)
+                    if iszero(lt(o, end)) { break }
+                }
+                mstore(end, last)
+            }
+        }
+    }
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                   BYTE STRING OPERATIONS                   */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    // For performance and bytecode compactness, all indices of the following operations
+    // are byte (ASCII) offsets, not UTF character offsets.
+
+    /// @dev Returns `subject` all occurrences of `search` replaced with `replacement`.
+    function replace(string memory subject, string memory search, string memory replacement)
+        internal
+        pure
+        returns (string memory result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let subjectLength := mload(subject)
+            let searchLength := mload(search)
+            let replacementLength := mload(replacement)
+
+            subject := add(subject, 0x20)
+            search := add(search, 0x20)
+            replacement := add(replacement, 0x20)
+            result := add(mload(0x40), 0x20)
+
+            let subjectEnd := add(subject, subjectLength)
+            if iszero(gt(searchLength, subjectLength)) {
+                let subjectSearchEnd := add(sub(subjectEnd, searchLength), 1)
+                let h := 0
+                if iszero(lt(searchLength, 0x20)) { h := keccak256(search, searchLength) }
+                let m := shl(3, sub(0x20, and(searchLength, 0x1f)))
+                let s := mload(search)
+                for {} 1 {} {
+                    let t := mload(subject)
+                    // Whether the first `searchLength % 32` bytes of
+                    // `subject` and `search` matches.
+                    if iszero(shr(m, xor(t, s))) {
+                        if h {
+                            if iszero(eq(keccak256(subject, searchLength), h)) {
+                                mstore(result, t)
+                                result := add(result, 1)
+                                subject := add(subject, 1)
+                                if iszero(lt(subject, subjectSearchEnd)) { break }
+                                continue
+                            }
+                        }
+                        // Copy the `replacement` one word at a time.
+                        for { let o := 0 } 1 {} {
+                            mstore(add(result, o), mload(add(replacement, o)))
+                            o := add(o, 0x20)
+                            if iszero(lt(o, replacementLength)) { break }
+                        }
+                        result := add(result, replacementLength)
+                        subject := add(subject, searchLength)
+                        if searchLength {
+                            if iszero(lt(subject, subjectSearchEnd)) { break }
+                            continue
+                        }
+                    }
+                    mstore(result, t)
+                    result := add(result, 1)
+                    subject := add(subject, 1)
+                    if iszero(lt(subject, subjectSearchEnd)) { break }
+                }
+            }
+
+            let resultRemainder := result
+            result := add(mload(0x40), 0x20)
+            let k := add(sub(resultRemainder, result), sub(subjectEnd, subject))
+            // Copy the rest of the string one word at a time.
+            for {} lt(subject, subjectEnd) {} {
+                mstore(resultRemainder, mload(subject))
+                resultRemainder := add(resultRemainder, 0x20)
+                subject := add(subject, 0x20)
+            }
+            result := sub(result, 0x20)
+            let last := add(add(result, 0x20), k) // Zeroize the slot after the string.
+            mstore(last, 0)
+            mstore(0x40, add(last, 0x20)) // Allocate the memory.
+            mstore(result, k) // Store the length.
+        }
+    }
+
+    /// @dev Returns the byte index of the first location of `search` in `subject`,
+    /// searching from left to right, starting from `from`.
+    /// Returns `NOT_FOUND` (i.e. `type(uint256).max`) if the `search` is not found.
+    function indexOf(string memory subject, string memory search, uint256 from)
+        internal
+        pure
+        returns (uint256 result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            for { let subjectLength := mload(subject) } 1 {} {
+                if iszero(mload(search)) {
+                    if iszero(gt(from, subjectLength)) {
+                        result := from
+                        break
+                    }
+                    result := subjectLength
+                    break
+                }
+                let searchLength := mload(search)
+                let subjectStart := add(subject, 0x20)
+
+                result := not(0) // Initialize to `NOT_FOUND`.
+
+                subject := add(subjectStart, from)
+                let end := add(sub(add(subjectStart, subjectLength), searchLength), 1)
+
+                let m := shl(3, sub(0x20, and(searchLength, 0x1f)))
+                let s := mload(add(search, 0x20))
+
+                if iszero(and(lt(subject, end), lt(from, subjectLength))) { break }
+
+                if iszero(lt(searchLength, 0x20)) {
+                    for { let h := keccak256(add(search, 0x20), searchLength) } 1 {} {
+                        if iszero(shr(m, xor(mload(subject), s))) {
+                            if eq(keccak256(subject, searchLength), h) {
+                                result := sub(subject, subjectStart)
+                                break
+                            }
+                        }
+                        subject := add(subject, 1)
+                        if iszero(lt(subject, end)) { break }
+                    }
+                    break
+                }
+                for {} 1 {} {
+                    if iszero(shr(m, xor(mload(subject), s))) {
+                        result := sub(subject, subjectStart)
+                        break
+                    }
+                    subject := add(subject, 1)
+                    if iszero(lt(subject, end)) { break }
+                }
+                break
+            }
+        }
+    }
+
+    /// @dev Returns the byte index of the first location of `search` in `subject`,
+    /// searching from left to right.
+    /// Returns `NOT_FOUND` (i.e. `type(uint256).max`) if the `search` is not found.
+    function indexOf(string memory subject, string memory search)
+        internal
+        pure
+        returns (uint256 result)
+    {
+        result = indexOf(subject, search, 0);
+    }
+
+    /// @dev Returns the byte index of the first location of `search` in `subject`,
+    /// searching from right to left, starting from `from`.
+    /// Returns `NOT_FOUND` (i.e. `type(uint256).max`) if the `search` is not found.
+    function lastIndexOf(string memory subject, string memory search, uint256 from)
+        internal
+        pure
+        returns (uint256 result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            for {} 1 {} {
+                result := not(0) // Initialize to `NOT_FOUND`.
+                let searchLength := mload(search)
+                if gt(searchLength, mload(subject)) { break }
+                let w := result
+
+                let fromMax := sub(mload(subject), searchLength)
+                if iszero(gt(fromMax, from)) { from := fromMax }
+
+                let end := add(add(subject, 0x20), w)
+                subject := add(add(subject, 0x20), from)
+                if iszero(gt(subject, end)) { break }
+                // As this function is not too often used,
+                // we shall simply use keccak256 for smaller bytecode size.
+                for { let h := keccak256(add(search, 0x20), searchLength) } 1 {} {
+                    if eq(keccak256(subject, searchLength), h) {
+                        result := sub(subject, add(end, 1))
+                        break
+                    }
+                    subject := add(subject, w) // `sub(subject, 1)`.
+                    if iszero(gt(subject, end)) { break }
+                }
+                break
+            }
+        }
+    }
+
+    /// @dev Returns the byte index of the first location of `search` in `subject`,
+    /// searching from right to left.
+    /// Returns `NOT_FOUND` (i.e. `type(uint256).max`) if the `search` is not found.
+    function lastIndexOf(string memory subject, string memory search)
+        internal
+        pure
+        returns (uint256 result)
+    {
+        result = lastIndexOf(subject, search, uint256(int256(-1)));
+    }
+
+    /// @dev Returns whether `subject` starts with `search`.
+    function startsWith(string memory subject, string memory search)
+        internal
+        pure
+        returns (bool result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let searchLength := mload(search)
+            // Just using keccak256 directly is actually cheaper.
+            // forgefmt: disable-next-item
+            result := and(
+                iszero(gt(searchLength, mload(subject))),
+                eq(
+                    keccak256(add(subject, 0x20), searchLength),
+                    keccak256(add(search, 0x20), searchLength)
+                )
+            )
+        }
+    }
+
+    /// @dev Returns whether `subject` ends with `search`.
+    function endsWith(string memory subject, string memory search)
+        internal
+        pure
+        returns (bool result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let searchLength := mload(search)
+            let subjectLength := mload(subject)
+            // Whether `search` is not longer than `subject`.
+            let withinRange := iszero(gt(searchLength, subjectLength))
+            // Just using keccak256 directly is actually cheaper.
+            // forgefmt: disable-next-item
+            result := and(
+                withinRange,
+                eq(
+                    keccak256(
+                        // `subject + 0x20 + max(subjectLength - searchLength, 0)`.
+                        add(add(subject, 0x20), mul(withinRange, sub(subjectLength, searchLength))),
+                        searchLength
+                    ),
+                    keccak256(add(search, 0x20), searchLength)
+                )
+            )
+        }
+    }
+
+    /// @dev Returns `subject` repeated `times`.
+    function repeat(string memory subject, uint256 times)
+        internal
+        pure
+        returns (string memory result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let subjectLength := mload(subject)
+            if iszero(or(iszero(times), iszero(subjectLength))) {
+                subject := add(subject, 0x20)
+                result := mload(0x40)
+                let output := add(result, 0x20)
+                for {} 1 {} {
+                    // Copy the `subject` one word at a time.
+                    for { let o := 0 } 1 {} {
+                        mstore(add(output, o), mload(add(subject, o)))
+                        o := add(o, 0x20)
+                        if iszero(lt(o, subjectLength)) { break }
+                    }
+                    output := add(output, subjectLength)
+                    times := sub(times, 1)
+                    if iszero(times) { break }
+                }
+                mstore(output, 0) // Zeroize the slot after the string.
+                let resultLength := sub(output, add(result, 0x20))
+                mstore(result, resultLength) // Store the length.
+                // Allocate the memory.
+                mstore(0x40, add(result, add(resultLength, 0x20)))
+            }
+        }
+    }
+
+    /// @dev Returns a copy of `subject` sliced from `start` to `end` (exclusive).
+    /// `start` and `end` are byte offsets.
+    function slice(string memory subject, uint256 start, uint256 end)
+        internal
+        pure
+        returns (string memory result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let subjectLength := mload(subject)
+            if iszero(gt(subjectLength, end)) { end := subjectLength }
+            if iszero(gt(subjectLength, start)) { start := subjectLength }
+            if lt(start, end) {
+                result := mload(0x40)
+                let resultLength := sub(end, start)
+                mstore(result, resultLength)
+                subject := add(subject, start)
+                let w := not(0x1f)
+                // Copy the `subject` one word at a time, backwards.
+                for { let o := and(add(resultLength, 0x1f), w) } 1 {} {
+                    mstore(add(result, o), mload(add(subject, o)))
+                    o := add(o, w) // `sub(o, 0x20)`.
+                    if iszero(o) { break }
+                }
+                // Zeroize the slot after the string.
+                mstore(add(add(result, 0x20), resultLength), 0)
+                // Allocate memory for the length and the bytes,
+                // rounded up to a multiple of 32.
+                mstore(0x40, add(result, and(add(resultLength, 0x3f), w)))
+            }
+        }
+    }
+
+    /// @dev Returns a copy of `subject` sliced from `start` to the end of the string.
+    /// `start` is a byte offset.
+    function slice(string memory subject, uint256 start)
+        internal
+        pure
+        returns (string memory result)
+    {
+        result = slice(subject, start, uint256(int256(-1)));
+    }
+
+    /// @dev Returns all the indices of `search` in `subject`.
+    /// The indices are byte offsets.
+    function indicesOf(string memory subject, string memory search)
+        internal
+        pure
+        returns (uint256[] memory result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let subjectLength := mload(subject)
+            let searchLength := mload(search)
+
+            if iszero(gt(searchLength, subjectLength)) {
+                subject := add(subject, 0x20)
+                search := add(search, 0x20)
+                result := add(mload(0x40), 0x20)
+
+                let subjectStart := subject
+                let subjectSearchEnd := add(sub(add(subject, subjectLength), searchLength), 1)
+                let h := 0
+                if iszero(lt(searchLength, 0x20)) { h := keccak256(search, searchLength) }
+                let m := shl(3, sub(0x20, and(searchLength, 0x1f)))
+                let s := mload(search)
+                for {} 1 {} {
+                    let t := mload(subject)
+                    // Whether the first `searchLength % 32` bytes of
+                    // `subject` and `search` matches.
+                    if iszero(shr(m, xor(t, s))) {
+                        if h {
+                            if iszero(eq(keccak256(subject, searchLength), h)) {
+                                subject := add(subject, 1)
+                                if iszero(lt(subject, subjectSearchEnd)) { break }
+                                continue
+                            }
+                        }
+                        // Append to `result`.
+                        mstore(result, sub(subject, subjectStart))
+                        result := add(result, 0x20)
+                        // Advance `subject` by `searchLength`.
+                        subject := add(subject, searchLength)
+                        if searchLength {
+                            if iszero(lt(subject, subjectSearchEnd)) { break }
+                            continue
+                        }
+                    }
+                    subject := add(subject, 1)
+                    if iszero(lt(subject, subjectSearchEnd)) { break }
+                }
+                let resultEnd := result
+                // Assign `result` to the free memory pointer.
+                result := mload(0x40)
+                // Store the length of `result`.
+                mstore(result, shr(5, sub(resultEnd, add(result, 0x20))))
+                // Allocate memory for result.
+                // We allocate one more word, so this array can be recycled for {split}.
+                mstore(0x40, add(resultEnd, 0x20))
+            }
+        }
+    }
+
+    /// @dev Returns a arrays of strings based on the `delimiter` inside of the `subject` string.
+    function split(string memory subject, string memory delimiter)
+        internal
+        pure
+        returns (string[] memory result)
+    {
+        uint256[] memory indices = indicesOf(subject, delimiter);
+        /// @solidity memory-safe-assembly
+        assembly {
+            let w := not(0x1f)
+            let indexPtr := add(indices, 0x20)
+            let indicesEnd := add(indexPtr, shl(5, add(mload(indices), 1)))
+            mstore(add(indicesEnd, w), mload(subject))
+            mstore(indices, add(mload(indices), 1))
+            let prevIndex := 0
+            for {} 1 {} {
+                let index := mload(indexPtr)
+                mstore(indexPtr, 0x60)
+                if iszero(eq(index, prevIndex)) {
+                    let element := mload(0x40)
+                    let elementLength := sub(index, prevIndex)
+                    mstore(element, elementLength)
+                    // Copy the `subject` one word at a time, backwards.
+                    for { let o := and(add(elementLength, 0x1f), w) } 1 {} {
+                        mstore(add(element, o), mload(add(add(subject, prevIndex), o)))
+                        o := add(o, w) // `sub(o, 0x20)`.
+                        if iszero(o) { break }
+                    }
+                    // Zeroize the slot after the string.
+                    mstore(add(add(element, 0x20), elementLength), 0)
+                    // Allocate memory for the length and the bytes,
+                    // rounded up to a multiple of 32.
+                    mstore(0x40, add(element, and(add(elementLength, 0x3f), w)))
+                    // Store the `element` into the array.
+                    mstore(indexPtr, element)
+                }
+                prevIndex := add(index, mload(delimiter))
+                indexPtr := add(indexPtr, 0x20)
+                if iszero(lt(indexPtr, indicesEnd)) { break }
+            }
+            result := indices
+            if iszero(mload(delimiter)) {
+                result := add(indices, 0x20)
+                mstore(result, sub(mload(indices), 2))
+            }
+        }
+    }
+
+    /// @dev Returns a concatenated string of `a` and `b`.
+    /// Cheaper than `string.concat()` and does not de-align the free memory pointer.
+    function concat(string memory a, string memory b)
+        internal
+        pure
+        returns (string memory result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let w := not(0x1f)
+            result := mload(0x40)
+            let aLength := mload(a)
+            // Copy `a` one word at a time, backwards.
+            for { let o := and(add(mload(a), 0x20), w) } 1 {} {
+                mstore(add(result, o), mload(add(a, o)))
+                o := add(o, w) // `sub(o, 0x20)`.
+                if iszero(o) { break }
+            }
+            let bLength := mload(b)
+            let output := add(result, mload(a))
+            // Copy `b` one word at a time, backwards.
+            for { let o := and(add(bLength, 0x20), w) } 1 {} {
+                mstore(add(output, o), mload(add(b, o)))
+                o := add(o, w) // `sub(o, 0x20)`.
+                if iszero(o) { break }
+            }
+            let totalLength := add(aLength, bLength)
+            let last := add(add(result, 0x20), totalLength)
+            // Zeroize the slot after the string.
+            mstore(last, 0)
+            // Stores the length.
+            mstore(result, totalLength)
+            // Allocate memory for the length and the bytes,
+            // rounded up to a multiple of 32.
+            mstore(0x40, and(add(last, 0x1f), w))
+        }
+    }
+
+    /// @dev Returns a copy of the string in either lowercase or UPPERCASE.
+    /// WARNING! This function is only compatible with 7-bit ASCII strings.
+    function toCase(string memory subject, bool toUpper)
+        internal
+        pure
+        returns (string memory result)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let length := mload(subject)
+            if length {
+                result := add(mload(0x40), 0x20)
+                subject := add(subject, 1)
+                let flags := shl(add(70, shl(5, toUpper)), 0x3ffffff)
+                let w := not(0)
+                for { let o := length } 1 {} {
+                    o := add(o, w)
+                    let b := and(0xff, mload(add(subject, o)))
+                    mstore8(add(result, o), xor(b, and(shr(b, flags), 0x20)))
+                    if iszero(o) { break }
+                }
+                result := mload(0x40)
+                mstore(result, length) // Store the length.
+                let last := add(add(result, 0x20), length)
+                mstore(last, 0) // Zeroize the slot after the string.
+                mstore(0x40, add(last, 0x20)) // Allocate the memory.
+            }
+        }
+    }
+
+    /// @dev Returns a lowercased copy of the string.
+    /// WARNING! This function is only compatible with 7-bit ASCII strings.
+    function lower(string memory subject) internal pure returns (string memory result) {
+        result = toCase(subject, false);
+    }
+
+    /// @dev Returns an UPPERCASED copy of the string.
+    /// WARNING! This function is only compatible with 7-bit ASCII strings.
+    function upper(string memory subject) internal pure returns (string memory result) {
+        result = toCase(subject, true);
+    }
+
+    /// @dev Escapes the string to be used within HTML tags.
+    function escapeHTML(string memory s) internal pure returns (string memory result) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            for {
+                let end := add(s, mload(s))
+                result := add(mload(0x40), 0x20)
+                // Store the bytes of the packed offsets and strides into the scratch space.
+                // `packed = (stride << 5) | offset`. Max offset is 20. Max stride is 6.
+                mstore(0x1f, 0x900094)
+                mstore(0x08, 0xc0000000a6ab)
+                // Store "&quot;&amp;&#39;&lt;&gt;" into the scratch space.
+                mstore(0x00, shl(64, 0x2671756f743b26616d703b262333393b266c743b2667743b))
+            } iszero(eq(s, end)) {} {
+                s := add(s, 1)
+                let c := and(mload(s), 0xff)
+                // Not in `["\"","'","&","<",">"]`.
+                if iszero(and(shl(c, 1), 0x500000c400000000)) {
+                    mstore8(result, c)
+                    result := add(result, 1)
+                    continue
+                }
+                let t := shr(248, mload(c))
+                mstore(result, mload(and(t, 0x1f)))
+                result := add(result, shr(5, t))
+            }
+            let last := result
+            mstore(last, 0) // Zeroize the slot after the string.
+            result := mload(0x40)
+            mstore(result, sub(last, add(result, 0x20))) // Store the length.
+            mstore(0x40, add(last, 0x20)) // Allocate the memory.
+        }
+    }
+
+    /// @dev Escapes the string to be used within double-quotes in a JSON.
+    function escapeJSON(string memory s) internal pure returns (string memory result) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            for {
+                let end := add(s, mload(s))
+                result := add(mload(0x40), 0x20)
+                // Store "\\u0000" in scratch space.
+                // Store "0123456789abcdef" in scratch space.
+                // Also, store `{0x08:"b", 0x09:"t", 0x0a:"n", 0x0c:"f", 0x0d:"r"}`.
+                // into the scratch space.
+                mstore(0x15, 0x5c75303030303031323334353637383961626364656662746e006672)
+                // Bitmask for detecting `["\"","\\"]`.
+                let e := or(shl(0x22, 1), shl(0x5c, 1))
+            } iszero(eq(s, end)) {} {
+                s := add(s, 1)
+                let c := and(mload(s), 0xff)
+                if iszero(lt(c, 0x20)) {
+                    if iszero(and(shl(c, 1), e)) {
+                        // Not in `["\"","\\"]`.
+                        mstore8(result, c)
+                        result := add(result, 1)
+                        continue
+                    }
+                    mstore8(result, 0x5c) // "\\".
+                    mstore8(add(result, 1), c)
+                    result := add(result, 2)
+                    continue
+                }
+                if iszero(and(shl(c, 1), 0x3700)) {
+                    // Not in `["\b","\t","\n","\f","\d"]`.
+                    mstore8(0x1d, mload(shr(4, c))) // Hex value.
+                    mstore8(0x1e, mload(and(c, 15))) // Hex value.
+                    mstore(result, mload(0x19)) // "\\u00XX".
+                    result := add(result, 6)
+                    continue
+                }
+                mstore8(result, 0x5c) // "\\".
+                mstore8(add(result, 1), mload(add(c, 8)))
+                result := add(result, 2)
+            }
+            let last := result
+            mstore(last, 0) // Zeroize the slot after the string.
+            result := mload(0x40)
+            mstore(result, sub(last, add(result, 0x20))) // Store the length.
+            mstore(0x40, add(last, 0x20)) // Allocate the memory.
+        }
+    }
+
+    /// @dev Returns whether `a` equals `b`.
+    function eq(string memory a, string memory b) internal pure returns (bool result) {
+        assembly {
+            result := eq(keccak256(add(a, 0x20), mload(a)), keccak256(add(b, 0x20), mload(b)))
+        }
+    }
+
+    /// @dev Packs a single string with its length into a single word.
+    /// Returns `bytes32(0)` if the length is zero or greater than 31.
+    function packOne(string memory a) internal pure returns (bytes32 result) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            // We don't need to zero right pad the string,
+            // since this is our own custom non-standard packing scheme.
+            result :=
+                mul(
+                    // Load the length and the bytes.
+                    mload(add(a, 0x1f)),
+                    // `length != 0 && length < 32`. Abuses underflow.
+                    // Assumes that the length is valid and within the block gas limit.
+                    lt(sub(mload(a), 1), 0x1f)
+                )
+        }
+    }
+
+    /// @dev Unpacks a string packed using {packOne}.
+    /// Returns the empty string if `packed` is `bytes32(0)`.
+    /// If `packed` is not an output of {packOne}, the output behaviour is undefined.
+    function unpackOne(bytes32 packed) internal pure returns (string memory result) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            // Grab the free memory pointer.
+            result := mload(0x40)
+            // Allocate 2 words (1 for the length, 1 for the bytes).
+            mstore(0x40, add(result, 0x40))
+            // Zeroize the length slot.
+            mstore(result, 0)
+            // Store the length and bytes.
+            mstore(add(result, 0x1f), packed)
+            // Right pad with zeroes.
+            mstore(add(add(result, 0x20), mload(result)), 0)
+        }
+    }
+
+    /// @dev Packs two strings with their lengths into a single word.
+    /// Returns `bytes32(0)` if combined length is zero or greater than 30.
+    function packTwo(string memory a, string memory b) internal pure returns (bytes32 result) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let aLength := mload(a)
+            // We don't need to zero right pad the strings,
+            // since this is our own custom non-standard packing scheme.
+            result :=
+                mul(
+                    // Load the length and the bytes of `a` and `b`.
+                    or(
+                        shl(shl(3, sub(0x1f, aLength)), mload(add(a, aLength))),
+                        mload(sub(add(b, 0x1e), aLength))
+                    ),
+                    // `totalLength != 0 && totalLength < 31`. Abuses underflow.
+                    // Assumes that the lengths are valid and within the block gas limit.
+                    lt(sub(add(aLength, mload(b)), 1), 0x1e)
+                )
+        }
+    }
+
+    /// @dev Unpacks strings packed using {packTwo}.
+    /// Returns the empty strings if `packed` is `bytes32(0)`.
+    /// If `packed` is not an output of {packTwo}, the output behaviour is undefined.
+    function unpackTwo(bytes32 packed)
+        internal
+        pure
+        returns (string memory resultA, string memory resultB)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            // Grab the free memory pointer.
+            resultA := mload(0x40)
+            resultB := add(resultA, 0x40)
+            // Allocate 2 words for each string (1 for the length, 1 for the byte). Total 4 words.
+            mstore(0x40, add(resultB, 0x40))
+            // Zeroize the length slots.
+            mstore(resultA, 0)
+            mstore(resultB, 0)
+            // Store the lengths and bytes.
+            mstore(add(resultA, 0x1f), packed)
+            mstore(add(resultB, 0x1f), mload(add(add(resultA, 0x20), mload(resultA))))
+            // Right pad with zeroes.
+            mstore(add(add(resultA, 0x20), mload(resultA)), 0)
+            mstore(add(add(resultB, 0x20), mload(resultB)), 0)
+        }
+    }
+
+    /// @dev Directly returns `a` without copying.
+    function directReturn(string memory a) internal pure {
+        assembly {
+            // Assumes that the string does not start from the scratch space.
+            let retStart := sub(a, 0x20)
+            let retSize := add(mload(a), 0x40)
+            // Right pad with zeroes. Just in case the string is produced
+            // by a method that doesn't zero right pad.
+            mstore(add(retStart, retSize), 0)
+            // Store the return offset.
+            mstore(retStart, 0x20)
+            // End the transaction, returning the string.
+            return(retStart, retSize)
+        }
+    }
+}
+
+
+
+// ============================================================
+// FILE: solady/src/utils/SafeTransferLib.sol
+// ============================================================
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.4;
+
+/// @notice Safe ETH and ERC20 transfer library that gracefully handles missing return values.
+/// @author Solady (https://github.com/vectorized/solady/blob/main/src/utils/SafeTransferLib.sol)
+/// @author Modified from Solmate (https://github.com/transmissions11/solmate/blob/main/src/utils/SafeTransferLib.sol)
+///
+/// @dev Note:
+/// - For ETH transfers, please use `forceSafeTransferETH` for gas griefing protection.
+/// - For ERC20s, this implementation won't check that a token has code,
+/// responsibility is delegated to the caller.
+library SafeTransferLib {
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                       CUSTOM ERRORS                        */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev The ETH transfer has failed.
+    error ETHTransferFailed();
+
+    /// @dev The ERC20 `transferFrom` has failed.
+    error TransferFromFailed();
+
+    /// @dev The ERC20 `transfer` has failed.
+    error TransferFailed();
+
+    /// @dev The ERC20 `approve` has failed.
+    error ApproveFailed();
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                         CONSTANTS                          */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev Suggested gas stipend for contract receiving ETH
+    /// that disallows any storage writes.
+    uint256 internal constant _GAS_STIPEND_NO_STORAGE_WRITES = 2300;
+
+    /// @dev Suggested gas stipend for contract receiving ETH to perform a few
+    /// storage reads and writes, but low enough to prevent griefing.
+    /// Multiply by a small constant (e.g. 2), if needed.
+    uint256 internal constant _GAS_STIPEND_NO_GRIEF = 100000;
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                       ETH OPERATIONS                       */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev Sends `amount` (in wei) ETH to `to`.
+    /// Reverts upon failure.
+    ///
+    /// Note: This implementation does NOT protect against gas griefing.
+    /// Please use `forceSafeTransferETH` for gas griefing protection.
+    function safeTransferETH(address to, uint256 amount) internal {
+        /// @solidity memory-safe-assembly
+        assembly {
+            // Transfer the ETH and check if it succeeded or not.
+            if iszero(call(gas(), to, amount, 0, 0, 0, 0)) {
+                // Store the function selector of `ETHTransferFailed()`.
+                mstore(0x00, 0xb12d13eb)
+                // Revert with (offset, size).
+                revert(0x1c, 0x04)
+            }
+        }
+    }
+
+    /// @dev Force sends `amount` (in wei) ETH to `to`, with a `gasStipend`.
+    /// The `gasStipend` can be set to a low enough value to prevent
+    /// storage writes or gas griefing.
+    ///
+    /// If sending via the normal procedure fails, force sends the ETH by
+    /// creating a temporary contract which uses `SELFDESTRUCT` to force send the ETH.
+    ///
+    /// Reverts if the current contract has insufficient balance.
+    function forceSafeTransferETH(address to, uint256 amount, uint256 gasStipend) internal {
+        /// @solidity memory-safe-assembly
+        assembly {
+            // If insufficient balance, revert.
+            if lt(selfbalance(), amount) {
+                // Store the function selector of `ETHTransferFailed()`.
+                mstore(0x00, 0xb12d13eb)
+                // Revert with (offset, size).
+                revert(0x1c, 0x04)
+            }
+            // Transfer the ETH and check if it succeeded or not.
+            if iszero(call(gasStipend, to, amount, 0, 0, 0, 0)) {
+                mstore(0x00, to) // Store the address in scratch space.
+                mstore8(0x0b, 0x73) // Opcode `PUSH20`.
+                mstore8(0x20, 0xff) // Opcode `SELFDESTRUCT`.
+                // We can directly use `SELFDESTRUCT` in the contract creation.
+                // Compatible with `SENDALL`: https://eips.ethereum.org/EIPS/eip-4758
+                if iszero(create(amount, 0x0b, 0x16)) {
+                    // To coerce gas estimation to provide enough gas for the `create` above.
+                    if iszero(gt(gas(), 1000000)) { revert(0, 0) }
+                }
+            }
+        }
+    }
+
+    /// @dev Force sends `amount` (in wei) ETH to `to`, with a gas stipend
+    /// equal to `_GAS_STIPEND_NO_GRIEF`. This gas stipend is a reasonable default
+    /// for 99% of cases and can be overridden with the three-argument version of this
+    /// function if necessary.
+    ///
+    /// If sending via the normal procedure fails, force sends the ETH by
+    /// creating a temporary contract which uses `SELFDESTRUCT` to force send the ETH.
+    ///
+    /// Reverts if the current contract has insufficient balance.
+    function forceSafeTransferETH(address to, uint256 amount) internal {
+        // Manually inlined because the compiler doesn't inline functions with branches.
+        /// @solidity memory-safe-assembly
+        assembly {
+            // If insufficient balance, revert.
+            if lt(selfbalance(), amount) {
+                // Store the function selector of `ETHTransferFailed()`.
+                mstore(0x00, 0xb12d13eb)
+                // Revert with (offset, size).
+                revert(0x1c, 0x04)
+            }
+            // Transfer the ETH and check if it succeeded or not.
+            if iszero(call(_GAS_STIPEND_NO_GRIEF, to, amount, 0, 0, 0, 0)) {
+                mstore(0x00, to) // Store the address in scratch space.
+                mstore8(0x0b, 0x73) // Opcode `PUSH20`.
+                mstore8(0x20, 0xff) // Opcode `SELFDESTRUCT`.
+                // We can directly use `SELFDESTRUCT` in the contract creation.
+                // Compatible with `SENDALL`: https://eips.ethereum.org/EIPS/eip-4758
+                if iszero(create(amount, 0x0b, 0x16)) {
+                    // To coerce gas estimation to provide enough gas for the `create` above.
+                    if iszero(gt(gas(), 1000000)) { revert(0, 0) }
+                }
+            }
+        }
+    }
+
+    /// @dev Sends `amount` (in wei) ETH to `to`, with a `gasStipend`.
+    /// The `gasStipend` can be set to a low enough value to prevent
+    /// storage writes or gas griefing.
+    ///
+    /// Simply use `gasleft()` for `gasStipend` if you don't need a gas stipend.
+    ///
+    /// Note: Does NOT revert upon failure.
+    /// Returns whether the transfer of ETH is successful instead.
+    function trySafeTransferETH(address to, uint256 amount, uint256 gasStipend)
+        internal
+        returns (bool success)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            // Transfer the ETH and check if it succeeded or not.
+            success := call(gasStipend, to, amount, 0, 0, 0, 0)
+        }
+    }
+
+    /*´:°•.°+.*•´.*:˚.°*.˚•´.°:°•.°•.*•´.*:˚.°*.˚•´.°:°•.°+.*•´.*:*/
+    /*                      ERC20 OPERATIONS                      */
+    /*.•°:°.´+˚.*°.˚:*.´•*.+°.•°:´*.´•*.•°.•°:°.´:•˚°.*°.˚:*.´+°.•*/
+
+    /// @dev Sends `amount` of ERC20 `token` from `from` to `to`.
+    /// Reverts upon failure.
+    ///
+    /// The `from` account must have at least `amount` approved for
+    /// the current contract to manage.
+    function safeTransferFrom(address token, address from, address to, uint256 amount) internal {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let m := mload(0x40) // Cache the free memory pointer.
+
+            mstore(0x60, amount) // Store the `amount` argument.
+            mstore(0x40, to) // Store the `to` argument.
+            mstore(0x2c, shl(96, from)) // Store the `from` argument.
+            // Store the function selector of `transferFrom(address,address,uint256)`.
+            mstore(0x0c, 0x23b872dd000000000000000000000000)
+
+            if iszero(
+                and( // The arguments of `and` are evaluated from right to left.
+                    // Set success to whether the call reverted, if not we check it either
+                    // returned exactly 1 (can't just be non-zero data), or had no return data.
+                    or(eq(mload(0x00), 1), iszero(returndatasize())),
+                    call(gas(), token, 0, 0x1c, 0x64, 0x00, 0x20)
+                )
+            ) {
+                // Store the function selector of `TransferFromFailed()`.
+                mstore(0x00, 0x7939f424)
+                // Revert with (offset, size).
+                revert(0x1c, 0x04)
+            }
+
+            mstore(0x60, 0) // Restore the zero slot to zero.
+            mstore(0x40, m) // Restore the free memory pointer.
+        }
+    }
+
+    /// @dev Sends all of ERC20 `token` from `from` to `to`.
+    /// Reverts upon failure.
+    ///
+    /// The `from` account must have their entire balance approved for
+    /// the current contract to manage.
+    function safeTransferAllFrom(address token, address from, address to)
+        internal
+        returns (uint256 amount)
+    {
+        /// @solidity memory-safe-assembly
+        assembly {
+            let m := mload(0x40) // Cache the free memory pointer.
+
+            mstore(0x40, to) // Store the `to` argument.
+            mstore(0x2c, shl(96, from)) // Store the `from` argument.
+            // Store the function selector of `balanceOf(address)`.
+            mstore(0x0c, 0x70a08231000000000000000000000000)
+            if iszero(
+                and( // The arguments of `and` are evaluated from right to left.
+                    gt(returndatasize(), 0x1f), // At least 32 bytes returned.
+                    staticcall(gas(), token, 0x1c, 0x24, 0x60, 0x20)
+                )
+            ) {
+                // Store the function selector of `TransferFromFailed()`.
+                mstore(0x00, 0x7939f424)
+                // Revert with (offset, size).
+                revert(0x1c, 0x04)
+            }
+
+            // Store the function selector of `transferFrom(address,address,uint256)`.
+            mstore(0x00, 0x23b872dd)
+            // The `amount` argument is already written to the memory word at 0x60.
+            amount := mload(0x60)
+
+            if iszero(
+                and( // The arguments of `and` are evaluated from right to left.
+                    // Set success to whether the call reverted, if not we check it either
+                    // returned exactly 1 (can't just be non-zero data), or had no return data.
+                    or(eq(mload(0x00), 1), iszero(returndatasize())),
+                    call(gas(), token, 0, 0x1c, 0x64, 0x00, 0x20)
+                )
+            ) {
+                // Store the function selector of `TransferFromFailed()`.
+                mstore(0x00, 0x7939f424)
+                // Revert with (offset, size).
+                revert(0x1c, 0x04)
+            }
+
+            mstore(0x60, 0) // Restore the zero slot to zero.
+            mstore(0x40, m) // Restore the free memory pointer.
+        }
+    }
+
+    /// @dev Sends `amount` of ERC20 `token` from the current contract to `to`.
+    /// Reverts upon failure.
+    function safeTransfer(address token, address to, uint256 amount) internal {
+        /// @solidity memory-safe-assembly
+        assembly {
+            mstore(0x14, to) // Store the `to` argument.
+            mstore(0x34, amount) // Store the `amount` argument.
+            // Store the function selector of `transfer(address,uint256)`.
+            mstore(0x00, 0xa9059cbb000000000000000000000000)
+
+            if iszero(
+                and( // The arguments of `and` are evaluated from right to left.
+                    // Set success to whether the call reverted, if not we check it either
+                    // returned exactly 1 (can't just be non-zero data), or had no return data.
+                    or(eq(mload(0x00), 1), iszero(returndatasize())),
+                    call(gas(), token, 0, 0x10, 0x44, 0x00, 0x20)
+                )
+            ) {
+                // Store the function selector of `TransferFailed()`.
+                mstore(0x00, 0x90b8ec18)
+                // Revert with (offset, size).
+                revert(0x1c, 0x04)
+            }
+            // Restore the part of the free memory pointer that was overwritten.
+            mstore(0x34, 0)
+        }
+    }
+
+    /// @dev Sends all of ERC20 `token` from the current contract to `to`.
+    /// Reverts upon failure.
+    function safeTransferAll(address token, address to) internal returns (uint256 amount) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            mstore(0x00, 0x70a08231) // Store the function selector of `balanceOf(address)`.
+            mstore(0x20, address()) // Store the address of the current contract.
+            if iszero(
+                and( // The arguments of `and` are evaluated from right to left.
+                    gt(returndatasize(), 0x1f), // At least 32 bytes returned.
+                    staticcall(gas(), token, 0x1c, 0x24, 0x34, 0x20)
+                )
+            ) {
+                // Store the function selector of `TransferFailed()`.
+                mstore(0x00, 0x90b8ec18)
+                // Revert with (offset, size).
+                revert(0x1c, 0x04)
+            }
+
+            mstore(0x14, to) // Store the `to` argument.
+            // The `amount` argument is already written to the memory word at 0x34.
+            amount := mload(0x34)
+            // Store the function selector of `transfer(address,uint256)`.
+            mstore(0x00, 0xa9059cbb000000000000000000000000)
+
+            if iszero(
+                and( // The arguments of `and` are evaluated from right to left.
+                    // Set success to whether the call reverted, if not we check it either
+                    // returned exactly 1 (can't just be non-zero data), or had no return data.
+                    or(eq(mload(0x00), 1), iszero(returndatasize())),
+                    call(gas(), token, 0, 0x10, 0x44, 0x00, 0x20)
+                )
+            ) {
+                // Store the function selector of `TransferFailed()`.
+                mstore(0x00, 0x90b8ec18)
+                // Revert with (offset, size).
+                revert(0x1c, 0x04)
+            }
+            // Restore the part of the free memory pointer that was overwritten.
+            mstore(0x34, 0)
+        }
+    }
+
+    /// @dev Sets `amount` of ERC20 `token` for `to` to manage on behalf of the current contract.
+    /// Reverts upon failure.
+    function safeApprove(address token, address to, uint256 amount) internal {
+        /// @solidity memory-safe-assembly
+        assembly {
+            mstore(0x14, to) // Store the `to` argument.
+            mstore(0x34, amount) // Store the `amount` argument.
+            // Store the function selector of `approve(address,uint256)`.
+            mstore(0x00, 0x095ea7b3000000000000000000000000)
+
+            if iszero(
+                and( // The arguments of `and` are evaluated from right to left.
+                    // Set success to whether the call reverted, if not we check it either
+                    // returned exactly 1 (can't just be non-zero data), or had no return data.
+                    or(eq(mload(0x00), 1), iszero(returndatasize())),
+                    call(gas(), token, 0, 0x10, 0x44, 0x00, 0x20)
+                )
+            ) {
+                // Store the function selector of `ApproveFailed()`.
+                mstore(0x00, 0x3e3f8f73)
+                // Revert with (offset, size).
+                revert(0x1c, 0x04)
+            }
+            // Restore the part of the free memory pointer that was overwritten.
+            mstore(0x34, 0)
+        }
+    }
+
+    /// @dev Returns the amount of ERC20 `token` owned by `account`.
+    /// Returns zero if the `token` does not exist.
+    function balanceOf(address token, address account) internal view returns (uint256 amount) {
+        /// @solidity memory-safe-assembly
+        assembly {
+            mstore(0x14, account) // Store the `account` argument.
+            // Store the function selector of `balanceOf(address)`.
+            mstore(0x00, 0x70a08231000000000000000000000000)
+            amount :=
+                mul(
+                    mload(0x20),
+                    and( // The arguments of `and` are evaluated from right to left.
+                        gt(returndatasize(), 0x1f), // At least 32 bytes returned.
+                        staticcall(gas(), token, 0x10, 0x24, 0x20, 0x20)
+                    )
+                )
+        }
+    }
+}

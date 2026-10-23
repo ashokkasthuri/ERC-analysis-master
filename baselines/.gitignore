@@ -1,0 +1,6 @@
+venvs/
+**/__pycache__/
+*.pyc
+.DS_Store
+tools/Siguard/siguard.egg-info/
+tools/Siguard/Data/ecrecover_1000/

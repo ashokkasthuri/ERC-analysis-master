@@ -1,0 +1,2981 @@
+{
+  "corpus_dir": "<corpus-root>/smart-contract-data-source/etherscan_verified_sources/avalanche/verified_sources/2026",
+  "files": 475,
+  "elapsed_s": 0.38158130645751953,
+  "label_scheme": "R1-R9",
+  "summary": {
+    "analysed_files": 475,
+    "replay_risk_candidates": 23,
+    "candidate_rate_pct": 4.84,
+    "rule_observations": {
+      "R1": 0,
+      "R2": 4,
+      "R3": 2,
+      "R4": 0,
+      "R5": 0,
+      "R6": 0,
+      "R7": 3,
+      "R8": 14,
+      "R9": 0
+    },
+    "class_observations": {
+      "C1 Domain Separation": 0,
+      "C2 Chain Binding": 6,
+      "C3 Verifier Binding": 3,
+      "C4 Domain Freshness": 14,
+      "C5 Logical Domain": 0
+    }
+  },
+  "results": [
+    {
+      "file": "0x0000000044de9306b161dde8d58682054e70c766_UniversalSigValidator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x000000732c68dc7d14ae652cccbeaac791832e58_Stage7702Module.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x000000b33fe4fb9d999dd684f79b110731c3d000_OrderReactor.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0000b1c0790e5a28293276c320d2b95d651dbad6_K1MeeValidator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0000b1c0b95da04652c1919667d1dcc14f46f62b_Nexus.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x000ecfa392ecdefee6e2a5c095d39b7a32f1e000_Cosigner.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0019a1ae6375b861bc1836b2e32aade3d12f966f_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x00f2018a068d248a11476c04838b6aaab2afc74e_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x01234ba22cbbedea9700dcb96c598c9b46d72d40_ROY_ST_savUSD_V2_ExecutorModule.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x01aceab580776785083c5e8823cf0aab37874d1b_YetiVault010.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x01cb6dec5d1ba2d58d865a147c9846d8285429b7_Disperse.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x03a2f00936d1c79012e08569c89e6230205d2261_ATTNLaunchpad.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x03cb1d003aca1120d9454b304fa21553c7c2bbde_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0416deef310477dd5b3f9329d5b871ddab51e65b_tESTKAT.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x04a3d0fef909cf841d37bbfe60c15cac080cdadf_Token.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x057c92bd351f01573d6ca9dfe23035f1b7aa9147_FrxSocialAccount.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x067a5a5ef07791f84a02b3ca82072be01b0a3c5d_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x06a2207548c6af83183c03dce5004d6ee128cdfd_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x07f17aaffa19c63b7b3e636717f040db1c745635_XPower.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x08ac1c915d164465ba900f7a885380809096af7b_SettoGaslessRelay.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x09bf31345f8cf7f214094d61991220dd879f05af_LZMultiCall.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0a91110675a565fcab93150906ddf55c1ef29411_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0c3bca65854e1857c31d273097114006d97563ba_AsyncVault.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0c5f19a01b381926ea42effb750a056fed883a33_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0dd52bfb4cee9a3a4cb14246dc7a24e8ed3a0190_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0df9b7e7573f301a21abdfa07b44790e9a0a0926_OFTExtended.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0e3fdef4d3a5ee543142145a2d8ec36330b60e8c_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0f478e2be4953190bccf05d6ebe73a1729c23254_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0f56a2ae463aa34088e1e01c3e8fc8d2845dee12_V3Migrator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x12005422cf98cbf8e19a164e40c098a08273a6af_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1223369d9fb96aa2e204a82f22123d1522f3b812_StablePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x134081f0569e6cacf6cb1ef63734c496beb3cefc_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x13fc5658b98c8ce79d002d717245663d1a8e0c2e_CommitryCore.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x13fe7bcb6ebbc4c93e51cf59fa75e7f76cfd9589_RoycoJuniorTranche.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x148420a603c292fb05109b52f98d24edb79fb967_CrocodileSwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x14f9fc7b1d56783eddf2ce96429551ee041dfc2d_CARouter.sol",
+      "status": "ok",
+      "rules": [
+        "R2"
+      ],
+      "risk_category": [
+        "missing_chainId"
+      ]
+    },
+    {
+      "file": "0x15474dfd9736d6764149d6b2ea95e744c2c2fa6a_PendleCrossChainSwapHub.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x155384be16fa171e6d97e4136643a9ac31678d04_GeniusDollar.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x166e589ef667db939ec6f210ca8a164f8a71dff0_Aori.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x172bdd65ae84c54c1268f99a9bc53c9dc5171bed_TEsToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x176592c8ed3f2d94ce4c3f1a4cff7d068176ac54_SessionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x17def3c421a4ae470f02ee70401bf85a8a5be5e2_PullerUSDC_AVAX.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1846956fc47760c8eaf4d5a46bcaf28c91dbbde6_SwiftDest.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x18e3e8d56b3fdb9fcdb6d8e4d736c50c9dc17255_PlasmaVaultFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x19b96fad5032904659d5e569c27532170284dfda_ERC1400.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1a109e7ed7808b5b7fd004eb5fb4ab23fd5cf163_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1b2afc2ea925627e29bda32357d40b198054e747_ERC20Plus.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1baf47025aa9fa458043a82fb51470582477a6b8_BloxtelManagerFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1bd887156ffbc602f891c3e3099b37a6dffb2f1d_SablierFactoryMerkleLL.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1c476d7019fab4f4b9d808f78f3899f7688d0a5c_PrintrTelecoin.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1ce96068e69dc63052e95b69fe7faa497da90fbc_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1e1bf2adf28e2e0549ad2474f04f3e1b0de77e9c_MOVETokenOFT.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1ead77c7481526512f4fae77196ce29c7af8f186_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1efe48f03fd02e3164c2467c6965a4bb6ce86bce_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1f50e6979480cf5a9782c3f695a0a839c241e030_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1f51f531e9587b693d33f3aca28235db691fd73f_SUsds.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1f810f5be3460fc2fe8db71c6abe34619c9da690_Lunzy.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x20ac179aca752335f32fc6a1690b3ef8c9cacc69_SpellborneCore.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x20bb9fc900ebdd70d5e50694ffcee77cc723c5cd_GameRegistry.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x212b8f196648118e389e6e26c89b2e0488cbe894_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x217de0ece28a34876cf4f6e2a830a552a1d46b06_RedlineOrbit.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x225a6ea3ee16f97110e76da00a6d800af4231892_AvalancheEscrowFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x23614ed94c202d487eb317dac4501094c8b36141_Token.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x237077f8d945bc2e28643bb2492f6bf8da56e52f_V3Migrator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x2380b90fa2d8beffe0ae363f1b896958751e07a8_BridgeableReceiptToken.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "proxy_stale_domain",
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x23aa0a57546b0b1911d58d92bff7021ff79f88b3_ExchangeHelper.sol",
+      "status": "ok",
+      "rules": [
+        "R7"
+      ],
+      "risk_category": [
+        "dynamic_verifier_param"
+      ]
+    },
+    {
+      "file": "0x24d3ed0f5e5cd3ca6b5bd98c76d23f95a65397a4_CrosschainFacet.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x250b5f96a1e1d986bb2dd3a9ef78fa595c8b7dd3_APower.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x25178b6d9dd487cfca4f75a14f7eea22447ee94c_AvocadoMultisig.sol",
+      "status": "ok",
+      "rules": [
+        "R3"
+      ],
+      "risk_category": [
+        "hardcoded_chainId"
+      ]
+    },
+    {
+      "file": "0x25b45b31fbd19fe3a065cb6bd7131cf7bb852d40_CapyToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x275b6a5a2d252a5d597402a683056bc92a411a9e_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x27e839d5c6acc69d115106ad10679c5ecdced988_SplitterContract.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x2ca8f56ba6302477eb9e47e312db07706befef3c_ShareDebtToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x2df9fb09038c3553b0123bcb8a7f78b07a1d7c12_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x2f497aadebfac76b865d664e6e0a76ccac02f306_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x2fe4d901bf3f50e8daa8d5ba8d9ea112aa1ef690_S2Airdrop.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3164d657da43bb1e1b861d16f985e5f801575b9e_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x327e67bd4344eb48050b19a5d0ecc30a73bddb84_WeightedPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x32be55fa12f0cc45911cc35540fc0fae0f44ecf3_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3304334c759f5f5cbc263419eab792a6a1cccce7_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3375b2ef9c4d2c6434d39bbe5234c5101218500d_OneDeltaComposerAvalanche.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x340c1504a5613edc2d4d5a5cbde1254ff48c2328_DepositRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x356bf39b30c6a908ddc136699c8325855e49581f_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x36bf1a426d6053ee992ee94be37e68cfd5990a2a_V3Migrator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x371f34852e7b68ab15f5db774c421b1df6ca816b_TokenRewardV2.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3734d7284f46037688252b13ef6d88e3ffdf5e1b_Settler.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x37b5bab928d58e97ff82d4d5bdccef181b66455c_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x387a77c3486bc07ea441d7e1b8ba81bcc8dfd993_StablePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x38acd1a1c135275b5cb24b58834657846db23ab5_CARouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x38bf67a894e2b5f9f15b76238748d8e3dd4ef21e_WrappedUniswapV2Pair_USDC_WETH.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x39bb47215ce8380378a5c4947bd81d1f71fdc341_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3a261740a5530dfd778c264898a0e2868587807e_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3aed31291e6a20c95d7ed7a665525f3a6035f4ba_Handoff.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3b16055bba95a36925b02819a07de8ff1f35476f_SwiftDest.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3c4ad337a268ec1a558e658d9497dc8a8ffdb708_DCBVault.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3c6594cc722df7c5517518aca90d04742d37587a_OFTExtended.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3cda7ffbdfe780fa51b02f7c414f895892a5cb9a_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3e23992a9ddda565344404a499c927c8c192a7da_CurveStableSwapNG.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3eb3e20d68b61e709174a1f5df1951b605e167c3_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3eb57e0e4caf61b126e7ace84c8da2a1cbbc6a4f_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3eff3e3fc4d70f4cddeb6131ac631a3a7f22fa36_CARouter.sol",
+      "status": "ok",
+      "rules": [
+        "R2"
+      ],
+      "risk_category": [
+        "missing_chainId"
+      ]
+    },
+    {
+      "file": "0x3f64ed68e4cf48b36fad98b2534ea3719e025127_OFTExtended.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3fa3cd36883814657276fbf92ddf846feb8bdf0e_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4051fa83900cdca1a4c70765c0ced2859ebb6c75_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x407e0ce3ef9d370e00a972cba7344158ed60a6cd_A01.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x408a13a0d87cab18eb205771b1fe2c3dd89cab24_Universal_Voucher.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x40db31826d61d6664891e94cb7a24f82d894c1dc_NFTCollection.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x41016173e9e70c70554ec7a70074c48aee62589e_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x41dba23299d91946f0ca78477b65be5d73c88725_ATokenVault.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x41e0ec641f4c6905419b2cfbd13b00c72c367c55_LBPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x433709009b8330fda32311df1c2afa402ed8d009_EntryPoint.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x45248ab58526f3b694a721db8fd0a1c3bd6b6f5b_Aori.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x457db7cebadaf6a043ace833de95c46e982cedc8_A402Relayer.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x45d9b5002ad673142ecea0d84a9e52484dc0a2e6_Router.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x471ea35f3d692d25ebd111312e7965baacdb21a8_VaultroSettler.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x474eb75961152742948512533895007bae67f567_NFTCollection.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x48314e16049cdf84434e14bf967dfe8437f6669a_V3Migrator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x48e4e7762da7bd3a534ad523dac193d3a0ef7f01_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x49408c381f7c77ec88bcb4fa4de68f5e0ed4e2de_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x497cff03b71c0e28f380265a320f38b326bce3ae_StakedUSHPremainnet.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x49e42faddc43025e3df0b684758743ac6dcc5066_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4a0c4bf665591ce77dc75f2608647ee7275543ba_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4bf9de6ca9597ed3ae581fac2f9b02a2e6702622_SwiftSource.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "proxy_stale_domain",
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x4c5526ad3546819ee86fe3499d997453a3178043_Silo.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4c95f8daa89dc19ea2e49977186400bc5a89b0c1_PlasmaVaultBase.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4ce0743502803d4db1c7eca27346f83f0c8d788f_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4ded9a51028345a1ba3dbf1dbb3b9b6955e7f116_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4e8b87931ea06376546b2bfb45d168d63c421947_CurveStableSwapNG.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4f9ce100eedd22876d80fd89a6dc029abb8bb998_TestAlphaNode.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x50b20884eaeccb4ee00872fa51c49e196f1f8ab5_CurveStableSwapNG.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x51ab297ec849d724342d8f98849c45031df8b4cf_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5273a6b39c41093f6f906f3109cafa15e4b264d6_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x52bcb332731f871143efef7e6a7138b9e05ffc23_TokenTransferLib.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x52d6bc557e2b1a8898c03902fb0039976c4c3016_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5305ec1d146136d020a7d64cb6e6418323498ab1_Vault.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x535795302fc01aa1f93abf640500f32b5923ff19_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x536694bd72aea43efe991bdaa78819e628edc742_CARouter.sol",
+      "status": "ok",
+      "rules": [
+        "R2"
+      ],
+      "risk_category": [
+        "missing_chainId"
+      ]
+    },
+    {
+      "file": "0x548e1c75964df772c1da8992d0086b609460ee78_CurveStableSwapNG.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x54a371c5954e29bdfd2937af8a9a89d3ca7db0ee_Router.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x54abb88ba2a26be0330dbeab64f2a0224380e631_RoycoSeniorTranche.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x557dcdc6d12930e9c9c87811a6b88cace8b6f506_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x55cde53b7dbc24336e34ffe233af8df10f72f0be_AsyncVaultFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x569162aa69ddf704b6fb2c908937ac6e459bcc82_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x57a6f5cd80de31c83c7e927db299ed24ae2d4714_SwiftSource.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "proxy_stale_domain",
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x57e372a732368969a2ecaffc19f747ca557b10ef_SettoPaymentV3.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5851eea6b7f70138e03626fe69f7035fb686b956_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x585aee599e322391d1e904b4df69ad9201b06009_CrosschainFacet.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x589826c2c6255b12df8c804d3da62a1c6b2646df_BraleToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5a1e1cce3c0f823255a688697a90885245b0043f_DepositRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5a816c51cc3129cfeb9ed9e7b919b809872215a2_USATokenPremainnet.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5baed01223a30d605623645800a13c9e3b49f0fb_ReinsureXFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x5bd484dde8db2f79782edbc76f0c3c405d1ff350_SwiftSource.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "proxy_stale_domain",
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x5c756bee6ee3f6211cf22746d7a0ddb9a553bd2a_AuthorizedTokenDistributor.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5c8da2c2dc4ed3574b049fc4d5297e9dc93d481e_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5c9fe75be4d18271848262cd7c161e4e3415f763_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5cabe2b9c7311ff1f3e072267b465f206261ea24_DestinationSide.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5cdf55a3f466c804527e352fda7ce23a112ebd2f_DomeNav.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5ceb0f25617e0c5409bedf7f6a81c6deb4620456_SiloVault.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5dce4baa9818e49c4ad3075a016e3f078a33722f_ATTNLaunchpad.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5ef37639215033572f86997b801c1dc60c3bea07_SettoPaymentV4.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5f99c0c22edfb32b4d6a31ad771d4f1535bd478b_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x609d831c0068844e11ef85a273c7f356212fd6d1_Settler.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x610528afad4efa86c37b038a25114fc11a345c4b_FillOneToOneSameChainIntentLib.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x613612c05247baffde9abc6c10eb1bc6a19142d0_CrocodileFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x614f1436e6b9b686781428c4f17a0cf425e3ce7d_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x615e1a413e5c708bbee57af2bebb6901d6e9ed21_BraleToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x619d628f48c4cf0b7acf33914e339b0d2e1720d9_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x62315ae486418bc81bccd89b50a06cc4b90e426b_SiloVaultFactoryActionsLib.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x62387b357717b623d8df385aef7d860fb73ebb18_X402ProxyFacilitatorV4.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x625c8bc8217378b976c9aec5a5c59de0ab9ca764_ATTNLaunchpad.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x629ddd544810ff35369475db5197031075dbfe36_TokenDetectionLib.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6335a1ad0e2da5f6f2cbe627d331acecebf5fd58_V3Migrator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x63c861c59265b352811a7bb9939955aadba1fc38_ReinsureXRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6416e9d0fbc06659f4deaf83ce25357d74619c58_ShredRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6417e859b718a7650b5b07aea863dc68a0de9566_Punchy.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x64ae65f4a4208da851b3fdd9f45078c573de4f96_MainnetRFQ.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x655ec8d02a1f0f05d504c48027f4e3571e64b78a_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x658897764d5e1d78d0c44c17329c1e60fc5a3a8b_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6623d1ceeab236ae93acafb285ddfb77336b6981_UnbalancedAddViaSwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x66fd8de541c0594b4dccdfc13bf3a390e50d3afd_StreamFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6724d874bdeff65817ffa0cb55e7351f01fbd439_RoycoJuniorTranche.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x673662b54e7606af824225973790dc447452b47e_MultiSigWallet.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x67e7aa3a11475e6116534cc92b9b34b7f02fc433_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x681bcbc1fbc1c8a2f1f5b4a43e6d38c5ca220892_UniversalRecoveryDelegate.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6825793b32680b23d9bb954512bd5aa55144609d_DonationRelayUpgradeableV1.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x683d4f7c125e9605e2de1a791f3d51a35c43fa44_SpellborneCore.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6888e9b6ad06de8224b9d0858025a3156c01ec07_PrintrTelecoin.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x68dd2c79939cef2bf8268118825568f361ea2fc9_CapyToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x693d83f150825fb137ed12c18b0035dc247d1dca_TestAlphaNetwork.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x69b2af44abc2c6c900a364256192e0aad63635cd_ATTNLaunchpad.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x69c342ef88918e7cdce2d7cb23fbfdb9916d1c5e_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6bdcd1878525a0130da6e506382a29687e8d9ca7_FulfillHelper.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6dc1d18b77acb197687778c05dda20513244f30d_CurveStableSwapNG.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6de411a14aeaafb3f23697a4472a4d4ed275ac0f_AvalancheSettler.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6e100472789e27c93a8923fb382a9bfdf53add45_CrosschainFacet.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6ef01385a885f758eb0ca3e8ef3eeccf232eedeb_Spender.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6f87e7f2640c4b34e0281a635edba10a0047425a_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6faa80141a5e404301796e91a34acbdb4484a53a_RoycoJuniorTranche.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6fde63394d9a8e70475aee49fed8d62e7ff4c464_S2Airdrop.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x712a546281434bfe8a5eb24a606387e9d3224b5a_V3Migrator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x71b160dce47d4bd2caafe3b28dcc1c2a41aaff85_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x71c6eb71b1440bbdb63340c3976b2aa3c0fe1e80_HypeToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x71cda02d026cb47feeb86f04cf87521839732a21_PrintrTelecoin.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x7219fe7f3264663dc6f7d05e82d1ff51b455f22d_StablePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x7274e874ca62410a93bd8bf61c69d8045e399c02_IdentityRegistryUpgradeable.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x72ed7f5c0717bac7b79017d72529b89ad6d6296b_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x7339003c79495f346e9b897de13d6c4db955cc14_Nexis.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x733a88af0cad8bd2d477703be82d55bff648b36e_PrintrTelecoin.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x74d61bcced0e2ade1c4b5f9c5b1ef4e8e9d41dce_Escrow.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x74ec6f233b772ccf6824f5c3119d130f4f3d4b33_SettoGaslessRelay.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x757fdb85038895e3572ada7eff690aaae1630b74_PlasmaVault.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x761a89e5d7f94a7efb2197f69b1f349d8593d0f7_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x77c26864b7fe4fabe6c9f125ea8fcb4404dc96d1_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x785e99c5d2dad9ba370f977fada40848907f2ed7_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x7891612c312601da695e24bffce3204eaa1007ce_AvalancheEscrowFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x78f806eadc6c72f64002c55b440ebae4ecfdfdbb_BatchCallAndSponsor.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x79df1f306d911cf797c57ded756a9a1ec16bc9bc_USHTokenPremainnet.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x79fc5fd276c03aaa8418871ce3a5c5767a0241ef_OFTExtended.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x7b16d68c12a6bd206699a9ca51973353a32b5b60_SpellborneCore.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x7c64b68d1dbc384ffbc225226aecad478790fa58_BotToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x7cc13f8090ca171dbafa54ea7f863f37c00b825c_PendleCrossChainSwapHub.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x7e50dc82dadbebf4e45c1e0f51ba1d1ce05732c6_CrocodileSwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x801ab057eca748ad9e07da81efc41fbf6f0b428d_CARouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x802e5cbf612beba6d396d7cdb6b5315448fef7a8_S2Airdrop.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x80416c1e314662d6417ba9fa4f983fe4507785ff_OneDeltaComposerAvalanche.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x805dc67c2077180b5e3301af152f55f2d27d0282_Leather.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x80b64a2d6fc54a3109754fbf2757f60b823c85f3_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x80e82617f15d2b1e738cf9be47cc9306280ae422_FUSD.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8258737892b0a8da214fad3cbc560a9a38099654_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x82e4341b86659bc1fdb4b2e3314140e6685569e8_ArcadzVault.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8355b219aa2bff92015e0354e6ecee4b8bf11794_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x83c63018d70bcb4ced13f817101aef8aef1f1c3f_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x842edf1f8c1ea26997d2502bba12a312f0476f8d_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x864490cf55dc2dee3f0ca4d06f5f80b2bb154a03_CurveStableSwapNG.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8662714c1412e671d5af92661e153fc5391166ae_DeBridgeIntentManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x877b1bb86b24d02774310d488df6c44ab9deade8_VerifyAccount.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x885d7556f25349b3d683fe15eb8cd3f30335a5e4_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8998fbc42c53d1cd6855fcbf670ff37c10587510_SwiftDest.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8a4f526bc5500521e5cbdc89565beb1b359a3ed5_ERC20Plus.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8a8eec7b704f045114ddd6199a9a71f0883af3c6_Router.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8a955f67407e032bfa625f80e846d578d07791f9_ATTNLaunchpad.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8acd43e359ca8f745140584242f2def5aae32e1e_StablePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8b844f885672f333bc0042cb669255f93a4c1e6b_UniversalRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8bab0d08688c3aa386fd43f87d5696bebdc59b16_V3Migrator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8bf3bc4945c35f955a5b78e420becd582dd46340_MarketFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8cd92a1fd6717702d64620e50d39b62f8e95b8c7_V3Migrator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8d444c5965757778e82b0ede18e5dd91b99834cc_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8d9ea1294e0173a4416cb46c9b93b70b23453387_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8deed81559251dffc2c66df73f1fb0bc04ce6b0a_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8e60b7b64b63cd56b18ebcecadcb79b04919286e_LZMultiCall.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8e80ddbb3d90285ca316425af55755e7a41edc8a_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8f019153a8bc3e7b13d7fc361870e936accbb756_RoycoSeniorTranche.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8f44a933e1cace5e247d1e36b7e1287a65809f7e_VaultroSettler.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8f69796aec38c53b3b5155673c8b2ec9023bf9f8_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8f73bcc89a207e7c34aecb2d1698cfe08696e9c0_CurveStableSwapNG.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8f84ca9801533cae282f95924fadb88a3689a34d_Settler.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x90bd26fbb9db17d75b56e4ca3a4c438fa7c93694_ClaimSignatureRegistry.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9190ff00005e088f3410da3cd513ea6b2c00b65f_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9216938c9f83c253b382013ddc635eb01a53465a_ERC1155AndTREXManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9255b3886d33817b3b60e84db2d2cdef92481c7e_RoycoJuniorTranche.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x925716d57c842b50806884edb295ba3e3a8ebdfe_OneDeltaComposerAvalanche.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x94b639eb528b6076a8f10739c74849bd8692b950_OFTExtended.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x95409079cd149e33141ec350dd17ddeb4c523259_BraleToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x954b5861fd0106fee517a312ac90d47e8fcc5dba_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x95a479e230f91968e97b12013868bf7b165dea62_SwiftSource.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "proxy_stale_domain",
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x95c7eb0b5a510b210fd275b50c4e70b7340cda32_BlockSenaSettler.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x95e7626761240832066e00b550bd88a4312d295a_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x964928d7a7992685c43cc812d2c9938363ee6964_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x966c4027780d41850f17837129f6d82ba7f3d064_AlligatorPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x970431aaba3dffe76d9f2d3592b5ee60aaca7192_Pair.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x979a557e3e0cb7791b1d09bdd1d66129ecf256a2_TestIntangibleTokenSystem.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x97b3abe13960b05d527938c7d5b75806827a32dd_SablierFactoryMerkleInstant.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9814955535539d2b75058ecc4c7ee973494629fb_CapyToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9825b93cb7cb03c50bdd9f50a194be1a02159301_ROY_ST_savUSD_ExecutorModule.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x986959155bef59de027f9c23ab023cf0b21d33cd_ReClammPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9893534936cf9188feee16047898e3b14fc23726_StablePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x98c4baef9f76a833dbadf22a6bef95c60ac6077c_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x99b1b24c5c2077a9da0bc95abc539066e9b1191f_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x99c71b6e13dc6bf77dde17a3ec8056f16a3b12bd_PrintrTelecoin.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9a988300106e0739cb4a4fffc01913083db300c2_CommitryCore.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9b35f693f43ab1d888d49391e4f851413f220641_StablePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9daea9462ff3dd535643e07be587517a9790acc5_SwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9ddc6a541e8f8b50b0996786a3ec275ab4d3a76c_RelayDepository.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9e3048f6efdb4428183c0832233123fe23dbbf22_Permit2Proxy.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9f14bf7f3b09b6698fe2ab17f4576049858301a4_RouterV2.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9f288d14ae341517e1d9d5a93797b4a8fb7d24bb_FulfillHelper.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa1c1682538756afa49a7be728217990b43f6b189_CrosschainFacet.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa1c16af728c7e897ddbdc15ea34b34c222438c7e_LSTWrapper.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa2ad02cd9ba00ad4c3ed5725219a713f054ef00b_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa2f5b6dbc2b757a9fa5964237cdb014c82696843_WrappedUniswapV2Pair_USDC_WETH.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xa3356360c021d353e2b3ae07819c3b3ba295e5f6_PrintrTelecoin.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa3518e13a11f7621efc9f9f5a7e7c1afa19e4abd_S2Airdrop.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa35a1ca41f74fcf1b634c68d61ba127c86590b20_DepositRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa38fca792cd722208ad367853c8cfd7c7ac1c36e_Aori.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa45bc4e1b942f824a66133755d65c11040af8b98_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa46cc63ebf4bd77888aa327837d20b23a63a56b5_Simple7702Account.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa4d9988e9f17b59a106c73546aab948bd02918ed_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa4fd7fa31647a381f079f1216d0da678c5533ff1_StablePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa510c80f3839a292d20b5c5723837392edea06e1_ExchangeHelper.sol",
+      "status": "ok",
+      "rules": [
+        "R7"
+      ],
+      "risk_category": [
+        "dynamic_verifier_param"
+      ]
+    },
+    {
+      "file": "0xa5362ab7be70ee71dce41987fd41a45a5ad69250_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa5464e44070632a808f5a76ee31bc287adfd3682_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa5ecae9aa4f6e1be426b11b8b13a6805fc26e4a6_SignatureClaim.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa6422dc2dfc7e0a740b00083afa29b0a47d52403_BridgeDepositStrategy.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa6710fb6e49e09edb03ea2ce353a80082a16b325_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa671585e898e5bc15dce4d59a11c8f8fbfdb3d43_BraleToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa710637ff022071afa44e27908cf3ef28c31b779_HypeToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa91dd63f9a20f0fde65bf6a4886768fbc93fd007_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa9430d62c86b7a68159a11ba151eaf7b7ff5c29a_CurveStableSwapNG.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa9d7d3d7e68a0cae89fb33c736199172f405c8d3_CurveStableSwapNG.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xaa3d10ad95528925f927db35125aebb6f5c01671_EngagementRenew.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xaa94f8e671373fe07222f2f49902ae92bd9c4e0b_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xaacc0c48d1ff918cc972caac08869f21b75191b3_PrintrTelecoin.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xaad365d97418452b4f9d046f4f2468349d680587_CurveStableSwapNG.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xab3c9d38b0cae2f1ac24252f70a3d3d56d703956_SwiftDest.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xabbc236b65bc1e1d007f2ade236492171eced2d9_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xac2f4e1e468c045027f2e2e3495eeadc49cd5533_CARouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xacf4a6527ac38fa66315c1e2effd908af271595d_O1RouterV3.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xad5c20698ab16a52b7fa0a4aaaae3fd6c94362af_AvoForwarder.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xae4703a13d5560a3e8619d489f63e24a75479b61_CapyToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xaf099a92108aa07291c9502cde2454dab0820d45_BraleToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xaf328d56709a1ede46799bb7963eeb1eff572a34_RebateDistributor.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xaf5ab98b9b71ba4c2c584eeacaae7621cd8f3f26_CoinPortLoyaltyPoints.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xafd4bea0bd9afa3dc82dec78c4efec2471f91810_CapyToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xaff44020ae2f5e85ece484bf9abad13d1930fdd2_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb00300c01c00a230b0dc106140047040a20b0c00_ProPartnerFacet.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb01d00000000440215e86e0a436f9b59feb2f14a_BondRoute.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb0332a0185b6f1be8d11552eaf44a8a59a9a62bd_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb0596e71ace4f2781c3f9de28f3a25bb2b1b6d41_VerifyAccount.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb15d98fe94d14034b82d04dd2e3f787ebd1959cb_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb1a303cbdf345c5974a6a40632d9b1ff9a170683_XPower.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb1c6c51d4f5abb6ae079c2d0d8560db7f98b823b_AvokWalletImplementation.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb1f7f35ffb0f8231114ef2b63130d6b7f55f59c2_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb272341fec7803ac4748faaca083402d7acfd947_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb37add6ac288bd3825a901cba6ec65a89f31b8cc_CoWSwapEthFlow.sol",
+      "status": "ok",
+      "rules": [
+        "R7"
+      ],
+      "risk_category": [
+        "dynamic_verifier_param"
+      ]
+    },
+    {
+      "file": "0xb3b94f79722647569edb1c8f75832c861c0aba48_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb3f8b4fe6f6cce1b4273ba31830a8a6c61256443_RouterV2.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb4364c24a6962cb5fceacc188877d55f29197a92_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb48a78233f8ebaeaac974192ea45daaf3f72fe8a_StableNairaUUPSDeployer.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb495209e03d75611857da9b2bdaba3f95a653fc1_PermitAndTransfer.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb504be3537d3c79ecb3b5dea6f3faff16dc84f78_SpellborneCore.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb5785cd01e8ee79a662d65674cf7b66da9ede474_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb5bc5dfe65a9ec30738db3a0b592b8a18a191300_Usds.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb6f06c4f0f35a5061ded66c16386e6e39f9ab15f_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb6f3a9a55872ec4eafc61926b02a8c462f370475_SiloVault.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb998cfd25033420122edeb7b823377f0da7584a1_RoycoSeniorTranche.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb9ef7d94af3e679d7431b4bf8c9b1ef4c160a8d1_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb9f89f0c38d20fa33a7cb07dec1fc76f1516f07a_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb9fbbdf09a2c7a5568f68c3f9db6e2bee5d550bd_WeightedPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xba01177cb87952e9d213b5915cf0161e96b8677a_V3Migrator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xba15ff0a0c243556ffddb575a7afce7b82e68a31_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xbb1532f8209cb561a2fa064616c29448ed18ea4c_FulfillHelper.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xbb4f7d5418cd8dadb61bb95561179e517572cbcd_JustanAccount.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xbcb82a871cbee8c9a2336f506d17917a9243907e_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xbd3b40a1e621b9a0dd73e82d488b280be8cd2aa4_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xbda0132b211f4237d5583b6e3244fe8da54f2b1f_PrintrTelecoin.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xbde79b2a371ea759a85901e4a185d03399c089c1_APower.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xbec64add3c12b4b60b716b8b215dc66ae0743c42_EarnProduct.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xbf498f6df4ddeb5af74ef30765e2ec6e3f6264e0_DomeNav.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xbf5b19925b9bc2d3966b4193544a8644ff9b9d70_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xbf8509819ca21637e9095c534e6b313ae48a6b25_AvocadoMultisigSecondary.sol",
+      "status": "ok",
+      "rules": [
+        "R3"
+      ],
+      "risk_category": [
+        "hardcoded_chainId"
+      ]
+    },
+    {
+      "file": "0xbfd619cb1bc3349478df0e4e3caba3ecd8c9b7ea_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xbfe9df26901ff254db5fb5d442db39edffd1cafb_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc039c9acd123db949b659f64bca468f2f3ac3046_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc087410c9d0d1d73326534d551ab9a43497d336b_SablierFactoryMerkleVCA.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc0a61871fce6bbfa64b3308d0b656fc76897d28a_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc0d2129a16eacf6b2a9e2471ee1705d95364e968_SoyTokenIndustrialExchange.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc14895b993abbe73131d0be761ebea098697721e_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc1eab73855155d4e021f7eb4f866996bac2fe25e_ClearMacroForwarderV1WithPermit2.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc26847bfa980a72c82e924899a989c47b088d7da_Pair.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc2a1419223726f78feb556daf75d92fa6df02c00_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc2f21c096151fcf8301d8e2fd7a4a9a6dfff2de3_StablePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc367a81fb5119a9434b1ec2d1c3506932b6bca3c_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc4af71d1cb8d180d905f3fe90977ecd804f4303e_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc4d8da5f5e27f96511df5283e486895878673d92_BridgeDepositStrategy.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc680483f163f67bc363734964cfb87e919b29253_DCBVault.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc6978575e1cfcd3587a5327baebf9a0716314b3a_Test.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc6d27843426f31ef378d0c2101384519811933cf_NoncustodialCard.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc6f7e8a2a72d7099b2b940673223275d328636a1_FillSameChainIntentLib.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc7493283a5bc2c4951056c2151714bb56c06aee3_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc75090c45966765fb03d885ba6eaf1578a9cc14f_Settlement.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc7a1a84c45109eaab777574a5092705a2de72039_AvalancheSettler.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc85829f27585fa59230fcc414ce5a2ca7ffcf77a_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc8a1892b2a243f31df0ab5c662c06989a3340b6b_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc8e0cace515995e4324145abb052624ff2f4dc2a_WeightedPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc907c81c9d4f591ecd96cb3eacc400208361e74e_ClaimHandler.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc9f9bd235bbbf7e2df0f9f6f1f873ecc24b1d0ba_Gyro2CLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xcb0fa87adf800f57660a130e333d7260a756e18e_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xcb3d2c2c5eb16e97a312326831267a5537681ab6_TokenizedVault.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xcb3dbf0d7842f570a4971af0515df5bb985ac88a_AvalancheSettler.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xcc72959917108cd8ce8f145c50d095d82d1d3956_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xcd27d859bae91fbcac1deda69deae3313f07ef6b_BridgeableReceiptToken.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "proxy_stale_domain",
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xce1616505f93215751fbb41efac618b631997c38_TokenFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xceb8c28cc5b55d3061f53590e3d2f38a69d15bc6_FulfillHelper.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xcfacd76ae6b626e714e0e95dcc6420770e11b55b_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xcfde19f1a09206bb024f5c4bf61c40670fdff449_CurveStableSwapNG.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd064939e706dc03699db7fe58bb0553afdf39fdd_Delegate.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd07e4459bf8f9405491a88d1f0120e3cb1435905_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd0ba32644d3db0301f5a34ae7166be4a510dab1a_Router.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd0e73a047eabc62d99d63e0ebff0a47956d6b067_PendleCrossChainSwapHub.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd16393e8011770429ee756adead46ec4bb166891_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd1cc99fd958e16e725a5f73c6fd1576d2aff2b04_CurveStableSwapNG.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd25a21582ff53d00d71810789c214e439e8b0065_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd2b01c565f28e42568fd28ad5a834e3d0eb333fb_A06.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd34891adc8ba2ee183c93881254a9baddfdd1c3f_Leather.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd4bc180d5ffd44ea3678ba65302f8becce44dc8a_CARouter.sol",
+      "status": "ok",
+      "rules": [
+        "R2"
+      ],
+      "risk_category": [
+        "missing_chainId"
+      ]
+    },
+    {
+      "file": "0xd4c54a77be8a4107445b69ac653c5874761314d3_V3Migrator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd5d03feb8c23b54201bd1f6a82a71b3a95575ba3_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd622b09e5c159b6a8d9a2e1f29566ef55dfc3d4e_DomeNav.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd6888da7824b34df2aa0d6c4915b559b35378852_WrappedUniswapV2Pair_USDC_WETH.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xd72b20b377d2a22a293d37380289de33ebec72c0_V3Migrator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd7f4fec8ccaf1bd962f2d2425a348a78cf63a10a_CapyToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd8766ce6fe619f3c41ccef22e4c2dc37fdb23374_CurveStableSwapNG.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd8d2f788313be12a5170b6248ab033e6a3674142_BraleToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd8fab251da2b55438a0e06867103377fb720c26f_V3Migrator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xda88091c347678cb75d93a63d8b08ab25d082642_V3Migrator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdb92e94c4bf6116a1fd784246a2e7bd290d24caa_Aori.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdb9b1e94b5b69df7e401ddbede43491141047db3_DelegationManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdb9c27762045addd713182521c0580c68bdf700a_SyncDepositVaultFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdc21c179145900342bc94671ccf1b48c341a7120_V3Migrator.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdcd4fb698bcb045115b6fd11823d1ba1e0949b4a_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xde70b457a1421267292b3faf891416edff5ccc63_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdf1ded3553eb4cb46771c4d4a4bbf95e46018f9f_SwiftSource.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "proxy_stale_domain",
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xdf2d5c7fdc5c6ad2c2bf14317bbb3a7f5b6c9f96_StableNaira.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdf7e24949dc43d3eed45fb85143f0391f55d75e1_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdfd05fe230bfe7b212878414270c72c8345506fa_AquaSwapVMRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe034145c83dace0832aa1c97cd638d6bb54e2f82_EpochRewardsVault.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe15fcd297bf00c5d5aea1b6b1e365d116235da12_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe2e50eef227c09427fe323b05dd2ffbd221cfd02_RelayDepository.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe3d77ed9613fca25a737f100ed6013d116b2b24e_DomeNav.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe3f1de1aeba4330674dcda9e693e7363a9b4ac25_LFGForwarder.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe41d0c294940226de082ca45c153afcc9a3680cd_GameRegistry.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe4209c631d690afda7c305ecea10f1fe831c545f_ClaimHandler.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe52c00546e856fe4a6bb9f26b5f6f0d0408fc2ca_VerifyAccount.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe5edcccdd102a5c1d0dbc31e1cdb3c942c4e418e_PlayerSharePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe75526aad30364d198b8553c716aa9ddc2f8bd26_Escrow.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe7dab3da37542aeeb45d210f75c1b47021db7e03_X402ProxyFacilitatorV3.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe824c516c2002ad17e8073e88f5050a9ccb52e85_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xea2e457c9561584eb74e52e82f35e52c1a82e252_USHTokenV2.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xea8ff3deb356b08b04d04b9212e09da790515e42_GMGovernor.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xeb3d6bb8ac761edef0ef3b93f7856b44ebafb643_SpellborneCore.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xeb5061112047efa9d979b62e923c74b433d8875b_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xeba6f40e074e5e01aa70b5c15e69982c1bc61d69_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xebc02ea8eb03989d29721bbc431228b301cad387_MultiSigWallet.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xebfafc17bbf017b2b57521d1d7a78cbadc6bb054_RoycoSeniorTranche.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xeccb564c288010ec3f437f2d9a7a836bd30da165_XPower.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xed00121efa3107e880a46e0aaaedcf883c97084c_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xef7af09ed3dfe94672cafbcf73d886b5fcf4dc1b_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xefbeea17367c435b05bf98fecc33bf83fcb77777_PrintrTelecoin.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xefe4570ce7d6081434abe94d83c3470eaefc3ee2_PrintrTelecoin.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xeffa92646bcbba3ed0b77704fd57f00a96e299bd_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf073cd855ee0ed82377d4b5208fc427485c784be_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf0fbc243b23fc8671fe7619d3ed0799799e08723_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf2b72ecb5348d0cf0b5387c4649b17c8aa5f43a5_TimedRefundSapient.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf2ce7772b10e5b1d3d835e49e9b09c51bccd1fcc_Token.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf3995a0504b10f429ea6c4a3f0341f1e30446d8a_SiloVault.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf3dcf08ddce36387f176b9cfc56561287cfca6c6_V3Automation.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "proxy_stale_domain",
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xf3eab4fea006b6d7c5e68ee1eddd0f8ef8cea995_StablePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf484574e3a745eec3da854c3d3dea128ec2eed04_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf4b38a081485b3c3bf367ddeca0f14a7c3b77777_PrintrTelecoin.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf4b78a0000b5c149e4d1b092b1bf22c4dd4312c9_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf684014771c01e50b8b526968b3a1e33acda63f6_VaultRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf72c662a212117fa960d149ccc8eda4a4e4abe89_GyroECLPPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf85ff600c18122e2abbe11a8d57fbc84d8e447bf_FlyingTulipUSD.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf90833b82996c2ee9cdaa74001beefe0b7096258_StablePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf91fc68351a0225fb99fccddb45781f103da0c10_StablePool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf934e59bf9607da812e742a754f2eb85c372d2c7_TestAlphaNetwork.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf95c80f2d9b2bbd9cf31034a8a8feddb05683a85_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xfad5a96a2577b851365e577abbb69805b152d595_DynamicERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xfbc6fa0f5aa138a0d912c5b7778b48124a3fcd96_BlazpayRelayer.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xfcb633f4ff90241391ad92e4678ec2a11a94a990_SuperToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xfd1c727d8a2259493c66899f478ebfea41329545_NonfungiblePositionManager.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xfd214210587fb84798cbe7f37235e12898f3128f_ClaimSignatureRegistry.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xfdac8b050482fbd4efc863481d8acdec97316c0f_X402ProxyFacilitatorV3_1.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xfe67a4450907459c3e1fff623aa927dd4e28c67a_ConnextERC20.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xfe69fc4e35b0fe93b4227fa6b443349764e4960f_PrintrTelecoin.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    }
+  ]
+}

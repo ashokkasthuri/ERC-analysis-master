@@ -1,0 +1,4619 @@
+[
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 12705-13135",
+        "line_start": 392,
+        "line_end": 404,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0000000000035b54b4b376d1e1a363a8e4ac8897.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 25831-26257",
+        "line_start": 770,
+        "line_end": 782,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x00000984fb0a64a94e4f5319ddfe052366d6b9b4.sol"
+  },
+  {
+    "error": "Error processing file: 'NoneType' object is not iterable",
+    "error_kind": "no_internal_calls",
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x00006b35aa35b2adfacbbddcf40e2ff7934f0000.sol"
+  },
+  {
+    "error": "Error processing file: 'NoneType' object is not iterable",
+    "error_kind": "no_internal_calls",
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0000ad4d654221428ecce0e4efa2feb4a95f0000.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 69763-70193",
+        "line_start": 1790,
+        "line_end": 1802,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x000440f08436a7b866d1ae42db5e0be801da722a.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 14499-14929",
+        "line_start": 472,
+        "line_end": 484,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0004477d30634b6c7343701fcf5a9c6867625e1b.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 52264-52693",
+        "line_start": 1514,
+        "line_end": 1526,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "values": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_updateWithAcceptanceCheck",
+          "_update",
+          "unsafeMemoryAccess",
+          "unsafeMemoryAccess",
+          "_doSafeTransferAcceptanceCheck",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x000f3b96f76a0b891ac36d1f81144ceef6b5cbec.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 33427-33853",
+        "line_start": 949,
+        "line_end": 961,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "computeCurrentlyAccrued",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0013a93b6d081d9d41863bc0085d0b71fb6a1ff2.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 3552-3858",
+        "line_start": 131,
+        "line_end": 140,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "paused",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      },
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 9911-11115",
+        "line_start": 348,
+        "line_end": 383,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "paused",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 2,
+      "fully_compliant": 2,
+      "partially_compliant": 2
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0013b6033dd999676dc547ceecea29f781d8db17.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 8651-9081",
+        "line_start": 274,
+        "line_end": 286,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x003e3f7a82a2903c4e9ab17d7ca00c824692569a.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 6771-7197",
+        "line_start": 218,
+        "line_end": 230,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x005507c30b015785cf9ce34c07d62c64dc334138.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 24730-25160",
+        "line_start": 732,
+        "line_end": 744,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x005c4a14fb5ecef34b793aa08bb115af7467a8b7.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 29439-29869",
+        "line_start": 896,
+        "line_end": 908,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x006277d659707f787fe90eed22f1d2e5c71af4ab.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 22018-22520",
+        "line_start": 561,
+        "line_end": 570,
+        "parameters": {
+          "_from": "address",
+          "_to": "address",
+          "_ids": "uint256[] memory",
+          "_amounts": "uint256[] memory",
+          "_data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_callonERC1155BatchReceived"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0063368a58aea2c01033b87e89e7cace5f6c0802.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 15956-16338",
+        "line_start": 547,
+        "line_end": 561,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      },
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 75729-76155",
+        "line_start": 2172,
+        "line_end": 2184,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 2,
+      "fully_compliant": 2,
+      "partially_compliant": 2
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x007f9b7fabd7ec162f0416dfc1fcefba59ba9cd9.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 19201-19631",
+        "line_start": 453,
+        "line_end": 465,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x00808c4201db673c00950b291ecd23bb9c1c6b0f.sol"
+  },
+  {
+    "error": "safeBatchTransferFrom function not found",
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x00a103267a22971375c3c37d6e1f1bdfb548e946.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 13069-13496",
+        "line_start": 411,
+        "line_end": 423,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x00a5f2f1682b358a23fb1c9ce04624a35b55c119.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 17980-18406",
+        "line_start": 582,
+        "line_end": 594,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "paused",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x00a9b5f5e3efb1c9994da55e49071c81ef088816.sol"
+  },
+  {
+    "error": "safeBatchTransferFrom function not found",
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x00ae9da036b2ff83be756bc8a77f3900ba878c89.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 29564-29994",
+        "line_start": 889,
+        "line_end": 901,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x00d67c871344f9f9a0fe5efaa0a4cdca71f05e6b.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 42212-42642",
+        "line_start": 1280,
+        "line_end": 1292,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck",
+          "_safeBatchTransferFrom"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x00f4be5d58aaa93118cff472130a696927f2eadf.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 20944-21374",
+        "line_start": 630,
+        "line_end": 642,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0103ef28e2ba166b13479bce997832687d64d047.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 25126-25556",
+        "line_start": 741,
+        "line_end": 753,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x010f12bbf88e8bc26f52ecbecea5faee4f2a3801.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 41551-42735",
+        "line_start": 1131,
+        "line_end": 1167,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x011535fd795fd28c749363e080662d62fbb456a7.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 10357-10783",
+        "line_start": 357,
+        "line_end": 369,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x013053806a028963855a5a01b739f69062804698.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 32989-33625",
+        "line_start": 978,
+        "line_end": 995,
+        "parameters": {
+          "_from": "address",
+          "_to": "address",
+          "_ids": "uint256[] memory",
+          "_amounts": "uint256[] memory",
+          "_data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_callonERC1155BatchReceived"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      },
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 58862-59410",
+        "line_start": 1784,
+        "line_end": 1794,
+        "parameters": {
+          "_from": "address",
+          "_to": "address",
+          "_ids": "uint256[] memory",
+          "_amounts": "uint256[] memory",
+          "_data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_callonERC1155BatchReceived"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 2,
+      "fully_compliant": 2,
+      "partially_compliant": 2
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0143b71443650aa8efa76bd82f35c22ebd558090.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 16429-16855",
+        "line_start": 513,
+        "line_end": 525,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      },
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 73556-73861",
+        "line_start": 2123,
+        "line_end": 2131,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 2,
+      "fully_compliant": 2,
+      "partially_compliant": 2
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x014bdf5237c49fa2b1283aade4db4f78c4c11777.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 6463-6893",
+        "line_start": 211,
+        "line_end": 223,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0161b706371e0725e96c67cf55b2384540374cf1.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 26636-27066",
+        "line_start": 805,
+        "line_end": 817,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0164fb48891b891e748244b8ae931f2318b0c25b.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 21378-21808",
+        "line_start": 642,
+        "line_end": 654,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0170227514a274826685bf81aed06e4218175572.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 34047-35318",
+        "line_start": 965,
+        "line_end": 1003,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] calldata",
+          "amounts": "uint256[] calldata",
+          "data": "bytes calldata"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": false,
+          "length_matching_check": true,
+          "event_emission_order": false,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "onERC1155BatchReceived"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": false,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 0,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0176da8a8efc9de5493bf5155e93f0a066323bc7.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 80922-81349",
+        "line_start": 2456,
+        "line_end": 2468,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "paused",
+          "paused",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x017b43ec4c0da88d0bd96ebd3cc55f9f142386e2.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 24327-25061",
+        "line_start": 764,
+        "line_end": 790,
+        "parameters": {
+          "_from": "address",
+          "_to": "address",
+          "_ids": "uint256[] memory",
+          "_amounts": "uint256[] memory",
+          "_data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_callonERC1155BatchReceived"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01813d56e8bca01953db37d0bed56f12683de006.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 23247-23673",
+        "line_start": 670,
+        "line_end": 682,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01939c88e56971cc4c5dab9f87cb6948a989213d.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 6141-6712",
+        "line_start": 178,
+        "line_end": 189,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "_msgSender",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck",
+          "onERC1155BatchReceived",
+          "_doSafeBatchTransferAcceptanceCheck",
+          "safeBatchTransferFrom",
+          "canTransfer",
+          "canTransfer",
+          "canTransferFromProxy",
+          "canTransfer",
+          "hasRole",
+          "contains",
+          "_contains",
+          "_contains",
+          "_contains",
+          "_contains",
+          "contains",
+          "contains",
+          "contains",
+          "contains",
+          "contains",
+          "contains",
+          "contains",
+          "hasRole",
+          "canTransfer",
+          "canTransfer"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      },
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 32126-33310",
+        "line_start": 939,
+        "line_end": 975,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "canTransfer",
+          "canTransfer",
+          "canTransferFromProxy",
+          "canTransfer",
+          "hasRole",
+          "contains",
+          "_contains",
+          "_contains",
+          "_contains",
+          "_contains",
+          "contains",
+          "contains",
+          "contains",
+          "contains",
+          "contains",
+          "contains",
+          "contains",
+          "hasRole",
+          "canTransfer",
+          "canTransfer",
+          "_msgSender",
+          "_msgSender",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck",
+          "onERC1155BatchReceived",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      },
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 300438-301622",
+        "line_start": 8470,
+        "line_end": 8506,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "canTransfer",
+          "canTransfer",
+          "canTransferFromProxy",
+          "canTransfer",
+          "hasRole",
+          "contains",
+          "_contains",
+          "_contains",
+          "_contains",
+          "_contains",
+          "contains",
+          "contains",
+          "contains",
+          "contains",
+          "contains",
+          "contains",
+          "contains",
+          "hasRole",
+          "canTransfer",
+          "canTransfer",
+          "_msgSender",
+          "_msgSender",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck",
+          "onERC1155BatchReceived",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 3,
+      "fully_compliant": 3,
+      "partially_compliant": 3
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01a7983bdded590a50b092e7baa54abac7b62361.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 40873-41303",
+        "line_start": 1210,
+        "line_end": 1222,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01afe4ed0cfee364307a67ec4ee28ebe480833c3.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 23380-24419",
+        "line_start": 689,
+        "line_end": 718,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_beforeTokenTransfer",
+          "set",
+          "_set",
+          "contains",
+          "_contains",
+          "_contains",
+          "contains",
+          "contains",
+          "remove",
+          "_remove",
+          "_remove",
+          "remove",
+          "remove",
+          "_updateLiquidityRegistry",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01c02cfcbee330722fefadb9bd15082322a799d4.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 71671-72855",
+        "line_start": 1988,
+        "line_end": 2024,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck",
+          "onERC1155BatchReceived",
+          "onERC1155BatchReceived",
+          "onERC1155BatchReceived"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      },
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 84203-84525",
+        "line_start": 2354,
+        "line_end": 2357,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck",
+          "onERC1155BatchReceived",
+          "onERC1155BatchReceived",
+          "onERC1155BatchReceived"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 2,
+      "fully_compliant": 2,
+      "partially_compliant": 2
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01c4efb5d586c4d27bff2191d306f2c2c7d569cb.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 8993-9423",
+        "line_start": 293,
+        "line_end": 305,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01cecf7a8f0095fa622ff03d714fd2244548da35.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 160184-161368",
+        "line_start": 4886,
+        "line_end": 4922,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "_msgSender",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "paused",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "totalSupply",
+          "totalSupply",
+          "_doSafeBatchTransferAcceptanceCheck",
+          "onERC1155BatchReceived",
+          "onERC1155BatchReceived",
+          "contains",
+          "_contains",
+          "_contains",
+          "contains",
+          "contains",
+          "contains",
+          "bytesToAddress",
+          "_mint",
+          "_mint",
+          "_exists",
+          "set",
+          "_set",
+          "set",
+          "massUpdatePools",
+          "updatePool",
+          "balanceOf",
+          "balanceOf",
+          "balanceOf",
+          "balanceOf",
+          "getMultiplier",
+          "mul",
+          "mul",
+          "div",
+          "div",
+          "div",
+          "div",
+          "mint",
+          "hasRole",
+          "mint",
+          "current",
+          "increment",
+          "mint",
+          "_mint",
+          "_asSingletonArray",
+          "_doSafeTransferAcceptanceCheck",
+          "onERC1155Received",
+          "onERC1155Received",
+          "_mint"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01d80f525eda270abdd352cda66bd743ab913469.sol"
+  },
+  {
+    "error": "safeBatchTransferFrom function not found",
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01dbae7936d466d11775f3888d659db069d28de4.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 28601-29031",
+        "line_start": 825,
+        "line_end": 837,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "balanceOf",
+          "balanceOf",
+          "shouldChangeLeader",
+          "getChangeClanLeaderThreshold",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01e8efb0429f102ea104681849265459532231ab.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 22281-22711",
+        "line_start": 654,
+        "line_end": 666,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01e9c41800243dcb8d2128284a41fb6efc76cd7d.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 25853-26283",
+        "line_start": 769,
+        "line_end": 781,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01f1d4068fea6e2fdb859a8ea59b10682b900ff4.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 10051-10481",
+        "line_start": 318,
+        "line_end": 330,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01f57d44a0ea264a535acb7d744c1a87c3ca6306.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 12949-14153",
+        "line_start": 452,
+        "line_end": 487,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "paused",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01f86f668f00ea8d929479edf81c232c1bca8307.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 46841-47268",
+        "line_start": 1373,
+        "line_end": 1385,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01f9b3db05a560f03c4da5615441662f3a07a392.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 28482-28912",
+        "line_start": 916,
+        "line_end": 928,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x01ff4d922966f4faaa5701307e28bbb4f5cb36a7.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 48004-49208",
+        "line_start": 1394,
+        "line_end": 1429,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "paused",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "transferTo",
+          "transferFrom",
+          "remove",
+          "_remove",
+          "contains",
+          "_contains",
+          "contains",
+          "contains",
+          "remove",
+          "remove",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0226fdb1f3f9af0d8896bfcc034d6b14101ccf64.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 15370-15796",
+        "line_start": 474,
+        "line_end": 486,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x023416a7d2b116ef387a0de1912959d2f1a318d0.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 21384-21814",
+        "line_start": 611,
+        "line_end": 623,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0237ef6fda5bccb554e25338817aaef13a88b830.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 22130-22560",
+        "line_start": 657,
+        "line_end": 669,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0251c4512b3fdb41710c4931bbb781c7da89279d.sol"
+  },
+  {
+    "error": "safeBatchTransferFrom function not found",
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x025e1a27d5f70b8ad5432d948d066b63f5972496.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 24193-24623",
+        "line_start": 725,
+        "line_end": 737,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x025f45bb7e08abea27a3c6a9cfb8d2acc2f6a134.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 14263-14693",
+        "line_start": 452,
+        "line_end": 464,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0264f7600f697696a4750e3bcc608d118271fab7.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 16919-17349",
+        "line_start": 499,
+        "line_end": 511,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x026e8f811ecdf3eace13a0d4786d3e4c5fef7b77.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 22923-23349",
+        "line_start": 716,
+        "line_end": 728,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0273c3a8ea206462ae7c98ceaaeb1f89a4e84f97.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 26326-27510",
+        "line_start": 714,
+        "line_end": 750,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "_msgSender",
+          "msgSender",
+          "isApprovedForAll",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x027b06be0c23664c52c60c07106560fe78c706ff.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 29233-29663",
+        "line_start": 868,
+        "line_end": 880,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x028057aa97ba4b018e828c5a04c9c46b1a6c5a71.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 44898-45610",
+        "line_start": 1517,
+        "line_end": 1538,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "_tokenIds": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "transferBalance",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x029af177a478bc81e1f344ea4634df581869c1f4.sol"
+  },
+  {
+    "error": "safeBatchTransferFrom function not found",
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x02b63f0cf60fb1f310527d8cd467762b94038755.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 22053-22479",
+        "line_start": 648,
+        "line_end": 660,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x02b67fd1bc80bda265ba804d98ec0786e5ff321b.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 26193-26619",
+        "line_start": 769,
+        "line_end": 781,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck",
+          "onERC1155BatchReceived"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x02caa34bde04821ff7f491e5b155685e4eaceb6f.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 21564-21994",
+        "line_start": 560,
+        "line_end": 572,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x02d6fbdc1d94b9ff255df5f3260a39f1f3b8353f.sol"
+  },
+  {
+    "error": "safeBatchTransferFrom function not found",
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x02e4103b8a3c55acddf298311a9928f9fe27822c.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 15028-15458",
+        "line_start": 464,
+        "line_end": 476,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x02f51406f08329b70ef2d6930bc9987664fcf268.sol"
+  },
+  {
+    "error": "safeBatchTransferFrom function not found",
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x02f850296d13816fae06418305f3d23bcdeb497d.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 23873-24299",
+        "line_start": 684,
+        "line_end": 696,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck",
+          "_doSafeBatchTransferAcceptanceCheck",
+          "_safeBatchTransferFrom"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      },
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 70687-71127",
+        "line_start": 2065,
+        "line_end": 2077,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck",
+          "_doSafeBatchTransferAcceptanceCheck",
+          "_safeBatchTransferFrom"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 2,
+      "fully_compliant": 2,
+      "partially_compliant": 2
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x02faec7c235a489ea209103e0484ff892d7289ef.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 8499-8929",
+        "line_start": 245,
+        "line_end": 257,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x02fd30be3c287890a6fdc6e9fca22c8b189def32.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 9525-9952",
+        "line_start": 287,
+        "line_end": 299,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      },
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 68431-68725",
+        "line_start": 1950,
+        "line_end": 1958,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 2,
+      "fully_compliant": 2,
+      "partially_compliant": 2
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0311d3e4a472a21d18cf5491224258b61147d34c.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 10187-10481",
+        "line_start": 324,
+        "line_end": 332,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      },
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 50270-50696",
+        "line_start": 1396,
+        "line_end": 1408,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 2,
+      "fully_compliant": 2,
+      "partially_compliant": 2
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0326112cd421ce7e0316d69715a7ea67104c179f.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 23225-23651",
+        "line_start": 665,
+        "line_end": 677,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x032bf65f5ce1c3d6a9596fdbba391993942119d4.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 7228-9037",
+        "line_start": 1,
+        "line_end": 1,
+        "parameters": {
+          "_from": "address",
+          "_to": "address",
+          "_ids": "uint256[] calldata",
+          "_values": "uint256[] calldata",
+          "_data": "bytes calldata"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_doSafeBatchTransferAcceptanceCheck",
+          "supportsInterface",
+          "supportsInterface"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x033d95b10e9d67f93bf71350c6e9c85f460e55de.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 8439-8865",
+        "line_start": 274,
+        "line_end": 286,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0346bf23eecf4236baecfa1c5f26cf8e8222fbf2.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 23506-23933",
+        "line_start": 736,
+        "line_end": 748,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      },
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 51510-51804",
+        "line_start": 1547,
+        "line_end": 1555,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 2,
+      "fully_compliant": 2,
+      "partially_compliant": 2
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0360777f2821c6563d52fbc970768460a69b3c19.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 8057-8483",
+        "line_start": 266,
+        "line_end": 278,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0370ef59e3e77bb517f2ab68dc58ec224f38a1eb.sol"
+  },
+  {
+    "error": "safeBatchTransferFrom function not found",
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x03734d476ed3e158c969780f58a7537dc7ce7f13.sol"
+  },
+  {
+    "error": "safeBatchTransferFrom function not found",
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0377591d2016600e35bdcfe0838ea88eae70bde8.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 14491-14917",
+        "line_start": 406,
+        "line_end": 418,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "operatorFilterRegistryAddress",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0383fdda9eaa23f2101b0b422312aa488ab49ac4.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 18672-19098",
+        "line_start": 554,
+        "line_end": 566,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x03870c6f98a8eb75b0ed66d4b4bc1b0f08696eef.sol"
+  },
+  {
+    "error": "safeBatchTransferFrom function not found",
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x038fbfe31a113952c15c688df5b025959f589ad7.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 14491-14917",
+        "line_start": 406,
+        "line_end": 418,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x039548a8ca2ac04882d66204c69589d196752013.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 42682-43108",
+        "line_start": 1231,
+        "line_end": 1243,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0398faa697091cdb995da64040e818029389c645.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 5114-5544",
+        "line_start": 173,
+        "line_end": 185,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x039f97d976b70a79293c5e0f695e842e782be117.sol"
+  },
+  {
+    "error": "safeBatchTransferFrom function not found",
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x03a1343c5eff84ae346f28f7b7072624ca2b170e.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 54724-55151",
+        "line_start": 1382,
+        "line_end": 1394,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x03b44fe743eec9a15715900b809020b1cadc9885.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 24602-25032",
+        "line_start": 736,
+        "line_end": 748,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x03c7cff13261cc80b29d4d0be46800663489255e.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 24051-24481",
+        "line_start": 718,
+        "line_end": 730,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x03d244b69a18a4d6477a9505bdf2a22819cd4ec7.sol"
+  },
+  {
+    "error": "Error processing file: 'NoneType' object is not iterable",
+    "error_kind": "no_internal_calls",
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x03e3bb1739a855ef9dd87bb61876418a292f3fa7.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 26074-27318",
+        "line_start": 725,
+        "line_end": 761,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "tokenIds": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x03e6f5e130529caa322a16db9a66ff32455567f0.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 9410-9836",
+        "line_start": 329,
+        "line_end": 341,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "paused",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x04109dacef430ed97bee5181f787a5be4d00e5a2.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 28942-29372",
+        "line_start": 871,
+        "line_end": 883,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x0411f0ff4105fdc075e5e1bfdab47183c1b9df78.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 52297-52723",
+        "line_start": 1469,
+        "line_end": 1481,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      },
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 70273-70567",
+        "line_start": 2020,
+        "line_end": 2028,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 2,
+      "fully_compliant": 2,
+      "partially_compliant": 2
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x041488fb0f7b55b43f00a7211e1dd4ad962b5cf9.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 5913-6207",
+        "line_start": 216,
+        "line_end": 224,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "get",
+          "unset",
+          "set",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      },
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 66783-67190",
+        "line_start": 1894,
+        "line_end": 1905,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "safeBatchTransferFrom",
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "get",
+          "unset",
+          "set",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 2,
+      "fully_compliant": 2,
+      "partially_compliant": 2
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x04315899f304a8ed5c4a180b7a0a5558f46b9968.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 33433-33863",
+        "line_start": 1035,
+        "line_end": 1047,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x043643199dab536dd4498c6ec3d7b1c2ea1c50b7.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 7539-8481",
+        "line_start": 190,
+        "line_end": 211,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": false,
+          "on_received_check": false
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "safeTransferFrom",
+          "canBypassForTokenId",
+          "canBypass",
+          "transferHook",
+          "tokenIdToAddress",
+          "isUpgrade",
+          "balanceOf",
+          "balanceOfHook",
+          "isSerialized",
+          "getFirstSerialByOwner",
+          "transferSerial",
+          "transferEventHook"
+        ],
+        "on_received_check_found": false,
+        "all_requirements_met": false,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": true
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 0,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x044b73452fbb1973d5514888c121047c31ef2143.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 29810-30240",
+        "line_start": 846,
+        "line_end": 858,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x044ec0152b9f253f0e71e567aaf40b37297886a6.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 8205-8635",
+        "line_start": 270,
+        "line_end": 282,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x045737619bb0fe286ffb8c9c81117bc4ab5c997f.sol"
+  },
+  {
+    "all_implementations": [
+      {
+        "function": "safeBatchTransferFrom",
+        "implementation_location": "Line 16474-16901",
+        "line_start": 452,
+        "line_end": 464,
+        "parameters": {
+          "from": "address",
+          "to": "address",
+          "ids": "uint256[] memory",
+          "amounts": "uint256[] memory",
+          "data": "bytes memory"
+        },
+        "requirements": {
+          "sender_check": true,
+          "approval_check": true,
+          "zero_address_check": true,
+          "length_matching_check": true,
+          "event_emission_order": true,
+          "transfer_batch_event_found": true,
+          "to_isContract_check": true,
+          "on_received_check": true
+        },
+        "internal_calls": [
+          "_msgSender",
+          "isApprovedForAll",
+          "_safeBatchTransferFrom",
+          "_beforeTokenTransfer",
+          "hasRole",
+          "_beforeTokenTransfer",
+          "_afterTokenTransfer",
+          "_doSafeBatchTransferAcceptanceCheck"
+        ],
+        "on_received_check_found": true,
+        "all_requirements_met": true,
+        "some_requirements_met": true,
+        "gas_iet_safetransferfrom_in_batch": false
+      }
+    ],
+    "summary": {
+      "total_implementations": 1,
+      "fully_compliant": 1,
+      "partially_compliant": 1
+    },
+    "file": "<corpus-root>/ERC-analysis/erc-classify/DATA/ERC1155-ethereum/ERC1155/ERC1155_0x04576788e2d66a210256ebe909404b1f90cff38a.sol"
+  }
+]

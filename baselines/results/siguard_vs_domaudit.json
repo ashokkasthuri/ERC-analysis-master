@@ -1,0 +1,1893 @@
+{
+  "elapsed_s": 2982.029613018036,
+  "files": 200,
+  "report": [
+    {
+      "file": "021_C1_Avalanche_0xa9b24e2802272e815d56a008175130385e008e4a_0xa9b24e2802272e815d56a008175130385e008e4a_AvalpsDAO.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "022_C1_Avalanche_0xaeeb59ad615a69b5404929a01f6fe2e2ce3152f7_0xaeeb59ad615a69b5404929a01f6fe2e2ce3152f7_WandToken.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "023_C1_Avalanche_0xe83df5b927b25def2ad6a0cd8abba5906462cdf2_0xe83df5b927b25def2ad6a0cd8abba5906462cdf2_IceBankERC20.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "024_C1_Avalanche_0x59a0d5c643d6181d06908a48ba754cc9fc320abf_0x59a0d5c643d6181d06908a48ba754cc9fc320abf_Leap.sol",
+      "domaudit_rules": [
+        "R1"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "025_C1_Avalanche_0xee179fd94d1f00894dda2b024d8ee4571607b066_0xee179fd94d1f00894dda2b024d8ee4571607b066_Alpha.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "026_C1_Avalanche_0x84506992349429dac867b2168843ffca263af6e8_0x84506992349429dac867b2168843ffca263af6e8_ValdaoToken.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "027_C1_Avalanche_0xe148becb115d848430ca39c661bfaa0d47e20c63_0xe148becb115d848430ca39c661bfaa0d47e20c63_DREXToken.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "028_C1_Avalanche_0x29e71bff22b5d6512295d26353550081335a655d_0x29e71bff22b5d6512295d26353550081335a655d_IglooERC20Token.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "029_C1_Avalanche_0xd9e1f77a52393a488545fb0ba69a128ffa90fb27_0xd9e1f77a52393a488545fb0ba69a128ffa90fb27_sSpaceERC20Token.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "030_C1_Avalanche_0x52e962285a47b1e8b55985abad867bee0dd098ca_0x52e962285a47b1e8b55985abad867bee0dd098ca_sPiggyBank.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "031_C1_Avalanche_0x4c8bf4f9c1b8040eeabe72a6b768b070b5d9c432_0x4c8bf4f9c1b8040eeabe72a6b768b070b5d9c432_Enigm.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "032_C1_Avalanche_0xa0998e0eae80ab5425071d3f669c858e26e34352_0xa0998e0eae80ab5425071d3f669c858e26e34352_sSpaceERC20Token.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "033_C1_Avalanche_0x05b88a0a80911ced9359df00d1a4581d73b2f19e_0x05b88a0a80911ced9359df00d1a4581d73b2f19e_GreenCandle.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "010_C1_Binance_0xf2f7c3caf3a9ca3457f8f5dc7ae3c5b47b5706a6_0xf2f7c3caf3a9ca3457f8f5dc7ae3c5b47b5706a6_Token.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "011_C1_Binance_0x911cd50f7fc09365d5a240468ffa6599f0fd1d23_0x911cd50f7fc09365d5a240468ffa6599f0fd1d23_sRS.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "012_C1_Binance_0x14f45b532aa29361f31aac55cf0dc38637d10155_0x14f45b532aa29361f31aac55cf0dc38637d10155_Token.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "013_C1_Binance_0xfc998f2862b52f64c87da504937c4c821b9c311b_0xfc998f2862b52f64c87da504937c4c821b9c311b_uAPD.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "014_C1_Binance_0x4c28fa9b7dde36156ae2e9ef0b463258d618e239_0x4c28fa9b7dde36156ae2e9ef0b463258d618e239_xToken.sol",
+      "domaudit_rules": [
+        "R1"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "015_C1_Binance_0xd2ec5ec82915377959118aaaf31e62700389a65e_0xd2ec5ec82915377959118aaaf31e62700389a65e_SpaceStakeERC20Token.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "016_C1_Binance_0x89314e0b32590228f12a1cf9d83c22479484304f_0x89314e0b32590228f12a1cf9d83c22479484304f_Deployer1.sol",
+      "domaudit_rules": [
+        "R1",
+        "R5"
+      ],
+      "solc_version": "0.5.17",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "017_C1_Binance_0x6d9e85c2a673ef32298ca89bedda18b78765bc46_0x6d9e85c2a673ef32298ca89bedda18b78765bc46_EnhanceStaking.sol",
+      "domaudit_rules": [
+        "R1"
+      ],
+      "solc_version": "0.8.20",
+      "siguard": {
+        "status": "ok",
+        "issues": 0
+      }
+    },
+    {
+      "file": "018_C1_Binance_0xb923e5bccc2f659cbbc565ad47c700c09300a0e3_0xb923e5bccc2f659cbbc565ad47c700c09300a0e3_CSTS.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "019_C1_Binance_0xdeb7d80d7c0a1513de3f45547695bea80a7ab19b_0xdeb7d80d7c0a1513de3f45547695bea80a7ab19b_Ins20Token.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "020_C1_Binance_0xredacted00000000000000000000000000000000_0xredacted00000000000000000000000000000000_Gmua.sol",
+      "domaudit_rules": [
+        "R1"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "001_C1_Ethereum_0x77d9544aa096b3ce4e2d149c6f0a64f5859f6f37_0x77d9544aa096b3ce4e2d149c6f0a64f5859f6f37_MEMEKING.sol",
+      "domaudit_rules": [
+        "R1"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "002_C1_Ethereum_0xa09c0e98a252965a2b6bf2994e2d2c020af0f89a_0xa09c0e98a252965a2b6bf2994e2d2c020af0f89a_OlympusERC20Token.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "003_C1_Ethereum_0xa50eb8d9bcf881e05f763b15bf215c014394b47f_0xa50eb8d9bcf881e05f763b15bf215c014394b47f_ItemInteroperableInterface.sol",
+      "domaudit_rules": [
+        "R1"
+      ],
+      "solc_version": "0.8.4",
+      "siguard": {
+        "status": "ok",
+        "issues": 0
+      }
+    },
+    {
+      "file": "004_C1_Ethereum_0xd7f8ed54be9e8a2091e3596d21e0df3a117fd515_0xd7f8ed54be9e8a2091e3596d21e0df3a117fd515_Dollar.sol",
+      "domaudit_rules": [
+        "R1",
+        "R5"
+      ],
+      "solc_version": "0.5.17",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "005_C1_Ethereum_0x0a900cbb9333731269a10947d3f9f532cf4d8e1b_0x0a900cbb9333731269a10947d3f9f532cf4d8e1b_PiCoin.sol",
+      "domaudit_rules": [
+        "R1"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "006_C1_Ethereum_0xb3d1e37784c884c197fb4a94d23b669620cae4c6_0xb3d1e37784c884c197fb4a94d23b669620cae4c6_TokenFiErc20Implementation.sol",
+      "domaudit_rules": [
+        "R1",
+        "R7"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "007_C1_Ethereum_0x21585bbcd5bdc3f5737620cf0db2e51978cf60ac_0x21585bbcd5bdc3f5737620cf0db2e51978cf60ac_ManifestERC20Token.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "008_C1_Ethereum_0x0ace32f6e87ac1457a5385f8eb0208f37263b415_0x0ace32f6e87ac1457a5385f8eb0208f37263b415_HabitatToken.sol",
+      "domaudit_rules": [
+        "R1"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "009_C1_Ethereum_0xc8d3dcb63c38607cb0c9d3f55e8ecce628a01c36_0xc8d3dcb63c38607cb0c9d3f55e8ecce628a01c36_MatrixSwapToken.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "034_C1_Polygon_0x43b98bbe47158a3235b6d855a8f7ba77f4afefcb_0x43b98bbe47158a3235b6d855a8f7ba77f4afefcb_BatchSwapFacet.sol",
+      "domaudit_rules": [
+        "R1"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "035_C1_Polygon_0x026f82516a962e1bec7bc526a3af84fa20c4f36b_0x026f82516a962e1bec7bc526a3af84fa20c4f36b_TdaiToken.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "036_C1_Polygon_0x4c0ce9ad38bc3132ad1c8ae7e00d48f9524ebc03_0x4c0ce9ad38bc3132ad1c8ae7e00d48f9524ebc03_SwapAggregator.sol",
+      "domaudit_rules": [
+        "R1"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "037_C1_Polygon_0xa8fec83681093a2e27e4c4b82f45237a941b7b10_0xa8fec83681093a2e27e4c4b82f45237a941b7b10_Token.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "038_C1_Polygon_0x0f03cfe96be073de49f47b56b37576bf767f6755_0x0f03cfe96be073de49f47b56b37576bf767f6755_MamaToken.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "039_C1_Polygon_0x56a024ebc8e817b881ed6867788b5879c76a94b1_0x56a024ebc8e817b881ed6867788b5879c76a94b1_Token.sol",
+      "domaudit_rules": [
+        "R1",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "040_C1_Polygon_0x83b928acd36e76256064786b4d17f48e7a2f2c48_0x83b928acd36e76256064786b4d17f48e7a2f2c48_TokenPermitterFacet.sol",
+      "domaudit_rules": [
+        "R1"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "058_C2_Avalanche_0xaf328d56709a1ede46799bb7963eeb1eff572a34_0xaf328d56709a1ede46799bb7963eeb1eff572a34_RebateDistributor.sol",
+      "domaudit_rules": [
+        "R3",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "049_C2_Binance_0x20e6250e3450d2842ca367ab85cd38280e283bba_0x20e6250e3450d2842ca367ab85cd38280e283bba_Hay.sol",
+      "domaudit_rules": [
+        "R3",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "050_C2_Binance_0x7ff249f5d9f79226736ad894a0bbc3c8107b4822_0x7ff249f5d9f79226736ad894a0bbc3c8107b4822_OfficialTokenBridge.sol",
+      "domaudit_rules": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "051_C2_Binance_0x9eeda0102acfd9e3f1014dbdfe2f085309c69cac_0x9eeda0102acfd9e3f1014dbdfe2f085309c69cac_Settlement.sol",
+      "domaudit_rules": [
+        "R3",
+        "R5",
+        "R6"
+      ],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "ok",
+        "issues": 0
+      }
+    },
+    {
+      "file": "052_C2_Binance_0x46a1f7c10c69031c7719e0f4eb73ca8343177411_0x46a1f7c10c69031c7719e0f4eb73ca8343177411_AiDatify.sol",
+      "domaudit_rules": [
+        "R3",
+        "R7"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "053_C2_Binance_0x7671f415c76baa3ed21beb8e16a9c971934e0c41_0x7671f415c76baa3ed21beb8e16a9c971934e0c41_CCDMHost.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "054_C2_Binance_0x8ee943bab23c31de7164ab8ab18a6eaa47f15478_0x8ee943bab23c31de7164ab8ab18a6eaa47f15478_PAsset.sol",
+      "domaudit_rules": [
+        "R3",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "055_C2_Binance_0x307efc7df70df35599a3d8fb8cde4c1b714cd67d_0x307efc7df70df35599a3d8fb8cde4c1b714cd67d_Settlement.sol",
+      "domaudit_rules": [
+        "R3",
+        "R5",
+        "R6"
+      ],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "ok",
+        "issues": 0
+      }
+    },
+    {
+      "file": "056_C2_Binance_0x936ed835e72b7f9b0dd908f46344b89ec4e23058_0x936ed835e72b7f9b0dd908f46344b89ec4e23058_StakingReward.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "057_C2_Binance_0x0ddeefeb2bc450e93121e9ccb126d8e4b5ece246_0x0ddeefeb2bc450e93121e9ccb126d8e4b5ece246_Settlement.sol",
+      "domaudit_rules": [
+        "R3",
+        "R5",
+        "R6"
+      ],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "ok",
+        "issues": 0
+      }
+    },
+    {
+      "file": "041_C2_Ethereum_0x864ae4c82306d1492bf3aa786a9d417329426b5a_0x864ae4c82306d1492bf3aa786a9d417329426b5a_Coco.sol",
+      "domaudit_rules": [
+        "R3",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "042_C2_Ethereum_0x89cf2c569bc7dfb047083572794e560d0f668f70_0x89cf2c569bc7dfb047083572794e560d0f668f70_Token.sol",
+      "domaudit_rules": [
+        "R3",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "043_C2_Ethereum_0x553dd44f1ef7f779bb94da88f54f3fbed480d6ef_0x553dd44f1ef7f779bb94da88f54f3fbed480d6ef_SwapFacility.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "044_C2_Ethereum_0x6cb1e1404b549c28fb6c2e961b1e55a10b1f5a0b_0x6cb1e1404b549c28fb6c2e961b1e55a10b1f5a0b_Coin.sol",
+      "domaudit_rules": [
+        "R3",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "045_C2_Ethereum_0x8d6f9a1141821e8ef3a0fceffe6e912def66ef3e_0x8d6f9a1141821e8ef3a0fceffe6e912def66ef3e_Token.sol",
+      "domaudit_rules": [
+        "R3",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "046_C2_Ethereum_0x3a0ba86467a58942e052370297c8008bb0e4be3e_0x3a0ba86467a58942e052370297c8008bb0e4be3e_EthAaveLeverageStrategy.sol",
+      "domaudit_rules": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "047_C2_Ethereum_0xc34d8abbc00a96092df5eda580a98c339e285c82_0xc34d8abbc00a96092df5eda580a98c339e285c82_Erc20Token.sol",
+      "domaudit_rules": [
+        "R3",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "048_C2_Ethereum_0xfdcdfa378818ac358739621ddfa8582e6ac1adcb_0xfdcdfa378818ac358739621ddfa8582e6ac1adcb_Csc.sol",
+      "domaudit_rules": [
+        "R3",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "059_C2_Polygon_0x2ee383c53bcd994119381324396dedd044388f74_0x2ee383c53bcd994119381324396dedd044388f74_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "060_C2_Polygon_0xa9034ffaaeca6febbba8e08801ae68a6fc4e0146_0xa9034ffaaeca6febbba8e08801ae68a6fc4e0146_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "061_C2_Polygon_0x5430a0b6c11f870571ffa891d59dec8c4608ea9a_0x5430a0b6c11f870571ffa891d59dec8c4608ea9a_tPokt.sol",
+      "domaudit_rules": [
+        "R3",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "062_C2_Polygon_0x0185801628dc4fc0c24e83681f3f6a515e29fde0_0x0185801628dc4fc0c24e83681f3f6a515e29fde0_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "063_C2_Polygon_0x3eff3e3fc4d70f4cddeb6131ac631a3a7f22fa36_0x3eff3e3fc4d70f4cddeb6131ac631a3a7f22fa36_CARouter.sol",
+      "domaudit_rules": [
+        "R2"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "064_C2_Polygon_0x6e91194412dfc846c65ca163138ca66c35c4e009_0x6e91194412dfc846c65ca163138ca66c35c4e009_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "065_C2_Polygon_0x96d080855404ee6b7145ad0406ae1f3dfb373008_0x96d080855404ee6b7145ad0406ae1f3dfb373008_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "066_C2_Polygon_0xe7cb4a502e9d68062013174c96d94d4b09f93855_0xe7cb4a502e9d68062013174c96d94d4b09f93855_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "067_C2_Polygon_0x960f681f79bb7b31f1458083cb4970113264d5cc_0x960f681f79bb7b31f1458083cb4970113264d5cc_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "068_C2_Polygon_0x001a4e27ccdfe8ed6bbaffec9ae0985ab5542bef_0x001a4e27ccdfe8ed6bbaffec9ae0985ab5542bef_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "069_C2_Polygon_0xc7a399ec7cfe5e1b728cacd742637c4e6f06c3d8_0xc7a399ec7cfe5e1b728cacd742637c4e6f06c3d8_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "070_C2_Polygon_0x49c2e358b94f832b1230172883ff48e60368ae00_0x49c2e358b94f832b1230172883ff48e60368ae00_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "071_C2_Polygon_0xad13b4c1cea27c11e465382856783d0ef37a4903_0xad13b4c1cea27c11e465382856783d0ef37a4903_StakingRewardsFactory.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "072_C2_Polygon_0xff885dda95360e00a5e12a74426464ea1d036285_0xff885dda95360e00a5e12a74426464ea1d036285_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "073_C2_Polygon_0xa9a511cf9d1e9ceb3178d46dbba5593ddf1d051c_0xa9a511cf9d1e9ceb3178d46dbba5593ddf1d051c_StakingRewardsFactory.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "solc_version": "0.7.6",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "074_C2_Polygon_0xb3e063cbba9750142786a938d72fff6d4a437554_0xb3e063cbba9750142786a938d72fff6d4a437554_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "075_C2_Polygon_0x2e78bbcbaca1a2f1be8cb3d66452173f3ed58ce5_0x2e78bbcbaca1a2f1be8cb3d66452173f3ed58ce5_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "076_C2_Polygon_0x98397d8cf226ad53ede2b252babc069f8b13d844_0x98397d8cf226ad53ede2b252babc069f8b13d844_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "077_C2_Polygon_0x90cf6aff6e1fbeb6a11e681d774b5972f8308d6c_0x90cf6aff6e1fbeb6a11e681d774b5972f8308d6c_RouterPayToken.sol",
+      "domaudit_rules": [
+        "R3",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "078_C2_Polygon_0x8903dccdae9857446f60861949d285c4a66d1565_0x8903dccdae9857446f60861949d285c4a66d1565_PopularFarm.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "079_C2_Polygon_0xfd2092e2ed896d010e429b4c7587f126a2b24ba3_0xfd2092e2ed896d010e429b4c7587f126a2b24ba3_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "080_C2_Polygon_0x7600192ec07444df13b041d23a598b885ff4018d_0x7600192ec07444df13b041d23a598b885ff4018d_SrcBridge.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "096_C3_Avalanche_0x5e5a433cdfb14ab228c45e23251ad83f7b1e3302_0x5e5a433cdfb14ab228c45e23251ad83f7b1e3302_SwapERC20.sol",
+      "domaudit_rules": [
+        "R5",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "091_C3_Binance_0xafa3c44fb3d05181aa1e3cea7434f079ffaaae4f_0xafa3c44fb3d05181aa1e3cea7434f079ffaaae4f_Dollar.sol",
+      "domaudit_rules": [
+        "R1",
+        "R5"
+      ],
+      "solc_version": "0.5.17",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "092_C3_Binance_0xecd91c77b98d507e3c20bac86d2541ecbdc881e3_0xecd91c77b98d507e3c20bac86d2541ecbdc881e3_SrcBridge.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "093_C3_Binance_0x129732182df6394071c81e75cbc4178e09da4974_0x129732182df6394071c81e75cbc4178e09da4974_LimitOrderFacet.sol",
+      "domaudit_rules": [
+        "R3",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "094_C3_Binance_0x0b23e79181a992131a19fe714ed218c429f77014_0x0b23e79181a992131a19fe714ed218c429f77014_mubarak.sol",
+      "domaudit_rules": [
+        "R1",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "095_C3_Binance_0xd184d6d0350470191c0c11413445dc81893ae074_0xd184d6d0350470191c0c11413445dc81893ae074_AsterWithdrawValidator.sol",
+      "domaudit_rules": [
+        "R5",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "081_C3_Ethereum_0xc242654a91bc2c31c7ab26173d3a4cd96f9ec9b0_0xc242654a91bc2c31c7ab26173d3a4cd96f9ec9b0_SimpleFactory.sol",
+      "domaudit_rules": [
+        "R1",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "082_C3_Ethereum_0x16b57a5958271c479f64bc5f830dfc4f30ba2235_0x16b57a5958271c479f64bc5f830dfc4f30ba2235_Swap.sol",
+      "domaudit_rules": [
+        "R5",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "083_C3_Ethereum_0x87cd7e21dc2bb08d72e87b616113042f589b6068_0x87cd7e21dc2bb08d72e87b616113042f589b6068_EETHDepositHelper.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5",
+        "R7"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "084_C3_Ethereum_0xae85d401d852218ae335645662bbf565c82e7cf1_0xae85d401d852218ae335645662bbf565c82e7cf1_SafetyModuleV2.sol",
+      "domaudit_rules": [
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "085_C3_Ethereum_0x4b5216498b646af3121840e7984d466878f2dbcf_0x4b5216498b646af3121840e7984d466878f2dbcf_Dollar.sol",
+      "domaudit_rules": [
+        "R1",
+        "R5"
+      ],
+      "solc_version": "0.5.17",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "086_C3_Ethereum_0xb7741843695650e8ba1776101c228068ce4ecb8c_0xb7741843695650e8ba1776101c228068ce4ecb8c_Ethereum_SpokePool.sol",
+      "domaudit_rules": [
+        "R4"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "087_C3_Ethereum_0x605d26fbd5be761089281d5cec2ce86eea667109_0x605d26fbd5be761089281d5cec2ce86eea667109_Dollar.sol",
+      "domaudit_rules": [
+        "R1",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "088_C3_Ethereum_0x615b953bad4cc5e1232976cd0205fa53d279b3de_0x615b953bad4cc5e1232976cd0205fa53d279b3de_ExchangeBlocks.sol",
+      "domaudit_rules": [
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "089_C3_Ethereum_0x51302ca7f81d0a8552aa34d2d971aa1d01f9ba50_0x51302ca7f81d0a8552aa34d2d971aa1d01f9ba50_SimonsCat.sol",
+      "domaudit_rules": [
+        "R5"
+      ],
+      "solc_version": "0.8.24",
+      "siguard": {
+        "status": "ok",
+        "issues": 0
+      }
+    },
+    {
+      "file": "090_C3_Ethereum_0xb53de031602cd825febe9f2eedf962cd8cc3805d_0xb53de031602cd825febe9f2eedf962cd8cc3805d_CHAOS.sol",
+      "domaudit_rules": [
+        "R1",
+        "R5"
+      ],
+      "solc_version": "0.5.17",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "097_C3_Polygon_0x4ea90e9c3479ba7190a9509010df7ca14e95f967_0x4ea90e9c3479ba7190a9509010df7ca14e95f967_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "solc_version": "0.7.6",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "098_C3_Polygon_0x72189093cb70ed931b66972fbe6f1a309701ed8d_0x72189093cb70ed931b66972fbe6f1a309701ed8d_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "099_C3_Polygon_0xd74a44d9eee6bb5f1ead5cbc61666d227e2d8456_0xd74a44d9eee6bb5f1ead5cbc61666d227e2d8456_StakingRewardsFactory.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "100_C3_Polygon_0xd5223792c9176f12d31a6c2e7a91702f95aefbf8_0xd5223792c9176f12d31a6c2e7a91702f95aefbf8_StakingRewardsFactory.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "101_C3_Polygon_0x84d0640cd8c366bca7abc3492fa3ca99c8e32615_0x84d0640cd8c366bca7abc3492fa3ca99c8e32615_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "solc_version": "0.7.6",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "102_C3_Polygon_0x760f1be4c6f00f2661f7321d68151606def5a59d_0x760f1be4c6f00f2661f7321d68151606def5a59d_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "103_C3_Polygon_0xbbe74de0b6efe28f1c11f0be38cc13837b5c9a33_0xbbe74de0b6efe28f1c11f0be38cc13837b5c9a33_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "104_C3_Polygon_0x1d73d0a83fc7c110ded19201bec3950387883e8f_0x1d73d0a83fc7c110ded19201bec3950387883e8f_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "105_C3_Polygon_0x7e292d9e6309f3024f2308b2b536331463b4dd1c_0x7e292d9e6309f3024f2308b2b536331463b4dd1c_NibblVault.sol",
+      "domaudit_rules": [
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "106_C3_Polygon_0x4f92c4f8cafd9df6f9dae7ba45a66d480f90c013_0x4f92c4f8cafd9df6f9dae7ba45a66d480f90c013_StakingRewardsFactory.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "107_C3_Polygon_0x38e4e939861f762a2714c669baf5e4605f10ec17_0x38e4e939861f762a2714c669baf5e4605f10ec17_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "108_C3_Polygon_0xe57058893e12bbb60a33964c6083d9af665bf070_0xe57058893e12bbb60a33964c6083d9af665bf070_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "109_C3_Polygon_0xb8d8752e1f3972d14f1b137a92a3b92c5d1cfa50_0xb8d8752e1f3972d14f1b137a92a3b92c5d1cfa50_StakingRewardsFactory.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "110_C3_Polygon_0x9bfc69b95511e81f481e1d4199f93f4d7c9bb4e3_0x9bfc69b95511e81f481e1d4199f93f4d7c9bb4e3_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "111_C3_Polygon_0x153e36832263bcacec552eb53537680e54b5737f_0x153e36832263bcacec552eb53537680e54b5737f_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "112_C3_Polygon_0x8778d9d8a0b0525a7d343db9c4d2e4f2a93f886d_0x8778d9d8a0b0525a7d343db9c4d2e4f2a93f886d_BAB.sol",
+      "domaudit_rules": [
+        "R1",
+        "R5",
+        "R6"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "113_C3_Polygon_0x37fb794b564c1e557662a026482241043938eadf_0x37fb794b564c1e557662a026482241043938eadf_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "114_C3_Polygon_0x51a6d5290e4382ddb3fffb7264fd023f3c1d0b61_0x51a6d5290e4382ddb3fffb7264fd023f3c1d0b61_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "115_C3_Polygon_0x925616a980ca726a428476e8c74d737d568390f6_0x925616a980ca726a428476e8c74d737d568390f6_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "116_C3_Polygon_0x41b03d6146222c2ef99c4af4bc54ad879dde65b4_0x41b03d6146222c2ef99c4af4bc54ad879dde65b4_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "117_C3_Polygon_0xb1052d6f8bef9ba184089be347eee3ad02746a82_0xb1052d6f8bef9ba184089be347eee3ad02746a82_StakingRewards.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "solc_version": "0.7.6",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "118_C3_Polygon_0x038be886326340844c4e9d0098af006876eae967_0x038be886326340844c4e9d0098af006876eae967_StakingRewardsFactory.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "119_C3_Polygon_0x06eec334be930a034b81cb9042e315a7bf7eec79_0x06eec334be930a034b81cb9042e315a7bf7eec79_RentalMarket1155.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "120_C3_Polygon_0x27a095b4c5b934d5f2ae8247eafd476b24307e51_0x27a095b4c5b934d5f2ae8247eafd476b24307e51_StakingRewardsFactory.sol",
+      "domaudit_rules": [
+        "R2",
+        "R5"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "150_C4_Avalanche_0xde2132028a5c85d27ce02eea70cc3eec59665d8e_0xde2132028a5c85d27ce02eea70cc3eec59665d8e_UniswapV2MetaRouter02.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "129_C4_Binance_0x915f9282fed53f3f602b0189bfdfa61936bf3f80_0x915f9282fed53f3f602b0189bfdfa61936bf3f80_CowswapRouter02.sol",
+      "domaudit_rules": [],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "130_C4_Binance_0x55fd12804e95db45695f64faac602ede04e9aa98_0x55fd12804e95db45695f64faac602ede04e9aa98_DigimonRouter.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "131_C4_Binance_0x2d57f7543482682717681cb6140100f36e533080_0x2d57f7543482682717681cb6140100f36e533080_MindSwapRouter.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "132_C4_Binance_0xc978e80949fae523422107aa205e712290c63daa_0xc978e80949fae523422107aa205e712290c63daa_BabylonSwapRouterV3.sol",
+      "domaudit_rules": [],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "133_C4_Binance_0xb9e5a4033209552784ecb1e6de5dd1d71664642e_0xb9e5a4033209552784ecb1e6de5dd1d71664642e_PancakeRouter.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "134_C4_Binance_0xdd5029df4827027a92d57240ad8360852eadc750_0xdd5029df4827027a92d57240ad8360852eadc750_VaultWorldRouter.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "135_C4_Binance_0x5d0ac552a8540f26d72e1d70dba715afedbd853e_0x5d0ac552a8540f26d72e1d70dba715afedbd853e_CorgiswapRouter02.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "136_C4_Binance_0x3b4b08a9f89a7dd90113fdaad14cd373c793080b_0x3b4b08a9f89a7dd90113fdaad14cd373c793080b_BardhalRouter.sol",
+      "domaudit_rules": [],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "137_C4_Binance_0xab3c97ce3125d072c94a88f7582da927bc20a220_0xab3c97ce3125d072c94a88f7582da927bc20a220_TendieRouter.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "138_C4_Binance_0xc9e475a954087e851a11ac47fa03902f94e8f74b_0xc9e475a954087e851a11ac47fa03902f94e8f74b_QuamRouter.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "139_C4_Binance_0xc8f414ee908b0acf8a017ff41f6e96f6d92d962f_0xc8f414ee908b0acf8a017ff41f6e96f6d92d962f_SwapRouter.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "140_C4_Binance_0x84db659391844cb346b597055ba22c16a3ba17c7_0x84db659391844cb346b597055ba22c16a3ba17c7_PancakeRouter.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "141_C4_Binance_0x6716b347fa9ad376d6e007fcd7e81a1c51620eda_0x6716b347fa9ad376d6e007fcd7e81a1c51620eda_PancakeRouter.sol",
+      "domaudit_rules": [],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "142_C4_Binance_0xa208b29f59c853b5a048d095c9edeb04b4173f63_0xa208b29f59c853b5a048d095c9edeb04b4173f63_UnoxRouter.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "143_C4_Binance_0x6a1a6b78a57965e8ef8d1c51d92701601fa74f01_0x6a1a6b78a57965e8ef8d1c51d92701601fa74f01_UniswapV2Router02.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "144_C4_Binance_0x75ec2968a79f51cb79dc9f731c2517d27bf81756_0x75ec2968a79f51cb79dc9f731c2517d27bf81756_dexRouter.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "145_C4_Binance_0xa06a6d21d7cdb4a07c7fe82939f394d00b07beb6_0xa06a6d21d7cdb4a07c7fe82939f394d00b07beb6_LOVELYRouter.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "146_C4_Binance_0xf400087a4c94c52c6540a325cb702de3ee7cb37f_0xf400087a4c94c52c6540a325cb702de3ee7cb37f_UniswapV2Router02.sol",
+      "domaudit_rules": [],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "147_C4_Binance_0x8a2b5eb79fbac7d0e5fc1081ba3761503621e0fe_0x8a2b5eb79fbac7d0e5fc1081ba3761503621e0fe_SushiRoll.sol",
+      "domaudit_rules": [],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "ok",
+        "issues": 0
+      }
+    },
+    {
+      "file": "148_C4_Binance_0xf6ecb5dc1ddb75ae10d3f89f8e3b5f8a7e1d95e9_0xf6ecb5dc1ddb75ae10d3f89f8e3b5f8a7e1d95e9_EddaRouter.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "149_C4_Binance_0x058143926705d95350c3b2eb368d77de08d74755_0x058143926705d95350c3b2eb368d77de08d74755_Router.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "121_C4_Ethereum_0xe43ca1dee3f0fc1e2df73a0745674545f11a59f5_0xe43ca1dee3f0fc1e2df73a0745674545f11a59f5_RouteProcessor4.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "122_C4_Ethereum_0xb57e94f2138170601b44c27d0f8d4b816914a21c_0xb57e94f2138170601b44c27d0f8d4b816914a21c_A5Roll.sol",
+      "domaudit_rules": [],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "ok",
+        "issues": 0
+      }
+    },
+    {
+      "file": "123_C4_Ethereum_0xceb90e4c17d626be0facd78b79c9c87d7ca181b3_0xceb90e4c17d626be0facd78b79c9c87d7ca181b3_CroDefiSwapRouter02.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "124_C4_Ethereum_0x04f85ead5a8f9aea501927adc0c775a2d095b407_0x04f85ead5a8f9aea501927adc0c775a2d095b407_LiquidityProvider.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "125_C4_Ethereum_0x95f5d12e6e3119e82faad85a0746ef4b83b168e2_0x95f5d12e6e3119e82faad85a0746ef4b83b168e2_Inari.sol",
+      "domaudit_rules": [],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "126_C4_Ethereum_0x57ea5b29f5c9657d6b48ca549135bf735bfdf564_0x57ea5b29f5c9657d6b48ca549135bf735bfdf564_UniswapV2Router02.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "127_C4_Ethereum_0x1154d2ea829c12bfe6212fb784fc402faeb4c5b8_0x1154d2ea829c12bfe6212fb784fc402faeb4c5b8_Migratoooooor.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "128_C4_Ethereum_0xcfd40ae8e1c28e1dbcb99d84c8918bbc27a9bf20_0xcfd40ae8e1c28e1dbcb99d84c8918bbc27a9bf20_EliteStakingRewardsFactory.sol",
+      "domaudit_rules": [],
+      "solc_version": "0.5.17",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "151_C4_Polygon_0xcfa0b885171f1bc89aa5667f3df47a1c300027eb_0xcfa0b885171f1bc89aa5667f3df47a1c300027eb_BlazpayRouter01.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "152_C4_Polygon_0xf760f36bff46341a5d2e9a4ff0bfbc313759edbf_0xf760f36bff46341a5d2e9a4ff0bfbc313759edbf_CustomUniswapV2Router02.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "153_C4_Polygon_0xb8f326b7d6945893d22ca93e13394e69edab46c0_0xb8f326b7d6945893d22ca93e13394e69edab46c0_CroptoDex.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "154_C4_Polygon_0x7d9f484cb41ce69ecb6d3b6f568e30387797ad22_0x7d9f484cb41ce69ecb6d3b6f568e30387797ad22_AaveMinkePolygon.sol",
+      "domaudit_rules": [],
+      "solc_version": "0.8.4",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "155_C4_Polygon_0xcc25c0fd84737f44a7d38649b69491bbf0c7f083_0xcc25c0fd84737f44a7d38649b69491bbf0c7f083_Router.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "156_C4_Polygon_0xf3d6a6690a817d2b63a67ae74d367c291c4aa6a6_0xf3d6a6690a817d2b63a67ae74d367c291c4aa6a6_RouterV2.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "157_C4_Polygon_0xab4674d042abb727caef178ce558dd5bef3209b6_0xab4674d042abb727caef178ce558dd5bef3209b6_HyperbolicAuction.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "158_C4_Polygon_0x0492a72c3e97d2ab8b1f8a145d28f47067e7e9cc_0x0492a72c3e97d2ab8b1f8a145d28f47067e7e9cc_FlexiSwapV2Router.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "159_C4_Polygon_0xa8ef6fea013034e62e2c4a9ec1cdb059fe23af33_0xa8ef6fea013034e62e2c4a9ec1cdb059fe23af33_SmardexRouter.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "160_C4_Polygon_0x78ffa0075ddee246c5975fc24668fa2c0b4db0f3_0x78ffa0075ddee246c5975fc24668fa2c0b4db0f3_PancakeRouter.sol",
+      "domaudit_rules": [],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "174_C5_Avalanche_0x31b1771c2a08307226a7cd4fd5a127e15d58c265_0x31b1771c2a08307226a7cd4fd5a127e15d58c265_TransactionRelayer.sol",
+      "domaudit_rules": [
+        "R6",
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "175_C5_Avalanche_0x78b02521057adc0124c12ddb99de167fc65a9198_0x78b02521057adc0124c12ddb99de167fc65a9198_BoringHelperV1.sol",
+      "domaudit_rules": [
+        "R7"
+      ],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "ok",
+        "issues": 0
+      }
+    },
+    {
+      "file": "176_C5_Avalanche_0xdc0730f8fc5f0efa1c304716a50d0a96ce4a7c62_0xdc0730f8fc5f0efa1c304716a50d0a96ce4a7c62_BoringHelperV1.sol",
+      "domaudit_rules": [
+        "R7"
+      ],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "169_C5_Binance_0xa73b6fe443c6893e2c91e25c2b6062877dba2607_0xa73b6fe443c6893e2c91e25c2b6062877dba2607_SubscriptionModule.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "170_C5_Binance_0x427ca0e03c513316771399c51dc9d4cde1982ce1_0x427ca0e03c513316771399c51dc9d4cde1982ce1_SwapContract.sol",
+      "domaudit_rules": [
+        "R2",
+        "R3",
+        "R6",
+        "R7"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "171_C5_Binance_0x5d6573e62e3688e40c1fc36e01b155fb0006f432_0x5d6573e62e3688e40c1fc36e01b155fb0006f432_UpgradebleStormSender.sol",
+      "domaudit_rules": [
+        "R3",
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "172_C5_Binance_0x7ebe5915ee60970ec4f30c8adf7a363f663a5f7a_0x7ebe5915ee60970ec4f30c8adf7a363f663a5f7a_AIDAV2.sol",
+      "domaudit_rules": [
+        "R3",
+        "R7"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "173_C5_Binance_0x5edb8449e7bc47d77fc06df58d12fb3c9754b8ee_0x5edb8449e7bc47d77fc06df58d12fb3c9754b8ee_Vault.sol",
+      "domaudit_rules": [
+        "R2",
+        "R3",
+        "R6",
+        "R7"
+      ],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "161_C5_Ethereum_0x100524b68fe88035623f1309bb3db9b64e924724_0x100524b68fe88035623f1309bb3db9b64e924724_FacetEtherBridgeV6.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "162_C5_Ethereum_0x3ca843b98a2fe8ef69bb0f169afad3812c275f5e_0x3ca843b98a2fe8ef69bb0f169afad3812c275f5e_EthscriptionsMarket.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "163_C5_Ethereum_0x4d1883594611ef1bacbc7da7edd2f6f951f3b3c8_0x4d1883594611ef1bacbc7da7edd2f6f951f3b3c8_TransactionRelayer.sol",
+      "domaudit_rules": [
+        "R6",
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "164_C5_Ethereum_0x0eba49f91a1410ff6dc6353a4ffb8c663e929dd5_0x0eba49f91a1410ff6dc6353a4ffb8c663e929dd5_FacetEtherBridge.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "165_C5_Ethereum_0x0272ea8cf3572f818bb0b00b0d3d3b33f9b4b1f6_0x0272ea8cf3572f818bb0b00b0d3d3b33f9b4b1f6_FacetEthscriptionBridgeV6.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "166_C5_Ethereum_0xacde2ce9a9bc89ed083faa80685e2ba2c9ec72e9_0xacde2ce9a9bc89ed083faa80685e2ba2c9ec72e9_FacetEtherBridgeV5.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "167_C5_Ethereum_0xa9dd4d527bb3974188a01522f888a2e38265bcc9_0xa9dd4d527bb3974188a01522f888a2e38265bcc9_TransactionRelayer.sol",
+      "domaudit_rules": [
+        "R6",
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "168_C5_Ethereum_0xc0cc56bf7dbd52909e6d6ab54a9f40de4f431d75_0xc0cc56bf7dbd52909e6d6ab54a9f40de4f431d75_FacetEtherBridgeV3.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "177_C5_Polygon_0x7474c9ac41eebbff50de56cbab2c7e8999746598_0x7474c9ac41eebbff50de56cbab2c7e8999746598_GaslessV3_1.sol",
+      "domaudit_rules": [
+        "R2",
+        "R6",
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "178_C5_Polygon_0x1e893c9a6a597f95db50a0613612514454a113e1_0x1e893c9a6a597f95db50a0613612514454a113e1_CappedERC20Token.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "179_C5_Polygon_0x93eba710133c1f851f3ef12f6addea04a07a6c62_0x93eba710133c1f851f3ef12f6addea04a07a6c62_ERC721RaribleMeta.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "180_C5_Polygon_0xaccbae49e1904562891c5376a45a370bc7515de2_0xaccbae49e1904562891c5376a45a370bc7515de2_TransactionRelayer.sol",
+      "domaudit_rules": [
+        "R6",
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "181_C5_Polygon_0x6d1bbe01022ef54c9d18403628c2ac2adb516f44_0x6d1bbe01022ef54c9d18403628c2ac2adb516f44_AvocadoMultisig.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "182_C5_Polygon_0xcb2e42d86228e9244f9778573371e7a5a6488fab_0xcb2e42d86228e9244f9778573371e7a5a6488fab_AvoMultisig.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "183_C5_Polygon_0x000000e8f14a838a00505d861c6ef15cdfb05455_0x000000e8f14a838a00505d861c6ef15cdfb05455_MultiOwnerPlugin.sol",
+      "domaudit_rules": [
+        "R5",
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "184_C5_Polygon_0xe820752f0b40e3cd5d5e363197cfc2af23f22c9e_0xe820752f0b40e3cd5d5e363197cfc2af23f22c9e_AvoMultisig.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "185_C5_Polygon_0x7c31333cff33a394e08b9f279d211ef9fe50b562_0x7c31333cff33a394e08b9f279d211ef9fe50b562_GaslessV3.sol",
+      "domaudit_rules": [
+        "R2",
+        "R6",
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "186_C5_Polygon_0xa49435e18c48c28489c34b10f8a2bc4006bf612f_0xa49435e18c48c28489c34b10f8a2bc4006bf612f_PCECommunityTokenV9.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "187_C5_Polygon_0x2dd1ab1956bed7c2d938d0d7378c22fd01135a5e_0x2dd1ab1956bed7c2d938d0d7378c22fd01135a5e_BoringHelperV1.sol",
+      "domaudit_rules": [
+        "R7"
+      ],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "188_C5_Polygon_0xaa282c8ab681fbd501a2b8fa0ea558cbf5785f73_0xaa282c8ab681fbd501a2b8fa0ea558cbf5785f73_AvocadoMultisig.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "189_C5_Polygon_0x71a930fc54bfc0abe33b4a0027ce7857b2be86aa_0x71a930fc54bfc0abe33b4a0027ce7857b2be86aa_PCECommunityTokenV11.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "190_C5_Polygon_0x3ae088f72e17c7b7c71f1b4d962ec0c84401b51a_0x3ae088f72e17c7b7c71f1b4d962ec0c84401b51a_BoringHelperV1.sol",
+      "domaudit_rules": [
+        "R7"
+      ],
+      "solc_version": "0.6.12",
+      "siguard": {
+        "status": "timeout"
+      }
+    },
+    {
+      "file": "191_C5_Polygon_0x9ca6b3fbbfb6ea7e089901e394c1bfe669a02546_0x9ca6b3fbbfb6ea7e089901e394c1bfe669a02546_GaslessV3.sol",
+      "domaudit_rules": [
+        "R2",
+        "R6",
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "192_C5_Polygon_0x25178b6d9dd487cfca4f75a14f7eea22447ee94c_0x25178b6d9dd487cfca4f75a14f7eea22447ee94c_AvocadoMultisig.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "193_C5_Polygon_0x000000000000a53f64b7bcf4cd59624943c43fc7_0x000000000000a53f64b7bcf4cd59624943c43fc7_MultisigPlugin.sol",
+      "domaudit_rules": [
+        "R5",
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "194_C5_Polygon_0x84918efac2d2e655be64ff9b37c9cb038e56ce7a_0x84918efac2d2e655be64ff9b37c9cb038e56ce7a_AvocadoMultisig.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "195_C5_Polygon_0xc477032db5ccbea767fa74ab76556ba15a06de5b_0xc477032db5ccbea767fa74ab76556ba15a06de5b_PushSender.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "196_C5_Polygon_0xb55e95e3868b4c36372c33157c8ff634d6f3e174_0xb55e95e3868b4c36372c33157c8ff634d6f3e174_GaslessV3.sol",
+      "domaudit_rules": [
+        "R2",
+        "R6",
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "197_C5_Polygon_0x8a9ac527adef35acb40de6dad1c3ba73a52b358c_0x8a9ac527adef35acb40de6dad1c3ba73a52b358c_AvoWallet.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "198_C5_Polygon_0x134169c885ddc1a4d7024c09b2f73ae555918f9a_0x134169c885ddc1a4d7024c09b2f73ae555918f9a_AvoWallet.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "199_C5_Polygon_0x497372b0b6999370813aef3f14bb53458b5edf1a_0x497372b0b6999370813aef3f14bb53458b5edf1a_UnifarmAccountsUpgradeable.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    },
+    {
+      "file": "200_C5_Polygon_0x8170e66e2e5099d209916beaeda63c873c63914f_0x8170e66e2e5099d209916beaeda63c873c63914f_ERC20Token.sol",
+      "domaudit_rules": [
+        "R8"
+      ],
+      "siguard": {
+        "status": "no_compiling_solc_version_found"
+      }
+    }
+  ]
+}

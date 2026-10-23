@@ -1,0 +1,15 @@
+{
+  "files": 103,
+  "analysed": 88,
+  "flagged_contracts": 4,
+  "class_observations": {
+    "missing_access_control": 0,
+    "missing_address_validation": 1,
+    "missing_array_length_check": 2,
+    "event_emission_inconsistency": 1,
+    "missing_interface_check": 1
+  },
+  "errors": {
+    "safeBatchTransferFrom function not found": 15
+  }
+}

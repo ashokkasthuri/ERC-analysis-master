@@ -1,0 +1,34 @@
+% Final comparison table: DomAudit vs. baseline tools.
+% Corpus: data/ground_truth/domaudit/precision_sample_200 (200 files, stratified 40/class C1-C5)
+% unless noted. Generated 2026-09-28/29. Requires \usepackage{booktabs} (and \usepackage{multirow}
+% if you keep the SIGUARD detail rows). Drop the \resizebox if the table already fits your column.
+\begin{table}[t]
+\centering
+\caption{Comparison with baseline tools on the same 200-file labelled sample. DomAudit is the
+only tool that both fully analyzes the corpus and detects any of the eight replay-risk rules.}
+\label{tab:baseline-comparison}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}llrrrll@{}}
+\toprule
+\textbf{Tool} & \textbf{Method} & \textbf{Compiled/Ran} & \textbf{Completed} & \textbf{R1--R8 Detections} & \textbf{Runtime} & \textbf{Status} \\
+\midrule
+DomAudit & Spec-derived regex & 200/200 (100\%) & 200 & \textbf{8/8 rules} & $\sim$8\,s & \checkmark \\
+Slither (Slither4SRV) & Static, 99 detectors & 30/200 (15\%) & 30 & 0 & 45\,min & \checkmark \\
+SIGUARD & Symbolic exec.\ (Mythril fork) & 30/200 (15\%) & 9/200 (4.5\%) & 0 & 50\,min & engine non-functional\textsuperscript{*} \\
+GPTScan & GPT-4 + static IR filter & 25/25 sampled & 25 & 0 & $\sim$2\,min & out of scope by design \\
+CrySol & Dynamic fuzzing, on-chain & --- & --- & --- & --- & needs mainnet archive node \\
+LASiR & --- & --- & --- & --- & --- & repository not found \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{2pt}
+\parbox{\columnwidth}{\scriptsize\textsuperscript{*}Of the 30 compiled files, 21 timed out
+(45\,s budget) and 9 completed with zero issues, including on 7 files DomAudit had independently
+flagged. SIGUARD's own \texttt{UnseparatedSigningDomain} module (SWC-003) --- the closest thing to
+an R1 check in any tool we tested --- also failed to fire on a synthetic contract with a raw,
+domain-free \texttt{ecrecover} call, and on a trivial unprotected \texttt{selfdestruct()} sanity
+check, indicating the symbolic-execution engine itself is non-functional in a modern environment,
+independent of the vulnerability class.}
+\end{table}

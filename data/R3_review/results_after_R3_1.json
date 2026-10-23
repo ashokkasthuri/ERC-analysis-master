@@ -1,0 +1,344 @@
+[
+ {
+  "file": "0x3126cadd2d364612e49b4c7779116037ef9fce91_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x8af201118c7f06ca3225fbd8e166f54d3fa5ff93_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x9f6fb37e71aad9cd260c8497b0aa722fc0aded06_SmartAccount.sol",
+  "after": [
+   "R3"
+  ]
+ },
+ {
+  "file": "0x0261a5d737d49e4f37a0dd69c4aec9fecb09d056_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x10103bcbfed240c14c2dab41c21b8647ea86948f_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x3d1a1134b4ea7a396becd6e5a63b7e674eb82fa2_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x45f7e8a65c88158b5625000aa33ffdd778504b17_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x6d5ea353cf1bc9cc08979279a978fda896be6073_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x71b91b6ca751b7bb30affce8df7c6f0417405255_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x8d14eefc7ef7c3bac36b11f5cd7954a00d55cab6_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x96e9a66d907d71f34ce4ccc8b976261f7da8bacd_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x9945359e4b539c96c3b60806f214a37919001ead_Deployer1.sol",
+  "after": [
+   "R3"
+  ]
+ },
+ {
+  "file": "0xc297a63d7d21cb0b6732e220f9aaa06b93021c25_Dollar.sol",
+  "after": [
+   "R3"
+  ]
+ },
+ {
+  "file": "0xe7c778033842504c8d6dcd7d0900b8fa4a4974a6_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0xebe15bb6a8739bcc6ad32815df5e0a652a7f2928_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x6a4e54ca73da3c3023256cbbae46b56de6c03b7c_Router.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x6f10ff02d37094ff393ff210561527d7b08db9a9_RouterPayNative.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x9494e8308ecd76fca05c3733e8c2782634185869_Marketplace.sol",
+  "after": [
+   "R3",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x5feb585b54240ca56cabf6d947a704a5f28eee92_IncentiveV3.sol",
+  "after": [
+   "R3",
+   "R6"
+  ]
+ },
+ {
+  "file": "0xcac127aa077e937659cc57db5f7ce42ed1b63712_SolarPair.sol",
+  "after": [
+   "R3",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x8fc55314f6655100881d00c08b8437b07c88877a_IncentiveV4.sol",
+  "after": [
+   "R3",
+   "R6"
+  ]
+ },
+ {
+  "file": "0xaa73db9d19ef5a4a558f478ff3bb971045113504_irbk_Token.sol",
+  "after": [
+   "R3",
+   "R5"
+  ]
+ },
+ {
+  "file": "0x4cea4d98de087d4b8444bdbf5921cfe59d021de7_LiteSig.sol",
+  "after": [
+   "R3.1",
+   "R6",
+   "R8"
+  ]
+ },
+ {
+  "file": "0x5f2de1593e7e297c56dfb10d60e356a937dc4939_YFONE.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x6a4ffaafa8dd400676df8076ad6c724867b0e2e8_Bdai.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x1614125441835ae6d08442b1695b86daf9740218_Dollar.sol",
+  "after": [
+   "R3"
+  ]
+ },
+ {
+  "file": "0x229b66881c27ed7af3c78b45db71a1b76c41d896_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x3850fc55d7a817f35f4a22129e770897f345dce4_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x49ee8278f897c792f4bb95eaaf8f4cbb8f67e472_MiningPool.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x721ccf685a11d357ee7da3b16b26be59e4a1d402_DistributionSign.sol",
+  "after": [
+   "R3.1"
+  ]
+ },
+ {
+  "file": "0xf046fedbe94990270cef0baf296c8033ed410237_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0xf886bfeacc24202967d053075fa9658cf1245e00_PermittableToken.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x0402e4911a366eea38381dee28cd87a29bc6ac0c_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x235dede72aac530d6de5a023cb14f6f65128f824_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x5eadbae612a97aa2c59d9faf023dd0c1de977ab3_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x5147ce3947a407c95687131be01a2b8d55fd0a40_SmartAccountV2.sol",
+  "after": []
+ },
+ {
+  "file": "0xa4cc15eb688de9f5b6a5dec52a9c65c6fc5de0db_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0xc34d8abbc00a96092df5eda580a98c339e285c82_Erc20Token.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0xec7ad1350addbac26e453e0cef16c7b57d6c98dc_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0xf68c7ed9c2d797dc335d27ac94242cfa9f3e390f_TokenProxy.sol",
+  "after": [
+   "R3.1",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x17f281ee8e17b54fa980043db71ce6d5cc87dff5_CrossChainMultisig.sol",
+  "after": [
+   "R3",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x5701cad61f3e903ea70767ae064d639e3c830c90_HypernativeGuard.sol",
+  "after": []
+ },
+ {
+  "file": "0x8b788cc8f4645fe82a8ddabebf4774b1b0cf4b82_InvestmentSafeFactory.sol",
+  "after": [
+   "R3"
+  ]
+ },
+ {
+  "file": "0x3491428d6066a57ed8313bfed7a7c96dfd0e5391_Arbiter.sol",
+  "after": [
+   "R3",
+   "R5",
+   "R6"
+  ]
+ },
+ {
+  "file": "0xeede38d9e470fba4e4cb75bc86f9731af5e79195_SettlementNCTShortcut.sol",
+  "after": [
+   "R3.1",
+   "R5",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x8bfc9aaf4c6587e0145e52238f58b3c30bd445fa_Trader.sol",
+  "after": [
+   "R3"
+  ]
+ },
+ {
+  "file": "0xb1d2a61f5ea2d0a0c57cf4205c139f96f4078627_BebopAggregationContract.sol",
+  "after": [
+   "R3",
+   "R5",
+   "R6"
+  ]
+ },
+ {
+  "file": "0xe3dc7e9e1b57a4c91546b391e5eb31f8b630122e_Arbiter.sol",
+  "after": [
+   "R3",
+   "R5",
+   "R6"
+  ]
+ },
+ {
+  "file": "0x1b04e723170dfd23e99b086ddb7c17962890afe8_BiuBiuPremium.sol",
+  "after": [
+   "R2",
+   "R4",
+   "R6"
+  ]
+ },
+ {
+  "file": "0xb5515ff0189bc8b79694021e2e37b05365127c6f_PortfolioExecutor.sol",
+  "after": [
+   "R6"
+  ]
+ }
+]

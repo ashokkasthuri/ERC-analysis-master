@@ -1,0 +1,24 @@
+% On-chain verification of R3.1 (dynamic, caller-supplied chainId) contracts.
+% Source: onchain_r31_verify.py (Etherscan V2 constructor args / initializer calldata, then DOMAIN_SEPARATOR recompute).
+% Requires \usepackage{booktabs}.
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{On-chain verification of R3.1 contracts (chain ID supplied by the deployer). A contract is \emph{correct} if the chain ID actually used, read from its deployment arguments or recomputed from its on-chain \texttt{DOMAIN\_SEPARATOR()}, equals the chain it is deployed on. \emph{Unresolved} contracts expose no \texttt{DOMAIN\_SEPARATOR()}, use a custom domain layout, or could not be fetched.}
+\label{tab:r31-verification}
+\renewcommand{\arraystretch}{1.08}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Chain} & \textbf{R3.1} & \textbf{Correct} & \textbf{Wrong ID} & \textbf{Unresolved} \\
+\midrule
+Ethereum  & 500    & 450 & 12 & 38 \\
+Binance   & 531    & 466 & 5  & 60 \\
+Polygon   & 92     & 51  & 10 & 31 \\
+Avalanche & 28     & 12  & 2  & 14 \\
+\midrule
+\textbf{Total} & \textbf{1{,}151} & \textbf{979} & \textbf{29} & \textbf{143} \\
+& & (85.1\%) & (2.5\%) & (12.4\%) \\
+\bottomrule
+\end{tabular}
+\end{table}

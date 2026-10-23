@@ -1,0 +1,16 @@
+{
+  "files": 1666,
+  "analysed": 1503,
+  "flagged_contracts": 73,
+  "class_observations": {
+    "missing_access_control": 8,
+    "missing_address_validation": 21,
+    "missing_array_length_check": 13,
+    "event_emission_inconsistency": 2,
+    "missing_interface_check": 57
+  },
+  "errors": {
+    "safeBatchTransferFrom function not found": 160,
+    "Error processing file": 3
+  }
+}

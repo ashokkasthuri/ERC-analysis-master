@@ -1,0 +1,17 @@
+{
+  "files": 5608,
+  "analysed": 4921,
+  "flagged_contracts": 303,
+  "class_observations": {
+    "missing_access_control": 33,
+    "missing_address_validation": 170,
+    "missing_array_length_check": 92,
+    "event_emission_inconsistency": 122,
+    "missing_interface_check": 171
+  },
+  "errors": {
+    "Error processing file": 40,
+    "safeBatchTransferFrom function not found": 632,
+    "No valid implementations found (possibly due to recursive ca": 15
+  }
+}

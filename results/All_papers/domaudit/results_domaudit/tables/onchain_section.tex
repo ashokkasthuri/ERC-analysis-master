@@ -1,0 +1,65 @@
+% ============================================================================
+% (1) Evaluation intro: change "three questions" to "four questions" and add:
+% ============================================================================
+\item \textbf{RQ4 (On-Chain Verification and Impact):} Do the flagged patterns hold in the deployed contracts, and how much value do those contracts hold and move?
+
+% ============================================================================
+% (2) Section on chain binding (C2), after the R3 sentence:
+% ============================================================================
+We split R3 into two cases. R3 flags a chain identifier fixed in the code, as a literal or a constant. R3.1 flags a chain identifier that the deployer supplies as a constructor or initializer parameter instead of reading \texttt{block.chainid}. R3.1 is not a defect by itself: its safety depends on the value passed at deployment, which static analysis cannot see. Section~\ref{subsec:onchain-impact} verifies it on-chain.
+
+% ============================================================================
+% (3) New subsection (before "Discussion and Threats to Validity"):
+% ============================================================================
+\subsection{On-Chain Verification and Impact}
+\label{subsec:onchain-impact}
+
+This subsection addresses RQ4. A static finding says that a signing domain \emph{looks} weak in the source. It does not say that the deployed contract is weak, or that the contract matters. We therefore test every flagged contract against the chain itself, and measure the value it holds and moves.
+
+\paragraph{Method.}
+The deployed contract already contains the answer. An EIP-712 contract's domain separator is $\textsf{DS}=\textsf{keccak256}(\textsf{abi.encode}(\textsf{typehash},\dots))$. For R2, R3, R4, R5, and R8 we read $\textsf{DS}$ with an \texttt{eth\_call} to \texttt{DOMAIN\_SEPARATOR()}, to a differently named getter found in the verified ABI, or from the ERC-5267 \texttt{eip712Domain()} field bitmap. We then rebuild $\textsf{DS}$ from the contract's own name, version, and address (read on-chain or taken from the verified source) under candidate field layouts: with and without \texttt{chainId} (R2); with the chain ID found in the source (R3); with and without \texttt{verifyingContract}, and with candidate verifier addresses (R4, R5); and with candidate salts (R8). A match proves which fields the live domain binds, and because keccak-256 is collision resistant, a match cannot arise by chance. For R3.1 we decode the chain ID passed at deployment, from the constructor arguments or the \texttt{initialize} calldata, and compare it with the chain the contract lives on. For R1 the question is whether \texttt{permit} validates a signature under a proper domain at all, so we simulate it: we sign a standard permit with a throwaway key under a correctly framed digest and under several flawed digests, run each through a read-only \texttt{eth\_call}, and require that a garbage signature reverts as a control. Nothing is sent to the chain, and no real user's key or signature is used. We validated the pipeline on known-good contracts: the ENS token, for example, is correctly classified as properly domain-separated.
+
+Evidence comes from the Etherscan V2 API (verified source, ABI, constructor arguments), public JSON-RPC nodes (\texttt{eth\_call}, code, and storage reads), and Allium (balances, transactions, prices).
+
+\paragraph{Verification results.}
+Table~\ref{tab:onchain-verification} summarizes the results. Among the contracts the checks could decide, the static rules are precise for R2, R3, R4, and R8, moderate for R1 (68\%), and weak for R5 (29\%). Most contracts that stay unresolved expose no readable separator or use a custom encoding.
+
+\input{tables/table_onchain_verification}
+
+\emph{R1.} Twenty-six flagged contracts (25 on BNB Chain, one on Polygon) have a \texttt{permit} that never verifies a signature: its signature parameters are unused, so anyone can set any holder's allowance. Twenty-three of them belong to one token family that hides its code behind long runs of whitespace. Twelve flags are false positives, and a further 39 contracts cannot be simulated because they have no standard ERC-2612 \texttt{permit}.
+
+\emph{R2.} For 76 of the 116 flagged contracts, the on-chain separator can only be reproduced without a chain ID. For six addresses, the same address on other chains returns an identical separator, so a signature for one chain is valid on the others. Caution is needed when counting: 44 of the 76 are one deployed family, so the number of distinct codebases is much smaller.
+
+\emph{R3 and R3.1.} For R3, 194 contracts carry a fixed chain ID that equals the deployed chain (a fork and copy risk, not a wrong value today), and 90 carry one that differs from it. Of these 90, 51 are a documented design in which a multichain wallet validates against its own default chain ID. The rest include testnet identifiers and other networks' identifiers. For R3.1, of 1{,}151 contracts, 979 (85.1\%) were deployed with the correct chain ID and 29 (2.5\%) with a wrong one (Table~\ref{tab:r31-verification}). Table~\ref{tab:r31-wrong-ids} classifies the 29: sixteen use a chain ID of zero, which makes the domain identical on every chain where the same name, version, and address are deployed, and eight use another network's identifier, consistent with copied deployment settings.
+
+\input{tables/table_r31_verification}
+\input{tables/table_r31_wrong_ids}
+
+\emph{R4 and R5.} Fifteen of 58 R4 contracts omit the verifier from the domain, and eight of them reuse an identical separator across contracts, so a signature for one verifies on the others. For R5, 20 contracts bind a verifier other than themselves: eleven the zero address, six a hardcoded address, and three one shared external address. Forty-nine R5 flags are refuted.
+
+\emph{R8.} Three contracts use a constant salt. We find no refuted R8 flag among the contracts that remain after our corrections.
+
+\emph{R6 and R7.} We do not verify R6 on-chain: a cached separator matches the live chain by construction, so staleness can only be shown by running the contract on a forked chain with a different chain ID, which we leave to future work. R7 depends on protocol intent and cannot be settled from chain data.
+
+\paragraph{On-chain checks as an oracle for the analyzer.}
+Verifying on-chain also exposed defects in our static rules, which we fixed before producing the counts in Table~\ref{tab:taxonomy-by-chain}: a typehash written with the alias \texttt{uint chainId}; the ERC-5267 function \texttt{eip712Domain()} read as a typehash; a bare \texttt{this} as the verifier; internal \texttt{permit} helpers counted as permit implementations; EIP-191 prefixes written as \texttt{hex"1901"} or in assembly; and salt constants unrelated to the domain. These fixes reduced R1 from 631 to 77 and R8 from 280 to 75, so earlier counts overstated both.
+
+\paragraph{Exposure of flagged contracts.}
+For each flagged contract we collect the current token balances, valued in USD, and its most recent 1{,}000 transactions. To keep spoofed tokens from inflating the totals, we ignore tokens with no reported market liquidity or with implausibly large reported liquidity, and for volume we count only stablecoins, wrapped native coins, and tokens with verified liquidity. All figures are lower bounds at the snapshot date (October 2026). Table~\ref{tab:onchain-impact} reports the result. A single R6 contract holds about 79\% of the total value held, so we also report totals without it. We report exposure, not loss: a flagged domain is a replay precondition, not a confirmed exploit.
+
+% TODO: refresh tables/table_onchain_impact.tex on the final flagged list (see the command in the chat) before submission.
+\input{tables/table_onchain_impact}
+
+\textbf{Finding RQ4.}
+Flagged patterns are real in deployed contracts: for the rules we can verify, the pattern holds on-chain for a substantial share of contracts, and some of the confirmed cases are severe (permits that never check a signature, domains bound to the zero address or to the wrong chain). Dynamically supplied chain IDs are usually correct (85.1\%), but 2.5\% are wrong, a defect no source-only check can detect. At the same time, on-chain checking is the only reason we caught several precision problems in the static rules, so the two analyses are complementary.
+
+% ============================================================================
+% (4) Add to Threats to Validity:
+% ============================================================================
+\textbf{On-chain measurements.}
+Balances are a snapshot, not the value at risk when a signature is replayed. Volume covers only each contract's latest 1{,}000 transactions and only well-priced assets, so both exposure figures are lower bounds, and our liquidity filters are heuristics that can exclude genuine small tokens. Most flagged contracts for R3, R4, R5, and R8 remain unresolved because they expose no readable separator or use a custom encoding, so the reported precision is for the resolved subset. R6 is not verified, and R7 cannot be verified from chain data.
+
+% ============================================================================
+% (5) Update the RQ2 paragraph with the corrected counts (Table taxonomy-by-chain):
+% ============================================================================
+As shown in Table~\ref{tab:taxonomy-by-chain}, C4 is by far the largest class, with 16{,}887 domain-freshness observations (86\% of 19{,}629). C2 chain-binding follows with 1{,}795, then C3 verifier-binding with 730, C5 logical-domain with 140, and C1 domain-separation with 77. In total, 17{,}928 of 148{,}517 verified contracts (12.1\%) trigger at least one rule.

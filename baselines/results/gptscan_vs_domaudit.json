@@ -1,0 +1,313 @@
+[
+  {
+    "file": "021_C1_Avalanche_0xa9b24e2802272e815d56a008175130385e008e4a_0xa9b24e2802272e815d56a008175130385e008e4a_AvalpsDAO.sol",
+    "class": "C1",
+    "domaudit_rules": [
+      "R1",
+      "R6"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "022_C1_Avalanche_0xaeeb59ad615a69b5404929a01f6fe2e2ce3152f7_0xaeeb59ad615a69b5404929a01f6fe2e2ce3152f7_WandToken.sol",
+    "class": "C1",
+    "domaudit_rules": [
+      "R1",
+      "R6"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "023_C1_Avalanche_0xe83df5b927b25def2ad6a0cd8abba5906462cdf2_0xe83df5b927b25def2ad6a0cd8abba5906462cdf2_IceBankERC20.sol",
+    "class": "C1",
+    "domaudit_rules": [
+      "R1",
+      "R6"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "024_C1_Avalanche_0x59a0d5c643d6181d06908a48ba754cc9fc320abf_0x59a0d5c643d6181d06908a48ba754cc9fc320abf_Leap.sol",
+    "class": "C1",
+    "domaudit_rules": [
+      "R1"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "025_C1_Avalanche_0xee179fd94d1f00894dda2b024d8ee4571607b066_0xee179fd94d1f00894dda2b024d8ee4571607b066_Alpha.sol",
+    "class": "C1",
+    "domaudit_rules": [
+      "R1",
+      "R6"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "058_C2_Avalanche_0xaf328d56709a1ede46799bb7963eeb1eff572a34_0xaf328d56709a1ede46799bb7963eeb1eff572a34_RebateDistributor.sol",
+    "class": "C2",
+    "domaudit_rules": [
+      "R3",
+      "R5"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "049_C2_Binance_0x20e6250e3450d2842ca367ab85cd38280e283bba_0x20e6250e3450d2842ca367ab85cd38280e283bba_Hay.sol",
+    "class": "C2",
+    "domaudit_rules": [
+      "R3",
+      "R6"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "050_C2_Binance_0x7ff249f5d9f79226736ad894a0bbc3c8107b4822_0x7ff249f5d9f79226736ad894a0bbc3c8107b4822_OfficialTokenBridge.sol",
+    "class": "C2",
+    "domaudit_rules": [
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "051_C2_Binance_0x9eeda0102acfd9e3f1014dbdfe2f085309c69cac_0x9eeda0102acfd9e3f1014dbdfe2f085309c69cac_Settlement.sol",
+    "class": "C2",
+    "domaudit_rules": [
+      "R3",
+      "R5",
+      "R6"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "052_C2_Binance_0x46a1f7c10c69031c7719e0f4eb73ca8343177411_0x46a1f7c10c69031c7719e0f4eb73ca8343177411_AiDatify.sol",
+    "class": "C2",
+    "domaudit_rules": [
+      "R3",
+      "R7"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "096_C3_Avalanche_0x5e5a433cdfb14ab228c45e23251ad83f7b1e3302_0x5e5a433cdfb14ab228c45e23251ad83f7b1e3302_SwapERC20.sol",
+    "class": "C3",
+    "domaudit_rules": [
+      "R5",
+      "R6"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "091_C3_Binance_0xafa3c44fb3d05181aa1e3cea7434f079ffaaae4f_0xafa3c44fb3d05181aa1e3cea7434f079ffaaae4f_Dollar.sol",
+    "class": "C3",
+    "domaudit_rules": [
+      "R1",
+      "R5"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "092_C3_Binance_0xecd91c77b98d507e3c20bac86d2541ecbdc881e3_0xecd91c77b98d507e3c20bac86d2541ecbdc881e3_SrcBridge.sol",
+    "class": "C3",
+    "domaudit_rules": [
+      "R2",
+      "R5",
+      "R6"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "093_C3_Binance_0x129732182df6394071c81e75cbc4178e09da4974_0x129732182df6394071c81e75cbc4178e09da4974_LimitOrderFacet.sol",
+    "class": "C3",
+    "domaudit_rules": [
+      "R3",
+      "R5"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "094_C3_Binance_0x0b23e79181a992131a19fe714ed218c429f77014_0x0b23e79181a992131a19fe714ed218c429f77014_mubarak.sol",
+    "class": "C3",
+    "domaudit_rules": [
+      "R1",
+      "R5"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "150_C4_Avalanche_0xde2132028a5c85d27ce02eea70cc3eec59665d8e_0xde2132028a5c85d27ce02eea70cc3eec59665d8e_UniswapV2MetaRouter02.sol",
+    "class": "C4",
+    "domaudit_rules": [],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "129_C4_Binance_0x915f9282fed53f3f602b0189bfdfa61936bf3f80_0x915f9282fed53f3f602b0189bfdfa61936bf3f80_CowswapRouter02.sol",
+    "class": "C4",
+    "domaudit_rules": [],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "130_C4_Binance_0x55fd12804e95db45695f64faac602ede04e9aa98_0x55fd12804e95db45695f64faac602ede04e9aa98_DigimonRouter.sol",
+    "class": "C4",
+    "domaudit_rules": [],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "131_C4_Binance_0x2d57f7543482682717681cb6140100f36e533080_0x2d57f7543482682717681cb6140100f36e533080_MindSwapRouter.sol",
+    "class": "C4",
+    "domaudit_rules": [],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "132_C4_Binance_0xc978e80949fae523422107aa205e712290c63daa_0xc978e80949fae523422107aa205e712290c63daa_BabylonSwapRouterV3.sol",
+    "class": "C4",
+    "domaudit_rules": [],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "174_C5_Avalanche_0x31b1771c2a08307226a7cd4fd5a127e15d58c265_0x31b1771c2a08307226a7cd4fd5a127e15d58c265_TransactionRelayer.sol",
+    "class": "C5",
+    "domaudit_rules": [
+      "R6",
+      "R8"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "175_C5_Avalanche_0x78b02521057adc0124c12ddb99de167fc65a9198_0x78b02521057adc0124c12ddb99de167fc65a9198_BoringHelperV1.sol",
+    "class": "C5",
+    "domaudit_rules": [
+      "R7"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "176_C5_Avalanche_0xdc0730f8fc5f0efa1c304716a50d0a96ce4a7c62_0xdc0730f8fc5f0efa1c304716a50d0a96ce4a7c62_BoringHelperV1.sol",
+    "class": "C5",
+    "domaudit_rules": [
+      "R7"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "169_C5_Binance_0xa73b6fe443c6893e2c91e25c2b6062877dba2607_0xa73b6fe443c6893e2c91e25c2b6062877dba2607_SubscriptionModule.sol",
+    "class": "C5",
+    "domaudit_rules": [
+      "R8"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  },
+  {
+    "file": "170_C5_Binance_0x427ca0e03c513316771399c51dc9d4cde1982ce1_0x427ca0e03c513316771399c51dc9d4cde1982ce1_SwapContract.sol",
+    "class": "C5",
+    "domaudit_rules": [
+      "R2",
+      "R3",
+      "R6",
+      "R7"
+    ],
+    "gptscan": {
+      "status": "ok",
+      "findings": 0,
+      "tail": null
+    }
+  }
+]

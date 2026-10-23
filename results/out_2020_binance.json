@@ -1,0 +1,2435 @@
+{
+  "corpus_dir": "<corpus-root>/smart-contract-data-source/etherscan_verified_sources/binance/verified_sources/2020",
+  "files": 310,
+  "elapsed_s": 0.0012555122375488281,
+  "label_scheme": "R1-R9",
+  "summary": {
+    "analysed_files": 310,
+    "replay_risk_candidates": 133,
+    "candidate_rate_pct": 42.9,
+    "rule_observations": {
+      "R1": 0,
+      "R2": 1,
+      "R3": 2,
+      "R4": 3,
+      "R5": 1,
+      "R6": 0,
+      "R7": 0,
+      "R8": 130,
+      "R9": 1
+    },
+    "class_observations": {
+      "C1 Domain Separation": 0,
+      "C2 Chain Binding": 6,
+      "C3 Verifier Binding": 1,
+      "C4 Domain Freshness": 130,
+      "C5 Logical Domain": 1
+    }
+  },
+  "results": [
+    {
+      "file": "0x00000624264253944a702b8b812ae7bbb46af371_UniSlurmFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x00787276e6264f1c2fa744bdebbf769c364e5cfe_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x01bf7c66c6bd861915cdaae475042d3c4bae16a7_BakerySwapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x01fc2223907baf9149a893285598605e61074701_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x030af6cc343b1fd204cb0bad0192e6b9a6c829bd_BerrySwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0417d89144ee8a876c5d6269b9ebc52a0c7ecd5a_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x04d89601547ecae52704ab0318d656769a0e351f_HyunSwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x05ff2b0db69458a0750badebc4f9e13add608c7f_PancakeRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0635915c46a147c7536ffdff40d47fc9cfe38f3b_StakingPool.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0797a139ee879bd30d1de47990f10dea369353bf_BnEXRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x07db5da96981a1937037c8f293ae8efc43ee66b3_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x07dc75e8bc57a21a183129ec29bbcc232d79ee56_ComplusV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0a14a0055e6f64c50c3141c5cb7fbf7a04ee98ba_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0b6ca015289bbddf8c61c9d612f80116066966d7_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x0f6767117e255fdcafde3d13485daf779f5799cd_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x0ff8c7a97a2ec6ccfb472cf6f13271512c1d791e_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x1092e4f72a9d7a28418351d029e273906af24797_Keep3rb.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x1183b97096f4f22bec7f5b7d36f7ddf57d741b7d_MgoswapPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x119083b953c324f345d7f826662ded0f0e9af76f_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x12e048d01535e2b49675d22078f64fd2307d8a0c_BSCswapPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x163027d361ac14f43ce3a6caeba0310a6fdd82aa_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x173c66eee973af865753266f19b982bfc91ab609_CheeseSwapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x173ca7b2442f53e9072bcf9b2f92c41cd73b0e8f_BnEXPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x1882b5ceb335fd08aea9d9f8d90055250978325d_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x19d753a00544ddb90332f53503becc6b590fe95f_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1a8e4848aa092772f9e944db8d9b5e539c3c58a4_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1c9ca88cf1239643a51ef9d33b2643d70f9a6012_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1defccb4afce96782a6f75197c669c9eec70616a_TaxiswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1eb1c7bda507df1e9cd4bf082948451e6aa1e2ba_StableXFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x1ebcd140160594421dfae5055d62948883bfa24a_ComplusV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x1f9dd5967249c83f4e62c4ac55fbfc9a12d67c59_UnisaveV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x2029f4d96e980ac4f5841ae38b17e3feb0d75e66_BnEXRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x20a52e70a4c8a92a08d89028d11677a409983d5c_PeachSwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x226be9817bb906c715c61396a4c85a744e002c46_PancakeRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x22ac04f6609912aab2f73302a71207aadd676b8c_UnisaveV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x23a7bca42008ab1b778c7da3de59761ae6499c2a_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x252e740243d2b63d413f6e76b478a3075b97ac9a_ChipswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x2656c7b0420cfdaccf884ad4a21923628dc451da_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x27b0d143c2543a4177b343d15773cb13eef3be33_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x27ce577c1735af1df527ebec4c7180e331af5c95_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x29740fafe4e5660620de4d4fd64059a85798e3d1_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x29c7a4ef3f0f6ba0a13a389cd72738abeeebea71_BerrySwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x29f34569475d7d53c09c416494f49c1c4cf575e0_TriangleFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x2bb001433cf04c1f7d71e3c40fed66b2b563065e_GnosisSafe.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x2ce81910a61a15b1360c57267319a3f474521d2a_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x2d3173479c0f1b02d0f739007c7cbfb8c8d1236f_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x2e3826ec1fc70fcab27d6bb926312f73102d5db0_MgoswapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x2f290d702f38a36b067953625dd509587614b7e2_PeachSwapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x2f4d6bbe88c5eff9f854052b1bd4d38195ca77e2_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x2f8077f1779afc6d119e658df70a6b3467017baf_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x3047799262d8d2ef41ed2a222205968bc9b0d895_CheeseSwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x31cf8914d33eaa5af8cdb7208d565d5d42fb2bd5_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x321b35afb2be5b8f466c7823760956c1f1b863c3_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x327c8d3bc918057c4089dbfa447ebf8989bb6a8b_PancakeRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x32ce36f6ea8d97f9fc19aab83b9c6d2f52d74470_UnisaveV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x356f2548c3e9113a48fee2e7f7513e4303e8fcc7_ChipswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x367e796b78a03940a55edd7a7042000e550ff928_PancakeFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x367efdb9e9e9c6668b60a4bcd2d69107bcdbc82c_MGOswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3799006a87fde3ccfc7666b3e6553b03ed341c2f_RenERC20LogicV1.sol",
+      "status": "ok",
+      "rules": [
+        "R4",
+        "R8"
+      ],
+      "risk_category": [
+        "dynamic_chainId_param",
+        "proxy_stale_domain",
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x39aa7391c4cd55630809e49a41a09cdd642f99f5_WhalesLinkRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x39f163750fbc3c0ec87fffcd460a49351b4f7bac_CheeseSwapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x3a33228cd7307d96a23782f9c13212a0ce38b3ce_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3a3409d18c9d6bbfdf56f222694746568397c856_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x3b737e3c45a6fe638be0ce353ee3e56161fe83ff_UnisaveV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3bc677674df90a9e5d741f28f6ca303357d0e4ec_ThugswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3ce208a72f3bd9b0ae6b38e4d64105131bbb13a1_PancakePair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x3e8a3e3a7132311f66b36e6a91a6928c273f0077_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3ea59d32026fcfbec17764438ad4a6c43456a7f4_StableXRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3ecc7a41279b2bb0aa7ef4d9c7e4aa592ddf06a1_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x3f60462b65b37532f6a08846b7353813128db907_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4068e403a4bb04ce751c1e8d914025fd1196af49_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x41240afdf659f7d172dd290be5e22680df8d0b63_PeachSwapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x438a242b9774c6d562d43fa2c1410dc9d9de3281_StableXPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x45e933ab51aa04033dec2148d92107e2c206f7fd_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x4618a8255ab19140d2ffb15dfea9e555d7f8e969_BSCswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x469209b737eca88bbce0c41170674f39fb5dd5a0_KiwiSwapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x47a0f3e323615ac56e88ff30a593f1e5ac12ff53_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x47c9aa1e9dd5c3839355775be6dcec14f40cab10_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x48409ea01733c690201abb16c83ffa2de34593fc_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x491a3fd4d1694c0894772f1c40a19b0a6f32fb20_PancakeRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x491bb408e92cafdf7600d95baae67a036459773b_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x49263de679403e9950d9982e489786aff30ca728_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x498efb19a0c4afd9ffc56932e25ad736e84407cf_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x4aad6cce5fbbcf366f93356255f7152eeaab495e_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4b186f667d21beb311a68979ec13be65728886b2_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4b4a34544dbb4316a4929137fe2cdd5609f75088_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4b618670bff6347049a2a315011887ba522cdab3_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x4b92e52bc3a4da08b819f5911240e343e9704b6e_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x4bd17003473389a42daf6a0a729f6fdb328bbbd7_VAI.sol",
+      "status": "ok",
+      "rules": [
+        "R4",
+        "R8"
+      ],
+      "risk_category": [
+        "dynamic_chainId_param",
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x4c56d643bb74e349bed7873f4a4ed743b254d3f6_Dollar.sol",
+      "status": "ok",
+      "rules": [
+        "R3"
+      ],
+      "risk_category": [
+        "hardcoded_chainId"
+      ]
+    },
+    {
+      "file": "0x4ca10d203aed6ffa719652dda0f58dd5837c6199_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4cfdc20b32abfe8ce51ee2c5ae8a033f714e9ad8_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x4d43d90bbe0bc7c77c262152fdda806633f752af_MgoswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4e2b068ffb35d6bc8838e7c43234d8676d365a60_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x4ec9379afd0c99f6ed4786095a3dd8c491be239c_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x4fd0ae42dc9cd810bb4bcb6c0c989e5bf2503af2_MGOswapPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x52a8c2f78dbc7dde3c24ad7824563b8d8f7fa7e3_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x541e619858737031a1244a5d0cd47e5ef480342c_wSOTE.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5420bf6e400bd37daa0537b48b0af060e389d5be_PancakeFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x56af1cf68098d5754ad74dd879fbaf902345456e_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x58ffc5ae8e1ced2801d2264b7224cc3a343e40d2_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x59707e715b352df96c157489287ed1fbe238f73d_BnEXRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5a5a5f4bf8f64c3495acc0d38600e99e3943d467_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5b9f88ee10413e764befaca083fb290c4f25f720_BroccoliFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x5c08463103bf3afd59328370556622b0d21d9f15_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5cb506ea9bc7da8863e78e8390001a7f79145d24_StableXFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x5d0ac4009d5da98516e1ee8520173ed9c1c4228b_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5d6573e62e3688e40c1fc36e01b155fb0006f432_UpgradebleStormSender.sol",
+      "status": "ok",
+      "rules": [
+        "R9"
+      ],
+      "risk_category": [
+        "hardcoded_salt"
+      ]
+    },
+    {
+      "file": "0x5e5ab212e09b83d1d356ae8889ac6f5c7e0ef276_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5e71c0fb13388b8c14ee3d2324770165c6591e61_UnisaveV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x5ea29eee799aa7cc379fde5cf370bc24f2ea7c81_Keep3rb.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x5f7948f9d2792ca634d76f725578e9e92ea74265_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x5f88be92ce53dc18096f0c6c0c7edb224a98e88f_UniSlurmRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x605229e93b33f654408b5b94efad1c718b3cc68e_DrakeSwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x607cf16703163347e955ad787205d3b9c69622b1_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x61241f01ec308e6c1eddf8075b754e1ab0481ca2_BerrySwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x637b8f5a034ffc12ad1d58b82a4d7bd9fc2e7aba_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x646d892ea86054ecf8cca54d4d2a32d88d17fe58_PancakeRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x649cac73ba593fe7e70171eeb48a0ecf0320bf34_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x64c5db9be70aa4d2db41e3ced40761a969d14fbb_UnisaveV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x64e92776f321ef5cbb327d393f31a8693c19b9ba_MgoswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x656ac461752675ca02e802668e07e389ed8ae4a8_ICE.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x65b302edc264604b335487542559658f79128ea5_STMswapRouter02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x68f792b10a342295a05e8fa70ecb2af49bd62ba3_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6941817fff22e33903d0c7984bc1e6304ca23ac6_CowswapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x69dfa2c22a366fad079aa67cb762fc2b3b0d510a_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6a64900fc83a984c85cd47063499ca40c7ff16a2_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6e2fdb4df9d2e29292da590843c883eccdfa2133_TrustWalletToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6ebbf833df9c3823160dc61b6758156cea4c3e1b_PancakePair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x6f8ad5b5b68616750b023a609f217fbd0e898f57_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x6fb5203b53711d30b28dfd0aa73d31f685f56030_SugarPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x6ff5f91c1087acdf52035f829f3a1a627c91d6aa_UnisaveV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x6ffb1a4a978f105807f8560a61e1290e5cc12195_BSCswapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x71bcff5ce91f062b64e0a23d54baf15c68042603_StableXFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x720767aea828a9730123679f3ce3de01369b4575_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x744005cf36e9bde882281c8b756ff1a8cb529fbd_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x7448956285609c2894c0f14da800e8a60a2b17ef_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x74951c8cff4c103cad64799be4e7070a2d293f2d_PancakeFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x749fc0e64a3680531d31acc1daa8dda0be438b02_PancakeRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x7611674336151835403c4db867fdd30782073c65_Unis.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x7679381507af0c8de64586a458161aa58d3a4fc3_ACryptoSVault0.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x782536abe989570211419352fbbf98a083380217_STMswapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x7833f7d66248e4fbd705cd83dcc74288ff98d313_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x788b8ece56f2c0ed41f31d7cd172276addcd7f99_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x78f81c9669cb1ac28ef9fa1243a8969214bd9a35_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x7aed53182a9560236095725ce40ded60184c82e0_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x7b170b52ed8565a74d6b6a3746115266d72c60d3_MgoswapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x7bfaf2f568b911528df8517c225af3bdef10598f_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x7c88bacc07d2f0f2ba506e0ead9d99f618482ecf_TaxiswapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x7ce6ecb917cc0d347cbf4c69c54d4b3c63d15c3b_BakerySwapPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x7dffa0f574ebc8ef45f0fef965378003037fe55c_PancakeFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x7f6ec3e0bb9ea27ccd72c850521b371b2feaa903_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x80d348bbcf1504e2d99850da482fae48138c8393_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8283c220e764b54aab8a9bae7d547984428b4cd5_NyanswopPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x828ad574a48971773ec7f32a1c2d8fca810f6dce_UnisaveV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x832dddbf9125579701b539933d3c22b4e4907a42_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x84c285d0be85b58433b48e6d71702f32f16aa0c7_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x85edd58a267449a1a28192bc15aab05022d23390_PancakeRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x869b1274b4ba563bda7f5c872033baca4accd939_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x87495f1c5e5d38c21cdd0344f608795b10d7f448_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x87debb8f25c3ef6e537b472c56ab49d26cfbea51_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x882ec355f5d6439ff3e2c01508b4a944aff3e91d_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x88f43fd7bb6153c768d95c53ff7832da8b76da53_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x89b7e1f35e45dcc3cee92d412fbeac841c0bd8d3_UnisaveV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x8b05b8320565c18e085b13754b2b2e3b9eb5ce69_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x8bccd8bbb2fcf7c31257b2524c089f7e817d4c88_MgoswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8cc3779b50659c41bc93293fa2ea12ad34a4efd4_SugarFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x8d2609ec5e6a798c8b8cf326dab6cea2cc5a20c3_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8f135bdb812e36e725ae1933f60bb2f96db48e88_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x8f2a0d8865d995364dc6843d51cf6989001f989e_StableXRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x902245d0e7635cba755d0a3a1cdb4a4899f99fb2_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x915a5db2162b91385f1a475d70e684b6bc37e969_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x915f9282fed53f3f602b0189bfdfa61936bf3f80_CowswapRouter02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x918d7e714243f7d9d463c37e106235dcde294ffc_StableXFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x93288edead971df544c6f67d0eff6882d2790347_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x97e38599f5a20694e25b3b9db512cd018f9a675a_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x9897d186087e8adb05b657b0dc9a326d898ff7b1_StableXPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x9a3383a73793d19e745d99301d543a6cfb90bd82_STMswapPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x9a564318e255ecc3512f0577e9ceef90493479f1_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9b473defff4b1ac9ed4ed4f034a5000dd0d78725_PizzaRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9ba09d425f30b128475827fb10ea70c141ca9bd7_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x9c564690d3ea4e89f1368d7be27bbb1e74de035c_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x9ca9390de3f869c5c16dc4fd2b09106f1af1083b_HotswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9ccf53df0e48d79edc245d0545126b5af91056fa_MatatakiPeggedTokenFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0x9d7c88b63a25c258cc1f95f98fe6b9e1f6f05127_UnisaveV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0x9e7360fdbc2de437f15b0ddb614b3225492e7986_ICERouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa126c73d1bdf3a3d5f719a8d38a4692186e7503f_PermittableToken.sol",
+      "status": "ok",
+      "rules": [
+        "R4",
+        "R8"
+      ],
+      "risk_category": [
+        "dynamic_chainId_param",
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xa173c68b2e2b14f8078d5eb55271ac3e846eb326_TriangleRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa1d98edff02c386f21dbc09ed6106d4372460c5a_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa22a12262cb1d3485b221521a9507cdca869d8af_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xa28d86bf172f752433808cd687d622a0e8ffe468_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xa74f588d6cbccc5586d7d8b3f85fff574f10193e_PhoswapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xa78e34e336bf542f782883df6ebff7a0497bafc8_BroccoliRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xa8cfdb326fcd2378e33d837b6507130207aa4f45_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xaac2b69712d10fdc669ec06a86723caee568318c_UnisaveV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xab12f749299336707441512dd0dd59cdc73e3875_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xabce16a0009533e11511740417ae5a00a3d6b599_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xac59b7af8a548f4f0bef8c582c1c0a1a3a53d5ce_FarmSwapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xac72a40451c599f93fe02522e89301a4e973ea45_BakerySwapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xacae234ea5fddd1657038b7aa6b597664056c954_MatatakiPeggedToken.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xacfc87ffe18eb69e7d3505ee1684946744a88258_PancakeFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xadbef24df642de86b95e2259f367463f6aec9047_Deployer1.sol",
+      "status": "ok",
+      "rules": [
+        "R3"
+      ],
+      "risk_category": [
+        "hardcoded_chainId"
+      ]
+    },
+    {
+      "file": "0xadbfa35a7f806e997641faf90f6487859d1d08eb_PancakeFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xaf180fa576279915db443afba004982070b49470_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xaf345c4f1710ca0d04aed0fb27c258ceb1020342_TaxiswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb05322875cadc4f28ceb2a8ca7a7d94ca5a9dde3_BSCswapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xb10fd0f525cbdecef941a594dd7808427b3e87e2_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb2c23465cdf36048df943bd2a8c749419e4461f5_FarmSwapPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xb5811d8ba77fb38a3bdc82a9d7e1e83560096d80_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb6fdd734f6180568f604e0ff2e597677c1e36918_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb7b9c308bc0dc40b1e4ca781d1cfebd5d87e5f53_NarwhalswapPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xb7ea438464c1b176c3684c69193447039ba0ea60_LegendSwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb85d508a24b47d7585690af94dcef7e73a3b6e65_StableXRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xb870894ec9b643a764b569e41c9d28c6c8cda22b_UniswapV2ERC20.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xba6ac03e155b413b9fe2cbf1df92ff0c3218039d_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xbac74c7d372dfedf92d266eda4502ae54a7ca778_UnisaveV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xbcae2c6cb2477fccf75d0b0c4e6059da00c4086a_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xbd67d157502a23309db761c41965600c2ec788b2_BSCswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xbdb152b83bb4d038f55cd3f7efa7c89e8897cc7b_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xbe316681d24b2d208fa4461eb72bfc2528b26eda_CheeseSwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xbf3385219b22b84b739027956c49debe6a957de3_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc0603c3378581c2f22265952559d7d2ccaad0338_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc0d7861e51ecb6692d425d0816e7734eedb24f5d_DrakeSwapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xc170fe9c05f3bca27977d4aeaa45ddf4dc3db538_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc1c99992d1727f139aa6d4afbfd7bcc536fdda9e_ICEFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xc32cccf795940ca8491cd4f31161509db28ab719_ComplusV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xc3ffcb3d5745bba5ada6928d0f5238830a358943_FarmSwapRouter02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc580342c7127c679db6643c3d2e81586480accfb_Xpie.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xc5a00c937c19cfd33063a9a389c506a0df7d2fb3_StableXRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc67687524ab947bf41f35434971c817fa3663413_Triangle.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc8d755cfc9ba01f157ef467f2dbf399911c559f6_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc92263c6e11376fef8cbb5f6e72df52e4fcc1a12_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc92595b8a12290b50b421c7eb414c6ed61068b19_TrustWalletToken.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc92a405c545b356066a5110fa5ab18aadc89fa1f_StableXRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc946764369623f560a5962d32c1d16d45f1bd6fa_NyanswopRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc9577ac1d2ac8a6845dbf4992234c18dad019ae4_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xc95a4801715e2b987ea93bfa0200691d836872dc_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xcb3395e55bea88707d06a9eab9d722f56951ffcb_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xcc010d0af48c8a5c26c6e0972699e0e7a23bcf39_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xcc980febace483eaec506fe4d77e71d5c7382c57_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xcd320f624629cbc5444586c322bc8b021d2bf352_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xcde540d7eafe93ac5fe6233bee57e1270d3e330f_BakerySwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xce2581dc9679a9c3c15529a99899d7b0fa8bd9ff_TaxiswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xce8fd65646f2a2a897755a1188c04ace94d2b8d0_BSCswapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xd015443456ff0a6013eaccac79ad80f1a3bdb582_MatatakiPeggedToken.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xd60797dcb8a91623b1b1644f8725a8884d4f3fa1_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd6ba5a25738e2f059aa47be318a621ed844ea6b4_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd6d55ee55d7f3bfc83bb986f2003e72adccc6ef9_PancakeRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd72b5f938fb7d196277a5ffb535734eced7d63f7_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xd75998b880270276db24a69dd751520064e270fc_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd92d754776e7cbab01d815383d339ecffc5fe6f7_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xd954551853f55deb4ae31407c423e67b1621424a_BSCswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xd97147f2252ef74d1ca8b6f4c6c66b20553e87c9_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdb64da41ea2e3658d3105821c82288d7641e007d_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdb7ef44d6689b7c74fda0c2dd468e2ffd5e78bb2_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdc38aaff4174c419e9b4956912850128b567b3fe_GrapeFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xdca1c7f99d6e4739d925785c6b4b3efef4a0faed_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdcad3758f1bf499ac7c0e03f872f142b0b54ea96_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdd315c2a89e95cab5739058c6fe781783c280372_MGOswapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xdd538e4fd1b69b7863e1f741213276a6cf1efb3b_CheeseSwapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xdd7073ea30459a7c5f5d9b8ad2856ce0539dd237_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdda00fe8841374489322cbdfc8c11109e2b7cbd9_UnisaveV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xdeba8b1314dc39c796b0035b88eb921a0a49e768_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xdf2f2c9fdbe6bde8a3d8dc64f831600fd298965f_UnisaveV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xdf467e492de0b368af36d8c6c8588d260888454a_StakingRewardsFactory.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xdf97982bf70be91df4acd3d511c551f06a0d19ec_ComplusV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xdfa97238ce24088a357e6c24148637b988928baa_CheeseSwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe06cb07435a010bb7d44846aae89d5bb416b3802_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xe19998438ded8cf8634afa008047a8cb785f7514_PaparySwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe1ececc370ed68cabb6ed699e7e7aa3377fc1788_PaparySwapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xe2cc36a3f8db1383cf2d62fbdfada2699dc59884_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe314b1a6a0e8a6b0f7f3552e074de73d523ca610_TaxiswapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xe3c2c826387ff1442f2de8230ee0c5cd5456b572_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe415f82e756027cfcc212d04dd9121a3f7080e8a_BSCswapPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xe49e0d854f581d8357b85f6a1a2bf97754b33135_ZeedexExchange.sol",
+      "status": "ok",
+      "rules": [
+        "R2",
+        "R5",
+        "R8"
+      ],
+      "risk_category": [
+        "missing_chainId",
+        "missing_verifyingContract",
+        "proxy_stale_domain",
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xe4a6a0bad98cc14c009d189f0a1b75b4ca8ddb69_UniswapV2Pair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xe58ec2d4d2a9fb13c89048c8c1b3bf8cc98fbf57_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe61168b9fb3bf189d7260ec45f47ac227e3f7941_BnEXFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xe6903c4d8b1df3385ecd047908f2a550848c1551_NOVAswapRouter02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe85c6ab56a3422e7bafd71e81eb7d0f290646078_NarwhalswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xe9dea2749a64e622d65c226a8b90db201b0bd696_PancakePair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xe9f1bb317514012d80cb4d7a8bf4611780ffc19a_BSCswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xed8b6dc0f6792290ff8a1c865830cb84e3812ce0_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xee2fa8fd7535247a2c3d88dfabc8a1a6668e509b_SugarRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xee459f41aacd9a49310d8eaae6a56db43ea536ed_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xefcef5051dc82d090953b6b500ec046b019fc6e5_NOVAswapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xefe9ef692e6f3793a7ca08f0c83ed6b4e21e7dea_DrakeSwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf085ab8ee8bd95f4e6b609c6f94b3586b57b25b7_HyunSwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf0f4eb285577d33b255ef8471f799234d109f18e_MGOswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf1ada0a86c04644131ee898372696c12834bf86e_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xf4a8d21db87f816f8f58074a4b7d541efc44041e_TaxiswapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xf525cc7bf8022c64d94bd1fa14803ff4b84a43d2_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf54aea4a0877f98fbd119194fb153a64a32b7346_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xf5831a68c88e0ca7f6fffcc7a07114b6c2d08507_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf5b768f9e46d45bbebe5452ac383d80c8715052a_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf5c9c5c3dd60abb0b84f59eb03ac57cbd949100a_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xf66404514d933975cfae9f8fa5ab435e9f1e4c03_PhoswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf666edd250ca4c4bbdd4bb541b76eb01028d5bc2_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf6fca5179da6f5cffc4a8a09710364fad132d525_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf749588e962dc9fd5d9e532630a4cef0ca03fdf2_UniswapV2Factory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xf8617c822c16f76c78ca2202d3eeff52b42c4cb2_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf8e4761b77c60cf58cdbfeca81df47c5f6193591_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf912b54c37b639767235d9385dd31efab1ad6bd1_UniswapV2Router02.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xf971599630ee7a7cdea87d90e3298fa7de3456b5_PeachSwapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xfa7cbd0692ca207d8cbec8fe533f6495492806a7_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xfbbc17cb758ad3344abc2680fa40583d6e3b0dd8_BSCswapRouter.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xfbc361d83a10111dcb28629d999ffc4a470f4817_FarmSwapFactory.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xfcb552ea0bc7c0e6e0be8c36430867866b79d883_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    },
+    {
+      "file": "0xfcd2de7851ec1be8d267d5fb826dce53ffdd58eb_StableXPair.sol",
+      "status": "ok",
+      "rules": [
+        "R8"
+      ],
+      "risk_category": [
+        "stale_cached_DOMAIN_SEPARATOR"
+      ]
+    },
+    {
+      "file": "0xfe09458125b4ed5193f7da1b901db8e7bb0b2af9_StakingRewards.sol",
+      "status": "ok",
+      "rules": [],
+      "risk_category": []
+    }
+  ]
+}
